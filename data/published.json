@@ -220,6 +220,15 @@
       "slug": "asts-update-2026-11-24",
       "rating": "High Risk \u00b7 Futurist Bet",
       "pt": 38
+    },
+    {
+      "ticker": "STNE",
+      "type": "update",
+      "title": "StoneCo: The Banking Pivot Changes the Math",
+      "date": "November 28, 2026",
+      "slug": "stne-update-2026-11-28",
+      "rating": "Bullish \u00b7 On Watch",
+      "pt": 14.5
     }
   ]
 }

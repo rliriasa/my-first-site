@@ -1,11 +1,11 @@
 {
   "decision": "update",
-  "ticker": "ASTS",
-  "reasoning": "AST SpaceMobile jumped 10.3% today amid critical competitive news \u2014 Starlink's announced 40x upgrade targeting 150Mbps direct-to-phone creates an existential threat narrative that demands immediate analysis. Meanwhile, Verizon's CEO publicly pushed back on SpaceX's carrier ambitions, which could validate ASTS's carrier-partnership model. This is a pivotal moment for the thesis.",
-  "title": "AST SpaceMobile: Starlink's 150Mbps Assault Changes the Calculus",
-  "angle": "Consensus is panicking over Starlink's speed upgrade, but Liria sees the Verizon pushback as the more important signal \u2014 carriers may prefer AST's partnership model over becoming SpaceX's wholesale customers. The competitive moat isn't speed, it's carrier alignment.",
-  "rating": "High Risk \u00b7 Futurist Bet",
-  "price_target": 38,
+  "ticker": "STNE",
+  "reasoning": "StoneCo is showing strong momentum (+4.9% today) with compelling news flow around its banking pivot narrative. At $8.10, the stock remains deeply discounted from historical highs, and the 'banking pivot' thesis represents a fundamental strategic shift worth reassessing. Brazil fintech dynamics and cross-read from NU's recent banking license developments make this timely.",
+  "title": "StoneCo: The Banking Pivot Changes the Math",
+  "angle": "Consensus still values STNE as a payments terminal business in secular decline, but the banking pivot transforms unit economics and TAM. Liria sees a potential re-rating catalyst as banking revenue mix inflects toward 30%+ of total revenue, compressing the valuation gap versus NU and traditional Brazilian banks.",
+  "rating": "Bullish \u00b7 On Watch",
+  "price_target": 14.5,
   "word_count_target": 1000,
-  "date": "November 24, 2026"
+  "date": "November 28, 2026"
 }

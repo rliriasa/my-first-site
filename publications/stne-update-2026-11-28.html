@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>StoneCo: The Banking Pivot Changes the Math · Liria Research</title>
+<link rel="stylesheet" href="../styles.css"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+#starfield{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none;}
+.universe-glow{position:fixed;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,0.025) 0%,transparent 70%);top:40%;left:50%;transform:translate(-50%,-50%);pointer-events:none;z-index:0;animation:breathe 8s ease-in-out infinite;}
+@keyframes breathe{0%,100%{opacity:.6;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.18)}}
+#cursor{position:fixed;width:6px;height:6px;background:#fff;border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);mix-blend-mode:difference;}
+#cursor-ring{position:fixed;width:32px;height:32px;border:1px solid rgba(255,255,255,0.5);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);}
+.pub-wrap{position:relative;z-index:1;max-width:800px;margin:0 auto;padding:80px 64px 100px;}
+.pub-back{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,0.35);text-decoration:none;margin-bottom:48px;transition:color .15s;}
+.pub-back:hover{color:rgba(255,255,255,0.7);}
+.pub-eyebrow{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--grn);margin-bottom:16px;display:flex;align-items:center;gap:10px;}
+.pub-eyebrow::before{content:'';display:block;width:3px;height:14px;background:var(--grn);flex-shrink:0;}
+.pub-h1{font-family:var(--font-ui);font-size:clamp(28px,4vw,44px);font-weight:300;line-height:1.1;letter-spacing:-.04em;color:var(--t1);margin-bottom:24px;max-width:640px;}
+.pub-h1 em{font-family:var(--font-serif);font-style:italic;color:var(--grn);}
+.pub-meta-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:48px;padding-bottom:32px;border-bottom:1px solid var(--border);}
+.pub-badge{font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;padding:5px 12px;border-radius:100px;border:1px solid rgba(74,222,128,0.35);color:var(--grn);background:rgba(74,222,128,0.06);}
+.pub-ticker-tag{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--t4);}
+.pub-date-tag{font-size:9px;color:var(--t4);margin-left:auto;}
+.byline{font-size:11px;color:var(--t4);letter-spacing:.06em;margin-bottom:32px;}
+.byline strong{color:rgba(255,255,255,0.5);}
+.lede{font-size:16px;line-height:1.9;color:var(--t2);margin-bottom:18px;font-weight:300;}
+.lede strong{font-weight:500;color:var(--t1);}
+.callout{font-family:var(--font-serif);font-size:18px;line-height:1.85;color:var(--t2);margin:32px 0;padding-left:20px;border-left:3px solid var(--grn);font-style:italic;}
+.sec{margin-top:52px;}
+.sec-label{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--grn);margin-bottom:6px;}
+.sec-title{font-family:var(--font-ui);font-size:20px;font-weight:300;color:var(--t1);margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid var(--border);letter-spacing:-.02em;}
+p{color:var(--t2);margin-bottom:14px;font-weight:300;font-size:14.5px;line-height:1.8;}
+p strong{color:var(--t1);font-weight:500;}
+.metric-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);margin:24px 0;}
+.metric-cell{background:rgba(255,255,255,0.02);padding:20px 16px;}
+.metric-label{font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--t4);margin-bottom:8px;}
+.metric-value{font-family:var(--font-serif);font-size:30px;font-weight:400;line-height:1;margin-bottom:4px;color:var(--t1);}
+.metric-note{font-size:10px;color:var(--t3);}
+.metric-value.g{color:var(--grn);}
+.metric-value.p{color:var(--pur);}
+.data-table{width:100%;border-collapse:collapse;margin:20px 0;font-size:12.5px;}
+.data-table thead th{color:var(--t4);font-size:9px;letter-spacing:.12em;text-transform:uppercase;padding:10px 14px;text-align:left;font-weight:400;border-bottom:1px solid var(--border-med);background:rgba(255,255,255,0.02);}
+.data-table thead th:not(:first-child){text-align:right;}
+.data-table tbody td{padding:10px 14px;border-bottom:1px solid var(--border);color:var(--t2);font-weight:300;}
+.data-table tbody td:not(:first-child){text-align:right;}
+.data-table tbody tr:last-child td{border-bottom:none;}
+.tg{color:var(--grn);font-weight:500;}
+.tp{color:var(--pur);font-weight:500;}
+.risk-list{list-style:none;margin:16px 0;}
+.risk-list li{display:flex;gap:14px;align-items:flex-start;padding:18px 0;border-bottom:1px solid var(--border);}
+.risk-list li:last-child{border-bottom:none;}
+.risk-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-top:7px;}
+.risk-dot.h{background:#e05c5c;}
+.risk-dot.m{background:#d4923a;}
+.risk-dot.l{background:var(--grn);}
+.risk-title{color:var(--t1);font-size:13.5px;font-weight:400;margin-bottom:6px;display:block;}
+.risk-body{color:var(--t3);font-size:13px;line-height:1.75;font-weight:300;}
+.verdict-box{margin-top:48px;border:1px solid var(--border-med);border-left:3px solid var(--grn);padding:28px 32px;background:rgba(255,255,255,0.02);}
+.verdict-label{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--grn);margin-bottom:10px;}
+.verdict-rating{font-family:var(--font-ui);font-size:20px;font-weight:300;color:var(--t1);margin-bottom:14px;letter-spacing:-.02em;}
+.verdict-body{font-size:13.5px;color:var(--t2);line-height:1.85;font-weight:300;}
+.pub-footer-bar{border-top:1px solid var(--border);padding:24px 64px;font-size:10px;color:var(--t4);line-height:1.65;letter-spacing:.02em;margin-top:80px;}
+@media(max-width:640px){
+  .pub-wrap{padding:48px 24px 80px;}
+  .pub-footer-bar{padding:20px 24px;}
+  .metric-grid{grid-template-columns:1fr 1fr;}
+}
+</style>
+</head>
+<body>
+<canvas id="starfield"></canvas>
+<div class="universe-glow"></div>
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<nav>
+  <div><div class="nb-n"><span class="L">LIRIA</span><span class="R"> RESEARCH</span></div><div class="nb-s">Emerging Markets · Futurist Bets</div></div>
+  <ul class="nav-links">
+    <li><a href="../">Home</a></li>
+    <li><a href="../publications/" class="nav-active">Publications</a></li>
+    <li><a href="../watchlist/">Watchlist</a></li>
+    <li><a href="../notes/">Notes</a></li>
+    <li><a href="../about/">About</a></li>
+  </ul>
+  <div class="npill">November 2026</div>
+</nav>
+<div class="pub-wrap" style="padding-top:80px;">
+  <a href="../publications/" class="pub-back">← Back to Publications</a>
+  <div class="pub-eyebrow">Emerging Markets · Update</div>
+  <div class="pub-h1">StoneCo: The Banking Pivot <em>Changes the Math</em></div>
+  <div class="pub-meta-row">
+    <span class="pub-badge">Bullish · On Watch</span>
+    <span class="pub-ticker-tag">STNE · NASDAQ · PT $14.5</span>
+    <span class="pub-date-tag">November 28, 2026</span>
+  </div>
+  <div class="byline">Published by <strong>LIRIA RESEARCH</strong> · Independent Equity Research</div>
+
+  <p class="lede">Two weeks after our initial coverage, the market is beginning to wake up to what we identified: <strong>StoneCo is no longer just a payments terminal business</strong>. The stock has rallied as the banking pivot narrative gains traction, but we believe the re-rating is still in its early innings. At $8.10, the market continues to price STNE as a declining acquirer play while ignoring the higher-margin, higher-multiple banking business now approaching critical mass.</p>
+
+  <p class="lede">The core thesis remains intact: consensus models embed approximately 15-18% banking revenue contribution through 2027, while management guidance and recent trends suggest a path toward 30%+ within twelve months. <strong>This mix shift fundamentally alters the valuation framework</strong>—and the gap versus Nu Holdings (NU) becomes increasingly difficult to justify as banking scales.</p>
+
+  <div class="callout">"The market is valuing STNE at roughly 6x forward earnings for a business where banking revenue—growing at an estimated 40%+ annually—now contributes higher margins than the core payments segment. The embedded terminal decline narrative is correct; the conclusion that this makes STNE uninvestable is not."</div>
+
+  <div class="sec">
+    <div class="sec-label">Unit Economics</div>
+    <div class="sec-title">The Banking Math That Consensus Misses</div>
+    <p>The traditional payments business operates at estimated take rates of approximately 1.8-2.2% with EBITDA margins in the mid-20s. This is the business the market understands—and correctly identifies as facing secular pressure from PIX instant payments and intensifying competition from PagSeguro (PAGS) and Mercado Pago.</p>
+    <p>But the banking segment operates on fundamentally different economics. <strong>Credit products carry estimated net interest margins of 15-20%</strong>, while deposit and insurance distribution contribute fee income at roughly 70%+ contribution margins. The blended banking margin structure is directionally similar to Nu's, yet STNE trades at a fraction of NU's valuation.</p>
+    <div class="metric-grid">
+      <div class="metric-cell">
+        <div class="metric-label">Banking Revenue Mix (Est.)</div>
+        <div class="metric-value g">~24%</div>
+        <div class="metric-note">Q3 2026, up from ~18% YoY</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-label">Banking Segment Margin</div>
+        <div class="metric-value g">~45%</div>
+        <div class="metric-note">Estimated contribution margin</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-label">P/E vs. NU Discount</div>
+        <div class="metric-value p">~75%</div>
+        <div class="metric-note">Forward earnings multiple gap</div>
+      </div>
+    </div>
+    <p>The inflection point we're watching: when banking crosses 30% of total revenue, the blended margin profile shifts meaningfully enough to force model revisions. We estimate this threshold could be reached by mid-2027, potentially earlier if credit growth accelerates.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Competitive Positioning</div>
+    <div class="sec-title">The Distribution Advantage Nobody Discusses</div>
+    <p>StoneCo's often-overlooked advantage is its existing merchant base of approximately 3.5 million active clients. Unlike pure-play digital banks that must acquire customers through expensive marketing, <strong>STNE can cross-sell banking products to merchants who already trust the platform</strong> for their payments infrastructure.</p>
+    <p>This captive distribution channel means banking customer acquisition costs are a fraction of standalone neobank CAC. Management has indicated that roughly 40% of active merchants have adopted at least one banking product—suggesting substantial runway for penetration deepening and product expansion.</p>
+    <p>The competitive moat here is real: Mercado Pago has similar distribution advantages through MercadoLibre's ecosystem, but PagSeguro's banking efforts have shown slower traction. Nu, while dominant in consumer banking, lacks the SMB merchant relationships that define STNE's addressable market.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Valuation Framework</div>
+    <div class="sec-title">Sum-of-the-Parts Reveals Hidden Value</div>
+    <p>Applying segment-appropriate multiples to STNE's business mix reveals significant undervaluation relative to current trading levels:</p>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Segment</th>
+          <th>Revenue Mix (Est.)</th>
+          <th>Peer Multiple</th>
+          <th>Implied Value</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Payments/Acquiring</td>
+          <td>~76%</td>
+          <td>5-7x EV/EBITDA</td>
+          <td>$4.50-5.50/share</td>
+        </tr>
+        <tr>
+          <td>Banking/Credit</td>
+          <td>~24%</td>
+          <td>12-18x EV/EBITDA</td>
+          <td class="tg">$6.00-9.00/share</td>
+        </tr>
+        <tr>
+          <td>Software (TON/Linx)</td>
+          <td>Minimal</td>
+          <td>3-5x Revenue</td>
+          <td>$1.50-2.50/share</td>
+        </tr>
+        <tr>
+          <td><strong>SOTP Fair Value</strong></td>
+          <td>—</td>
+          <td>—</td>
+          <td class="tg"><strong>$12.00-17.00</strong></td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Our $14.50 price target sits near the midpoint of this range, implying approximately 79% upside from current levels. The wide range reflects uncertainty around the banking segment's ultimate scale and margin trajectory—but even the low end suggests meaningful undervaluation.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Catalyst Path</div>
+    <div class="sec-title">What Gets the Stock Moving</div>
+    <p><strong>Near-term (Q4 2026):</strong> Banking revenue mix crossing 25% would validate the acceleration thesis. Management commentary on credit quality trends remains critical—any uptick in NPLs could derail the narrative.</p>
+    <p><strong>Medium-term (H1 2027):</strong> The 30% banking mix threshold represents the key re-rating catalyst. At this level, sell-side models must structurally shift from "payments company with banking optionality" to "fintech platform with diversified revenue streams."</p>
+    <p><strong>Longer-term:</strong> Potential strategic interest from larger financial institutions or Mercado Pago seeking to consolidate SMB payments in Brazil. While speculative, STNE's depressed valuation makes it an attractive target.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Risk Assessment</div>
+    <div class="sec-title">What Could Go Wrong</div>
+    <ul class="risk-list">
+      <li>
+        <div class="risk-dot h"></div>
+        <div>
+          <span class="risk-title">Credit Quality Deterioration</span>
+          <p class="risk-body">Brazilian SMB credit carries inherent risk. Any macro downturn or sector-specific stress could spike NPLs rapidly, forcing provision increases that erase banking segment profitability. The credit book has grown quickly—stress testing remains limited.</p>
+        </div>
+      </li>
+      <li>
+        <div class="risk-dot m"></div>
+        <div>
+          <span class="risk-title">PIX Disruption Accelerates</span>
+          <p class="risk-body">Brazil's instant payment system continues gaining merchant adoption. While STNE has integrated PIX into its ecosystem, sustained pressure on payment take rates could erode the core business faster than banking can scale to offset.</p>
+        </div>
+      </li>
+      <li>
+        <div class="risk-dot m"></div>
+        <div>
+          <span class="risk-title">Regulatory Intervention</span>
+          <p class="risk-body">Brazilian Central Bank oversight of fintech credit expansion remains a wildcard. New capital requirements or lending restrictions could constrain the banking growth trajectory that underpins our thesis.</p>
+        </div>
+      </li>
+      <li>
+        <div class="risk-dot l"></div>
+        <div>
+          <span class="risk-title">Currency Volatility</span>
+          <p class="risk-body">BRL weakness impacts dollar-denominated returns for ADR holders. While operational results are BRL-based, translation effects can mask underlying business momentum in reported earnings.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <div class="verdict-box">
+    <div class="verdict-label">Liria Verdict</div>
+    <div class="verdict-rating">Bullish · On Watch — PT $14.50 (79% upside)</div>
+    <div class="verdict-body">StoneCo remains our highest-conviction idea in Brazilian fintech. The banking pivot is working, the valuation gap versus peers is excessive, and the catalyst path is identifiable. We maintain "On Watch" designation pending Q4 results that confirm banking mix acceleration and stable credit metrics. The risk/reward at $8.10 is asymmetrically favorable for investors with a 12-18 month horizon and tolerance for emerging market volatility. Position sizing should reflect the binary nature of the credit quality risk.</div>
+  </div>
+</div>
+<div class="pub-footer-bar">
+  Liria Research · Independent equity research · For informational purposes only · Not investment advice · November 28, 2026
+</div>
+<script>
+(function(){
+  var cvs=document.getElementById('starfield'),ctx=cvs.getContext('2d'),W,H,stars=[],f=0;
+  function resize(){W=cvs.width=window.innerWidth;H=cvs.height=window.innerHeight;}
+  resize();window.addEventListener('resize',resize,{passive:true});
+  for(var i=0;i<280;i++)stars.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*0.7+0.1,op:Math.random()*0.4+0.05,tw:Math.random()*0.005+0.001,ph:Math.random()*Math.PI*2});
+  (function draw(){
+    ctx.clearRect(0,0,W,H);f++;
+    stars.forEach(function(s){var o=s.op+Math.sin(s.ph+f*s.tw)*0.07;ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fillStyle='rgba(255,255,255,'+Math.max(0,o)+')';ctx.fill();});
+    requestAnimationFrame(draw);
+  })();
+})();
+(function(){
+  var dot=document.getElementById('cursor'),ring=document.getElementById('cursor-ring');
+  if(!dot)return;
+  var mx=0,my=0,rx=0,ry=0;
+  document.addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;dot.style.left=mx+'px';dot.style.top=my+'px';});
+  (function a(){rx+=(mx-rx)*0.12;ry+=(my-ry)*0.12;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(a);})();
+})();
+</script>
+</body>
+</html>
