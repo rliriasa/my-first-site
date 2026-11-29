@@ -1,11 +1,11 @@
 {
   "decision": "update",
-  "ticker": "STNE",
-  "reasoning": "StoneCo is showing strong momentum (+4.9% today) with compelling news flow around its banking pivot narrative. At $8.10, the stock remains deeply discounted from historical highs, and the 'banking pivot' thesis represents a fundamental strategic shift worth reassessing. Brazil fintech dynamics and cross-read from NU's recent banking license developments make this timely.",
-  "title": "StoneCo: The Banking Pivot Changes the Math",
-  "angle": "Consensus still values STNE as a payments terminal business in secular decline, but the banking pivot transforms unit economics and TAM. Liria sees a potential re-rating catalyst as banking revenue mix inflects toward 30%+ of total revenue, compressing the valuation gap versus NU and traditional Brazilian banks.",
-  "rating": "Bullish \u00b7 On Watch",
-  "price_target": 14.5,
+  "ticker": "SSNLF",
+  "reasoning": "Samsung Electronics shows a +114.7% single-day move which is almost certainly a data anomaly or stock split adjustment, but the underlying news is substantive: CES 2027 humanoid robot announcement directly challenges Tesla's Optimus, while Huawei competitive pressure on chips and broader Korean market AI rally concerns create a complex thesis moment. The juxtaposition of defensive robotics pivot against semiconductor headwinds warrants a thesis recalibration.",
+  "title": "Samsung's Robotics Gambit: Chasing Optimus While Huawei Closes In",
+  "angle": "Consensus views Samsung's humanoid robot announcement as pure distraction from semiconductor struggles. Liria sees potential optionality \u2014 Samsung's manufacturing scale, sensor expertise, and display/battery vertical integration could make it a faster-to-market Optimus competitor than pure-play robotics startups, but only if management demonstrates willingness to cannibalize hardware margins for platform economics.",
+  "rating": "Cautious",
+  "price_target": 52,
   "word_count_target": 1000,
-  "date": "November 28, 2026"
+  "date": "November 29, 2026"
 }

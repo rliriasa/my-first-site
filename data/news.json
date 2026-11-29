@@ -1,6 +1,162 @@
 {
-  "updated": "2026-11-28T21:27:35.494439+00:00",
+  "updated": "2026-11-29T21:30:20.188539+00:00",
   "items": [
+    {
+      "ticker": "MELI",
+      "pillar": "em",
+      "date": "Nov 29, 2026",
+      "datetime": 1795964932,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "MercadoLibre (MELI) Rebound Puts Undervalued Narrative Back In Focus",
+      "summary": "MercadoLibre (MELI) has been back in focus after a sharp premarket move on 27 November 2026, when the stock jumped 6.3% in a broad market rebound. For context, MercadoLibre is rebounding sharply in the short term, with a 1-day share price return of 4.47% and a 7-day share price return of 13.13%. However, the 90-day sha",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=93f2df24340551056b8f2718fda87f5b2d8ae528a51fa94b0c3767e9f151cec1"
+    },
+    {
+      "ticker": "NU",
+      "pillar": "em",
+      "date": "Nov 29, 2026",
+      "datetime": 1795963712,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "EWZ: The Trabuco Call",
+      "summary": "Analyst rates EWZ a Buy as a short-term political trade: Trabuco may restore fiscal discipline, with consensus targets implying roughly 25% upside.",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=21d08ebf78c596b6f894231bf853ca0d8bfa7710d0797164aa67e28e19cafdf4"
+    },
+    {
+      "ticker": "MELI",
+      "pillar": "em",
+      "date": "Nov 29, 2026",
+      "datetime": 1795961208,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "MercadoLibre (MELI) Stock Could Be 49% Undervalued As Brazil Policy News Lifts Sentiment",
+      "summary": "MercadoLibre has seen its share price swing sharply in recent years, and with the stock now reflecting a 5 year return of 45.6%, investors are asking whether today\u2019s valuation lines up with the cash the business is expected to generate. With sentiment shifting around both Latin American policy news and technology theme",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=cfde20d4f12a0230c8041195d32b315d6af696d2e11563f716148bf49e99e12d"
+    },
+    {
+      "ticker": "RKLB",
+      "pillar": "fut",
+      "date": "Nov 29, 2026",
+      "datetime": 1795950587,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Deutsche Bank Sees a 2030 \u201cLaunch Deficit\u201d if SpaceX Keeps Starship for Itself. That\u2019s Rocket Lab\u2019s Opening",
+      "summary": "Key TakeawaysNotes from a Deutsche Bank space summit see a \u201claunch deficit\u201d of up to 100 Falcon 9-equivalent launches by 2030 if SpaceX keeps Starship for itself. SpaceX\u2019s launch customers, like AST SpaceMobile and Planet Labs, would need other rides.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=a427224ded52960ef6e5ab8a8e218e1e697af2103b9e54541edf6a5516794498"
+    },
+    {
+      "ticker": "MELI",
+      "pillar": "em",
+      "date": "Nov 29, 2026",
+      "datetime": 1795946483,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "MercadoLibre: A Growth Stock With A Repricing Catalyst",
+      "summary": "Analyst rates MercadoLibre a Buy at 28.9x forward earnings, 38% below its historical P/E, as e-commerce and fintech growth may lift margins long term.",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=2dd51b26af4c4d3cc44f8f386d8511ddbdea929911f406f3efaaccd58375d901"
+    },
+    {
+      "ticker": "OKLO",
+      "pillar": "fut",
+      "date": "Nov 29, 2026",
+      "datetime": 1795937102,
+      "tag": "bear",
+      "tagLabel": "Bearish",
+      "headline": "Oklo Wants to Make Nuclear Fuel for Other Companies. Could That Be Its First Real Revenue?",
+      "summary": "Oklo could sell nuclear fuel before selling electricity.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=2adc0a456357606a38df318c7589d73187936e9f83cf4a99cd08b5437daa7dd6"
+    },
+    {
+      "ticker": "OKLO",
+      "pillar": "fut",
+      "date": "Nov 29, 2026",
+      "datetime": 1795936124,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Does Oklo (OKLO) Stock Trade Below Fair Value After AI Power Deals?",
+      "summary": "Oklo has swung sharply in recent years, and with fresh attention on its role in powering energy hungry AI data centers, investors are asking whether the current US$20.85 share price lines up with what its balance sheet actually supports through book value. The question is whether the story now priced into Oklo stock is",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=0d9f464c3138192cdb01339a25d0fc28b12ed43ab2f55216213f6d1315cbe14b"
+    },
+    {
+      "ticker": "SSNLF",
+      "pillar": "em",
+      "date": "Nov 29, 2026",
+      "datetime": 1795927390,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "Samsung Electronics to Unveil Humanoid Robot at CES 2027, Challenging Tesla's Optimus: Report",
+      "summary": "Samsung is preparing to unveil its humanoid robot as competition intensifies among global technology companies pursuing factory automation.",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=e2fac0dab5abd918ea524a092375337b827cfe2fdc1fd5f4bf4bbae6d1af87ba"
+    },
+    {
+      "ticker": "SSNLF",
+      "pillar": "em",
+      "date": "Nov 29, 2026",
+      "datetime": 1795925901,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "South Korean stocks face uncertain 2027 as AI-driven rally unravels",
+      "summary": "Investing.com -- South Korean equities face a challenging outlook heading into 2027 after a record $154 billion in foreign capital outflows and weakening confidence in artificial intelligence investments erased much of this year\u2019s extraordinary rally.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=36e228f601a81d88815787ec9beafd5acb76470e4b3c3c64fe88310e96d12ba7"
+    },
+    {
+      "ticker": "NU",
+      "pillar": "em",
+      "date": "Nov 28, 2026",
+      "datetime": 1795903598,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "Nu Holdings (NU) Stock Gets Fair Value Trim As Analysts Recalibrate Targets",
+      "summary": "Nu Holdings is back in focus after the assessed fair value shifted from US$18.21 to US$17.28 per share, a tweak that has caught the attention of investors tracking price targets closely. This adjustment lines up with recent analyst commentary, which combines optimism about long term neobanking trends with more cautious",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=392c817c58f3d20b963a2e78224532c0269d0a99a8f03917989b555f0b425ec7"
+    },
+    {
+      "ticker": "NU",
+      "pillar": "em",
+      "date": "Nov 28, 2026",
+      "datetime": 1795900170,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Sterling Infrastructure And 2 Fast Growing Stocks To Watch",
+      "summary": "High interest rates are pressuring housing and borrowing costs, yet analysts still expect a group of financially solid US companies to grow earnings strongly over the next three years. That mix of resilience and growth potential is rare when money stays expensive. This article walks through three stocks from this high ",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=a672173a12a540d251e420323cf1f7f64e53ff0f2da8d8561354b440a2334240"
+    },
+    {
+      "ticker": "MELI",
+      "pillar": "em",
+      "date": "Nov 28, 2026",
+      "datetime": 1795899689,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "MercadoLibre Soars 13% in a Week as Brazil Cheers Lula\u2019s Finance Minister Pick. Is the Bottom In?",
+      "summary": "Key TakeawaysMercadoLibre stock is up 13% in the past week, off a 52-week low, after Lula picked Bradesco chairman Luiz Carlos Trabuco as Brazil\u2019s next finance minister. Brazilian stocks rallied on the pick, Bradesco and Nu among them, so much of the bounce was a bet on Brazil.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=fafeaff38a01b4054f0fcee7447078ac825424397df03fa3af1c6cd00c67b099"
+    },
+    {
+      "ticker": "SSNLF",
+      "pillar": "em",
+      "date": "Nov 28, 2026",
+      "datetime": 1795889220,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Huawei is coming for the chip that made three giants rich",
+      "summary": "Huawei is designing high-bandwidth memory to replace supply US rules have blocked. The design looks strong. Production is the hard part.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=8356295a2f87b9f23907d9c3eafd7c3b77839bf1c5a9c9559911a5c66cd1e4f2"
+    },
     {
       "ticker": "RKLB",
       "pillar": "fut",
@@ -24,6 +180,30 @@
       "summary": "Michael Burry, the Scion Asset Management founder made famous by The Big Short, spent much of the past year placed against the AI trade. He has now closed most of those placed. Bloomberg reported that Burry dropped his put options on the Nasdaq 100 and now holds more long equity positions than short ones. He [\u2026]",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=6f2c111af251459b472d174eeca63c017a35acd9add0c4abd4a5104e5b82ce02"
+    },
+    {
+      "ticker": "SSNLF",
+      "pillar": "em",
+      "date": "Nov 28, 2026",
+      "datetime": 1795878539,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Samsung Electronics (KOSE:A005930) Extends Watch Health Features, Is The Stock Still Cheap?",
+      "summary": "Galaxy Watch health upgrade and Samsung Electronics stock Samsung Electronics (KOSE:A005930) just pushed a major health tracking update from its newest wearables to the Galaxy Watch8 line, a move that keeps investors focused on how its ecosystem strategy might feed into long term hardware engagement. Recent trading tel",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=21d0e3ecf136f4691a6472c201fae5dcf8d144c8e9c302565328364ae4cdd13f"
+    },
+    {
+      "ticker": "STNE",
+      "pillar": "em",
+      "date": "Nov 28, 2026",
+      "datetime": 1795874776,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "StoneCo (STNE) Stock May Be Below Fair Value On Earnings",
+      "summary": "StoneCo shares have swung sharply in recent years, and the latest moves leave investors asking whether the current US$8.10 price lines up with what the business is actually earning. With the stock\u2019s history of big gains and setbacks, the key issue now is how much of those swings are reflected in its earnings power rath",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=e988e9224b2efa79bd479dba99847506ca45ccf6ea909a5b0e623dd55efe18a9"
     },
     {
       "ticker": "OKLO",
@@ -74,6 +254,18 @@
       "url": "https://finnhub.io/api/news?id=f35551a9de21629b7082f723c62fdd98974dbc18ab6e65e1f36a8d2e6a6a0a85"
     },
     {
+      "ticker": "RKLB",
+      "pillar": "fut",
+      "date": "Nov 28, 2026",
+      "datetime": 1795867200,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "MarketBeat Week in Review - Nov. 23 - Nov. 27",
+      "summary": "A volatile holiday week saw the Dow top 50,000 and AI stocks swing sharply, as MarketBeat recaps its top stories on earnings, dividends, M&A deals, and analyst calls across multiple sectors.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=b43595c1a3f1de460b9f046dc08c2466c4ca168e1d76af2428036ac725d76708"
+    },
+    {
       "ticker": "ASTS",
       "pillar": "fut",
       "date": "Nov 28, 2026",
@@ -122,18 +314,6 @@
       "url": "https://finnhub.io/api/news?id=fd4a80aef89f4a2f04d264ef1b5884611c75abc9b761f7acfb46de0aec156763"
     },
     {
-      "ticker": "SSNLF",
-      "pillar": "em",
-      "date": "Nov 28, 2026",
-      "datetime": 1795842379,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Taiwan, South Korea share chip whiplash but not the factory boom",
-      "summary": "IntelliNews summary: Taiwan's October industrial output rose 29. 8% y/y to a record, with computers, electronic and optical products up 130.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f9366a59064210a1e4e817df1ddfc5feee94e74ca1af6eb2bca5e52d6da3931b"
-    },
-    {
       "ticker": "IBN",
       "pillar": "em",
       "date": "Nov 27, 2026",
@@ -170,18 +350,6 @@
       "url": "https://finnhub.io/api/news?id=d44fa8254e0b2128a454a26009cd0b09a6a4cd966529552b89fe5c8a54ca797f"
     },
     {
-      "ticker": "SSNLF",
-      "pillar": "em",
-      "date": "Nov 27, 2026",
-      "datetime": 1795807692,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "Samsung Electronics Stocks Jump 4.55% as Seoul Rallies on Stabilization Hopes",
-      "summary": "The KOSPI surged 4.34% as authorities weighed expanding a market fund, while a U.S. chip tariff exemption eased trade worries.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=0793bd427232b2c61dba6b536103225e1e135f8f0a110d0d283bc838a2e8e7d9"
-    },
-    {
       "ticker": "LUNR",
       "pillar": "fut",
       "date": "Nov 27, 2026",
@@ -204,18 +372,6 @@
       "summary": "After a 74% drop, Redwire stock could be a buy.",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=ffa300b1bdd2b365d46a6f4de89a9f571a39fd0368bd55a3675f6bdfcfd44955"
-    },
-    {
-      "ticker": "MELI",
-      "pillar": "em",
-      "date": "Nov 27, 2026",
-      "datetime": 1795805583,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "'Big Short' Investor Michael Burry Thinks This Chinese Stock Is Worth About 60% More Than Its Price. Should You Buy?",
-      "summary": "Burry has stopped betting against the Nasdaq and is putting his money into cheap stocks overseas, led by one Chinese e-commerce giant.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=e39670b43de212afa9bc8981ec9c110436a8d8787d6ca8b38ae96e3ebdedba00"
     },
     {
       "ticker": "LUNR",
@@ -266,30 +422,6 @@
       "url": "https://finnhub.io/api/news?id=9fd9437aeeaa8e330e7018baf319eeb20ba8567946803dda86173c3e7aa6c947"
     },
     {
-      "ticker": "SSNLF",
-      "pillar": "em",
-      "date": "Nov 27, 2026",
-      "datetime": 1795799608,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "Micron Faces New AI Memory Threat as Huawei Develops HBM Chip",
-      "summary": "Huawei is developing custom high-bandwidth memory technology.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=9f86b96d2875ab015dbb7e3009c3931f54c5f4c5a0fd9c62ef25fe32963e20c9"
-    },
-    {
-      "ticker": "OKLO",
-      "pillar": "fut",
-      "date": "Nov 27, 2026",
-      "datetime": 1795799427,
-      "tag": "bear",
-      "tagLabel": "Bearish",
-      "headline": "NuScale Is Still Down 33% in a Month. Will SMR Stock Hit $2 or $5 First?",
-      "summary": "NuScale holds the only NRC design certification among small modular reactor developers and $1.9 billion in cash, yet its revenue has nearly vanished. One unsigned power deal could decide which way the stock breaks, and the clock is ticking.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=6b3d2027299354425433a8b7a5a5777344b5de4d070115b5bd905c4e0e78db60"
-    },
-    {
       "ticker": "NU",
       "pillar": "em",
       "date": "Nov 27, 2026",
@@ -300,30 +432,6 @@
       "summary": "Nu Holdings and SoFi are expanding their fintech footprints, but differences in profitability, credit quality and earnings growth could give one stock an edge.",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=7f8107d4ae055aa62d2b67ff37cdc8d13b93eb3a7e52a356880ea472e82c106a"
-    },
-    {
-      "ticker": "NU",
-      "pillar": "em",
-      "date": "Nov 27, 2026",
-      "datetime": 1795797936,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Bladex (BLX) Stock Is Up 4.4% Today as Latin America Names Rally",
-      "summary": "Bladex shares rose 4.4% on Friday, Nov. 27, without company-specific news, as the broader market and Latin America-linked stocks rallied.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=9e01dc2ebf1e76f29493dc53585a657f8e8557d58b7976b6f47ac4b695254d76"
-    },
-    {
-      "ticker": "OKLO",
-      "pillar": "fut",
-      "date": "Nov 27, 2026",
-      "datetime": 1795797302,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "Should You Invest $2,000 in Oklo Right Now?",
-      "summary": "Oklo is down but not out. Should you buy the dip on this nuclear energy stock?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=43fe6b2d94c732d271484520b86e968eca2ad3e8d2f40612efcbe45f7ee18a38"
     },
     {
       "ticker": "LUNR",
@@ -350,7 +458,7 @@
       "url": "https://finnhub.io/api/news?id=5af650381bf395e89e2b596b7a58be3d65163615d795725baaaecdd3799ecd5b"
     },
     {
-      "ticker": "MELI",
+      "ticker": "STNE",
       "pillar": "em",
       "date": "Nov 27, 2026",
       "datetime": 1795794316,
@@ -422,7 +530,7 @@
       "url": "https://finnhub.io/api/news?id=8d026fedf86d55a4c8650e557ce178934ed160b06e476294b4b6553d8d273e36"
     },
     {
-      "ticker": "MELI",
+      "ticker": "STNE",
       "pillar": "em",
       "date": "Nov 27, 2026",
       "datetime": 1795791610,
@@ -432,18 +540,6 @@
       "summary": "Patria Investments shares rose 6.7% on Friday, Nov. 27, as stocks rallied and Latin America-linked names jumped, with no company-specific news.",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=d7e4a2db3b56672248279298a60d9b7a9a13d620a8097c06988b8a9673fcb8d7"
-    },
-    {
-      "ticker": "NU",
-      "pillar": "em",
-      "date": "Nov 27, 2026",
-      "datetime": 1795791447,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "Chip stocks lead a Black Friday rally, but Nvidia misses out: AlphaCheck",
-      "summary": "Stocks rose on Friday as the AI trade rebounded amid a low-volume trading day.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=00f041207782412a959d2841b9a6467797afedac8c7e0e93fcaf0c44c8659a0c"
     },
     {
       "ticker": "ASTS",
@@ -458,19 +554,7 @@
       "url": "https://finnhub.io/api/news?id=df305c9eba2e5b22edb00176401cc47e91bb4ad3911b88b9363abe2ebb9023cb"
     },
     {
-      "ticker": "MELI",
-      "pillar": "em",
-      "date": "Nov 27, 2026",
-      "datetime": 1795789859,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "10 Best Strong Buy Stocks to Buy and Hold For the Next 5 Years",
-      "summary": "The S&P 500 fell 3.7% on Friday, November 20, its seventh straight losing session and its longest losing streak since the pandemic crash, according to Jared Blikre, global markets and data editor at Yahoo Finance. The index closed in correction territory, about $8 trillion below its October 6 record, and the Nasdaq-100",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=eef881198030e52fb9f50458b101534094e5dd3c80daeedb194d970ab21e8f00"
-    },
-    {
-      "ticker": "RKLB",
+      "ticker": "ASTS",
       "pillar": "fut",
       "date": "Nov 27, 2026",
       "datetime": 1795788292,
@@ -480,18 +564,6 @@
       "summary": "Three space stocks are rallying into the holiday, but only one just got a brutal analyst reset. Is Berenberg's caution on a satellite darling a warning for the whole sector, or just one rocket away from irrelevance?",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=258c25df3bdf2c35ee758116746259b31e1cf1e9994174e2a74765307da21a5b"
-    },
-    {
-      "ticker": "STNE",
-      "pillar": "em",
-      "date": "Nov 27, 2026",
-      "datetime": 1795788018,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "PagSeguro (PAGS) Stock Jumps 12.4% Premarket Without Company News",
-      "summary": "On Friday, Nov. 27, PagSeguro shares rose 12.4% in premarket trading without company-specific news.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f983a48603523f89920be938a9021b7c7ae8759e9918e1fbc5a684c4caec95f2"
     },
     {
       "ticker": "IONQ",
@@ -528,78 +600,6 @@
       "summary": "UBER's gross bookings surge 20% in Q3, fueled by higher trip volumes and strong demand, while an upbeat Q4 outlook signals continued growth despite FX woes.",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=10ba8565357523243e20f79896151aebdc9b20e229813d3294a3971281e72341"
-    },
-    {
-      "ticker": "IONQ",
-      "pillar": "fut",
-      "date": "Nov 27, 2026",
-      "datetime": 1795786453,
-      "tag": "bear",
-      "tagLabel": "Bearish",
-      "headline": "Why Is IonQ Stock Surging on Friday?",
-      "summary": "Find out why IonQ (NYSE: IONQ) stock is rising on Friday, driven by a broader technology sector rebound, recent selloff context, and analyst price target data.",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=5d8aee5b3a160b6a206b874d78fd9b009913f6097c66683ee3aa83aa974e6de1"
-    },
-    {
-      "ticker": "IONQ",
-      "pillar": "fut",
-      "date": "Nov 27, 2026",
-      "datetime": 1795785540,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "Here's How QBTS' Dual-Platform Roadmap Broadens Market Opportunities",
-      "summary": "D-Wave is broadening its quantum computing opportunities through advances in annealing and gate-model technologies, targeting larger and fault-tolerant systems.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=96836f360f3217d0594b918500860e3b8413d0fb08552eb1764a5671dec9f7ba"
-    },
-    {
-      "ticker": "SSNLF",
-      "pillar": "em",
-      "date": "Nov 27, 2026",
-      "datetime": 1795783975,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "SK hynix: The Market Is Pricing In An Earnings Crash That Isn't Coming",
-      "summary": "Analyst rates SK hynix Inc. a Strong Buy at 2.7x forward earnings versus its 3.8x historical multiple; AI demand could drive triple-digit sales growth.",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=9b77b486c3024938ec36fa015660bb75a094b93e71ba31230e268936735e60db"
-    },
-    {
-      "ticker": "ASTS",
-      "pillar": "fut",
-      "date": "Nov 27, 2026",
-      "datetime": 1795783549,
-      "tag": "bear",
-      "tagLabel": "Bearish",
-      "headline": "Berenberg Just Cut Its AST SpaceMobile Target From $92 to $30",
-      "summary": "Key TakeawaysBerenberg downgraded AST SpaceMobile to Hold from Buy and cut its price target to $30 from $92, citing satellite launch delays. Three BlueBirds are still waiting on a launch date from SpaceX, and the next three are booked on Blue Origin\u2019s New Glenn, which hasn\u2019t flown since an explosion on its pad in May.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=04d306e490239eaea2f06da08fa018b463a363ed91ffcf49b77eeab50b96ab97"
-    },
-    {
-      "ticker": "JOBY",
-      "pillar": "fut",
-      "date": "Nov 27, 2026",
-      "datetime": 1795783276,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "What Could Derail Joby Aviation Stock?",
-      "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=dad5240aa94c8d0c58d24d8cf060674fa08096cfc22d8d91d0f017686b8fe7bb"
-    },
-    {
-      "ticker": "RKLB",
-      "pillar": "fut",
-      "date": "Nov 27, 2026",
-      "datetime": 1795781702,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "SpaceX Cratered 13.5% This Month: Near 300% Returns to Materialize at Today\u2019s Price According to this Pro Analyst",
-      "summary": "County boards are balking at SpaceX's gigawatt-scale AI data centers while merger whispers swirl, yet analysts keep raising their earnings estimates. One Wall Street voice sees a far bigger payoff than anyone else, but its math hinges on a fragile assumption.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=6b4f77f3f9fecd965a4b835d12518b7e69eee16e2012a2786faff54194cd0145"
     }
   ]
 }

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Samsung's Robotics Gambit: Chasing Optimus While Huawei Closes In · Liria Research</title>
+<link rel="stylesheet" href="../styles.css"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+#starfield{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none;}
+.universe-glow{position:fixed;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,0.025) 0%,transparent 70%);top:40%;left:50%;transform:translate(-50%,-50%);pointer-events:none;z-index:0;animation:breathe 8s ease-in-out infinite;}
+@keyframes breathe{0%,100%{opacity:.6;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.18)}}
+#cursor{position:fixed;width:6px;height:6px;background:#fff;border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);mix-blend-mode:difference;}
+#cursor-ring{position:fixed;width:32px;height:32px;border:1px solid rgba(255,255,255,0.5);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);}
+.pub-wrap{position:relative;z-index:1;max-width:800px;margin:0 auto;padding:80px 64px 100px;}
+.pub-back{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,0.35);text-decoration:none;margin-bottom:48px;transition:color .15s;}
+.pub-back:hover{color:rgba(255,255,255,0.7);}
+.pub-eyebrow{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--grn);margin-bottom:16px;display:flex;align-items:center;gap:10px;}
+.pub-eyebrow::before{content:'';display:block;width:3px;height:14px;background:var(--grn);flex-shrink:0;}
+.pub-h1{font-family:var(--font-ui);font-size:clamp(28px,4vw,44px);font-weight:300;line-height:1.1;letter-spacing:-.04em;color:var(--t1);margin-bottom:24px;max-width:640px;}
+.pub-h1 em{font-family:var(--font-serif);font-style:italic;color:var(--grn);}
+.pub-meta-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:48px;padding-bottom:32px;border-bottom:1px solid var(--border);}
+.pub-badge{font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;padding:5px 12px;border-radius:100px;border:1px solid rgba(74,222,128,0.35);color:var(--grn);background:rgba(74,222,128,0.06);}
+.pub-ticker-tag{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--t4);}
+.pub-date-tag{font-size:9px;color:var(--t4);margin-left:auto;}
+.byline{font-size:11px;color:var(--t4);letter-spacing:.06em;margin-bottom:32px;}
+.byline strong{color:rgba(255,255,255,0.5);}
+.lede{font-size:16px;line-height:1.9;color:var(--t2);margin-bottom:18px;font-weight:300;}
+.lede strong{font-weight:500;color:var(--t1);}
+.callout{font-family:var(--font-serif);font-size:18px;line-height:1.85;color:var(--t2);margin:32px 0;padding-left:20px;border-left:3px solid var(--grn);font-style:italic;}
+.sec{margin-top:52px;}
+.sec-label{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--grn);margin-bottom:6px;}
+.sec-title{font-family:var(--font-ui);font-size:20px;font-weight:300;color:var(--t1);margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid var(--border);letter-spacing:-.02em;}
+p{color:var(--t2);margin-bottom:14px;font-weight:300;font-size:14.5px;line-height:1.8;}
+p strong{color:var(--t1);font-weight:500;}
+.metric-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);margin:24px 0;}
+.metric-cell{background:rgba(255,255,255,0.02);padding:20px 16px;}
+.metric-label{font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--t4);margin-bottom:8px;}
+.metric-value{font-family:var(--font-serif);font-size:30px;font-weight:400;line-height:1;margin-bottom:4px;color:var(--t1);}
+.metric-note{font-size:10px;color:var(--t3);}
+.metric-value.g{color:var(--grn);}
+.metric-value.p{color:var(--pur);}
+.data-table{width:100%;border-collapse:collapse;margin:20px 0;font-size:12.5px;}
+.data-table thead th{color:var(--t4);font-size:9px;letter-spacing:.12em;text-transform:uppercase;padding:10px 14px;text-align:left;font-weight:400;border-bottom:1px solid var(--border-med);background:rgba(255,255,255,0.02);}
+.data-table thead th:not(:first-child){text-align:right;}
+.data-table tbody td{padding:10px 14px;border-bottom:1px solid var(--border);color:var(--t2);font-weight:300;}
+.data-table tbody td:not(:first-child){text-align:right;}
+.data-table tbody tr:last-child td{border-bottom:none;}
+.tg{color:var(--grn);font-weight:500;}
+.tp{color:var(--pur);font-weight:500;}
+.risk-list{list-style:none;margin:16px 0;}
+.risk-list li{display:flex;gap:14px;align-items:flex-start;padding:18px 0;border-bottom:1px solid var(--border);}
+.risk-list li:last-child{border-bottom:none;}
+.risk-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-top:7px;}
+.risk-dot.h{background:#e05c5c;}
+.risk-dot.m{background:#d4923a;}
+.risk-dot.l{background:var(--grn);}
+.risk-title{color:var(--t1);font-size:13.5px;font-weight:400;margin-bottom:6px;display:block;}
+.risk-body{color:var(--t3);font-size:13px;line-height:1.75;font-weight:300;}
+.verdict-box{margin-top:48px;border:1px solid var(--border-med);border-left:3px solid var(--grn);padding:28px 32px;background:rgba(255,255,255,0.02);}
+.verdict-label{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--grn);margin-bottom:10px;}
+.verdict-rating{font-family:var(--font-ui);font-size:20px;font-weight:300;color:var(--t1);margin-bottom:14px;letter-spacing:-.02em;}
+.verdict-body{font-size:13.5px;color:var(--t2);line-height:1.85;font-weight:300;}
+.pub-footer-bar{border-top:1px solid var(--border);padding:24px 64px;font-size:10px;color:var(--t4);line-height:1.65;letter-spacing:.02em;margin-top:80px;}
+@media(max-width:640px){
+  .pub-wrap{padding:48px 24px 80px;}
+  .pub-footer-bar{padding:20px 24px;}
+  .metric-grid{grid-template-columns:1fr 1fr;}
+}
+</style>
+</head>
+<body>
+<canvas id="starfield"></canvas>
+<div class="universe-glow"></div>
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<nav>
+  <div><div class="nb-n"><span class="L">LIRIA</span><span class="R"> RESEARCH</span></div><div class="nb-s">Emerging Markets · Futurist Bets</div></div>
+  <ul class="nav-links">
+    <li><a href="../">Home</a></li>
+    <li><a href="../publications/" class="nav-active">Publications</a></li>
+    <li><a href="../watchlist/">Watchlist</a></li>
+    <li><a href="../notes/">Notes</a></li>
+    <li><a href="../about/">About</a></li>
+  </ul>
+  <div class="npill">November 2026</div>
+</nav>
+<div class="pub-wrap" style="padding-top:80px;">
+  <a href="../publications/" class="pub-back">← Back to Publications</a>
+  <div class="pub-eyebrow">Emerging Markets · Update</div>
+  <div class="pub-h1">Samsung's Robotics Gambit: Chasing Optimus While <em>Huawei Closes In</em></div>
+  <div class="pub-meta-row">
+    <span class="pub-badge">Cautious</span>
+    <span class="pub-ticker-tag">SSNLF · OTC  ·  PT $52</span>
+    <span class="pub-date-tag">November 29, 2026</span>
+  </div>
+  <div class="byline">Published by <strong>LIRIA RESEARCH</strong> · Independent Equity Research</div>
+
+  <p class="lede">Eight months ago, we upgraded Samsung to Bullish on the HBM opportunity. <strong>Today, we downgrade to Cautious with a price target of $52</strong> — a roughly 63% reduction from current levels. The CES 2027 humanoid robot announcement changes our calculus, but not in the direction management hopes.</p>
+
+  <p class="lede">Samsung's pivot toward embodied AI represents either a visionary platform play or an expensive distraction from existential semiconductor challenges. <strong>We see elements of both.</strong> The company possesses genuine structural advantages in robotics — vertical integration across displays, batteries, sensors, and manufacturing scale — but current valuation assumes the semiconductor business stabilizes while robotics optionality comes free. Neither assumption holds under scrutiny.</p>
+
+  <p class="lede">Meanwhile, Huawei's aggressive push into HBM territory threatens Samsung's core profit engine. The robotics announcement feels less like strategic expansion and more like narrative management for a company losing ground on multiple fronts.</p>
+
+  <div class="callout">"Samsung has the manufacturing DNA to build humanoid robots at scale. What it lacks is the software-first culture required to monetize them. Tesla sells Optimus as a platform; Samsung will sell hardware at declining margins."</div>
+
+  <div class="sec">
+    <div class="sec-label">Semiconductor Situation</div>
+    <div class="sec-title">The HBM Thesis Has Deteriorated</div>
+    <p>Our March note highlighted Samsung's potential to capture HBM4 demand from Nvidia and Tesla. That thesis assumed Samsung could close the yield gap with SK Hynix within 12-18 months. <strong>It hasn't.</strong> Industry checks suggest Samsung's HBM3E yields remain approximately 15-20 percentage points below SK Hynix, translating to meaningful cost disadvantages per wafer.</p>
+    <p>More concerning: Huawei's semiconductor subsidiary is now aggressively targeting the HBM market with state backing. While Huawei's current capabilities lag Samsung by roughly two generations, the trajectory matters. Samsung faces a pincer movement — premium customers defecting to SK Hynix while Huawei commoditizes the mid-tier.</p>
+    <div class="metric-grid">
+      <div class="metric-cell">
+        <div class="metric-label">HBM Yield Gap</div>
+        <div class="metric-value p">~17%</div>
+        <div class="metric-note">vs. SK Hynix (est.)</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-label">Memory Revenue</div>
+        <div class="metric-value">-8%</div>
+        <div class="metric-note">YoY Q3 2026</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-label">Foundry Share</div>
+        <div class="metric-value p">12%</div>
+        <div class="metric-note">Down from ~17% in 2024</div>
+      </div>
+    </div>
+    <p>The AI leadership reshuffle announced last month signals internal acknowledgment of these challenges. But organizational change takes quarters to manifest in execution — time Samsung may not have as customers lock in HBM4 supply agreements for 2027-2028.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Robotics Analysis</div>
+    <div class="sec-title">Real Assets, Wrong Business Model</div>
+    <p>Consensus dismisses Samsung's robotics announcement as pure distraction. <strong>We partially disagree.</strong> Samsung possesses underappreciated assets for humanoid robot development:</p>
+    <p><strong>Vertical integration:</strong> Samsung manufactures OLED displays (potential robot interfaces), solid-state batteries (power systems), image sensors, and actuator components. This internal supply chain could reduce bill-of-materials costs by an estimated 20-30% versus pure-play robotics startups sourcing from multiple vendors.</p>
+    <p><strong>Manufacturing scale:</strong> Samsung's Vietnamese and Indian production facilities could theoretically produce humanoid robots at volumes exceeding 100,000 units annually within 24 months of product finalization — faster scaling than any robotics startup.</p>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Robotics Competitor</th>
+          <th>Est. 2027 Units</th>
+          <th>Vertical Integration</th>
+          <th>Software Ecosystem</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Tesla Optimus</td>
+          <td class="tg">50,000+</td>
+          <td>High</td>
+          <td class="tg">Strong</td>
+        </tr>
+        <tr>
+          <td>Figure AI</td>
+          <td>5,000</td>
+          <td>Low</td>
+          <td>Moderate</td>
+        </tr>
+        <tr>
+          <td>Samsung (projected)</td>
+          <td>TBD</td>
+          <td class="tg">High</td>
+          <td class="tp">Weak</td>
+        </tr>
+        <tr>
+          <td>Boston Dynamics</td>
+          <td>2,000</td>
+          <td>Moderate</td>
+          <td>Moderate</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>The critical weakness: <strong>software and ecosystem.</strong> Tesla's Optimus value proposition extends beyond hardware to FSD-derived AI, Dojo training infrastructure, and eventual integration with Tesla's energy and automotive platforms. Samsung has no equivalent software moat. Its Bixby assistant remains an industry punchline. Its SmartThings platform lacks the stickiness of Apple or Google ecosystems.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Strategic Assessment</div>
+    <div class="sec-title">The Cannibalization Problem</div>
+    <p>For Samsung's robotics bet to generate meaningful shareholder value, management must embrace platform economics over hardware margins. This requires cannibalizing existing businesses — selling robots at or below cost to capture data and ecosystem lock-in.</p>
+    <p><strong>Samsung's history suggests it won't.</strong> The company has consistently prioritized component margins over platform value. Galaxy smartphones remain hardware-first products despite a decade of ecosystem development. Samsung Pay trails Apple Pay and Google Pay in user engagement despite earlier market entry.</p>
+    <p>The CES 2027 prototype will likely showcase impressive hardware. But without a credible software roadmap and demonstrated willingness to sacrifice short-term margins, the robotics division will become another cost center rather than a growth driver.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Valuation</div>
+    <div class="sec-title">Pricing the Downside</div>
+    <p>Our $52 price target applies a roughly 0.7x multiple to estimated book value, reflecting deteriorating returns on capital in the memory business and uncertain robotics payoffs. This compares to Samsung's historical range of 0.8-1.4x book value.</p>
+    <div class="metric-grid">
+      <div class="metric-cell">
+        <div class="metric-label">Current Price</div>
+        <div class="metric-value">$140</div>
+        <div class="metric-note">As of Nov 29, 2026</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-label">Price Target</div>
+        <div class="metric-value g">$52</div>
+        <div class="metric-note">~63% downside</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-label">P/B Multiple</div>
+        <div class="metric-value">0.7x</div>
+        <div class="metric-note">Est. forward book</div>
+      </div>
+    </div>
+    <p>We acknowledge significant optionality exists if Samsung demonstrates: (1) HBM yield parity with SK Hynix, (2) a coherent robotics software strategy, or (3) meaningful Huawei containment through geopolitical channels. None appear likely within our 12-month investment horizon.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Risk Assessment</div>
+    <div class="sec-title">Key Risks to Thesis</div>
+    <ul class="risk-list">
+      <li>
+        <div class="risk-dot h"></div>
+        <div>
+          <span class="risk-title">HBM Yield Breakthrough</span>
+          <p class="risk-body">Samsung has demonstrated episodic manufacturing breakthroughs historically. A sudden yield improvement could restore Nvidia qualification and materially change the semiconductor outlook within quarters.</p>
+        </div>
+      </li>
+      <li>
+        <div class="risk-dot m"></div>
+        <div>
+          <span class="risk-title">Robotics Partnership Announcement</span>
+          <p class="risk-body">A strategic partnership with a software-strong player (Google, Microsoft, or a leading AI lab) could address Samsung's ecosystem weakness. CES 2027 may reveal undisclosed collaborations.</p>
+        </div>
+      </li>
+      <li>
+        <div class="risk-dot m"></div>
+        <div>
+          <span class="risk-title">Huawei Export Controls</span>
+          <p class="risk-body">Expanded U.S. semiconductor restrictions on Huawei could slow Chinese HBM development, reducing competitive pressure on Samsung's memory business.</p>
+        </div>
+      </li>
+      <li>
+        <div class="risk-dot l"></div>
+        <div>
+          <span class="risk-title">Korean Won Depreciation</span>
+          <p class="risk-body">Significant won weakness would improve Samsung's export competitiveness and boost translated earnings, though currency effects typically prove transitory.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <div class="verdict-box">
+    <div class="verdict-label">Liria Verdict</div>
+    <div class="verdict-rating">Cautious · PT $52 · Downgrade from Bullish</div>
+    <div class="verdict-body">Samsung's robotics pivot contains genuine strategic logic — vertical integration advantages are real. But the announcement arrives as semiconductor fundamentals deteriorate and Huawei accelerates. We see a company spreading resources across too many battlefronts without clear competitive advantage on any. The stock prices in HBM recovery and robotics optionality simultaneously; we believe investors receive neither at current levels. Wait for evidence of software ecosystem commitment or HBM yield parity before reconsidering. Remove from Watchlist pending strategic clarity.</div>
+  </div>
+</div>
+<div class="pub-footer-bar">
+  Liria Research · Independent equity research · For informational purposes only · Not investment advice · November 29, 2026
+</div>
+<script>
+(function(){
+  var cvs=document.getElementById('starfield'),ctx=cvs.getContext('2d'),W,H,stars=[],f=0;
+  function resize(){W=cvs.width=window.innerWidth;H=cvs.height=window.innerHeight;}
+  resize();window.addEventListener('resize',resize,{passive:true});
+  for(var i=0;i<280;i++)stars.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*0.7+0.1,op:Math.random()*0.4+0.05,tw:Math.random()*0.005+0.001,ph:Math.random()*Math.PI*2});
+  (function draw(){
+    ctx.clearRect(0,0,W,H);f++;
+    stars.forEach(function(s){var o=s.op+Math.sin(s.ph+f*s.tw)*0.07;ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fillStyle='rgba(255,255,255,'+Math.max(0,o)+')';ctx.fill();});
+    requestAnimationFrame(draw);
+  })();
+})();
+(function(){
+  var dot=document.getElementById('cursor'),ring=document.getElementById('cursor-ring');
+  if(!dot)return;
+  var mx=0,my=0,rx=0,ry=0;
+  document.addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;dot.style.left=mx+'px';dot.style.top=my+'px';});
+  (function a(){rx+=(mx-rx)*0.12;ry+=(my-ry)*0.12;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(a);})();
+})();
+</script>
+</body>
+</html>
