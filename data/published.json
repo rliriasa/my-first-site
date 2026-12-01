@@ -238,6 +238,15 @@
       "slug": "ssnlf-update-2026-11-29",
       "rating": "Cautious",
       "pt": 52
+    },
+    {
+      "ticker": "RKLB",
+      "type": "update",
+      "title": "Rocket Lab: Wall Street Rediscovers the Space Industrial Compounder",
+      "date": "December 01, 2026",
+      "slug": "rklb-update-2026-12-01",
+      "rating": "Conviction Long",
+      "pt": 95
     }
   ]
 }

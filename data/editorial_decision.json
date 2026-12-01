@@ -1,11 +1,11 @@
 {
   "decision": "update",
-  "ticker": "SSNLF",
-  "reasoning": "Samsung Electronics shows a +114.7% single-day move which is almost certainly a data anomaly or stock split adjustment, but the underlying news is substantive: CES 2027 humanoid robot announcement directly challenges Tesla's Optimus, while Huawei competitive pressure on chips and broader Korean market AI rally concerns create a complex thesis moment. The juxtaposition of defensive robotics pivot against semiconductor headwinds warrants a thesis recalibration.",
-  "title": "Samsung's Robotics Gambit: Chasing Optimus While Huawei Closes In",
-  "angle": "Consensus views Samsung's humanoid robot announcement as pure distraction from semiconductor struggles. Liria sees potential optionality \u2014 Samsung's manufacturing scale, sensor expertise, and display/battery vertical integration could make it a faster-to-market Optimus competitor than pure-play robotics startups, but only if management demonstrates willingness to cannibalize hardware margins for platform economics.",
-  "rating": "Cautious",
-  "price_target": 52,
+  "ticker": "RKLB",
+  "reasoning": "Rocket Lab surged 6.7% today following Cantor's reiteration of a $111 price target, calling shares 'materially undervalued.' With the stock down 27% YTD despite operational momentum and a clear path to Neutron, this creates a compelling update opportunity to reassess fair value amid renewed Wall Street conviction and the broader space infrastructure rally (LUNR +9.6%, RDW +4.7%).",
+  "title": "Rocket Lab: Wall Street Rediscovers the Space Industrial Compounder",
+  "angle": "Consensus is fixated on Neutron delays while ignoring that Electron's economics and Space Systems' backlog have fundamentally de-risked the business model. Liria sees RKLB transitioning from 'speculative launch bet' to 'space infrastructure compounder' faster than the market appreciates \u2014 the 27% YTD drawdown offers entry into a business approaching FCF inflection.",
+  "rating": "Conviction Long",
+  "price_target": 95,
   "word_count_target": 1000,
-  "date": "November 29, 2026"
+  "date": "December 01, 2026"
 }

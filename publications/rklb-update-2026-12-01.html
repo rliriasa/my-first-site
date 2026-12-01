@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Rocket Lab: Wall Street Rediscovers the Space Industrial Compounder · Liria Research</title>
+<link rel="stylesheet" href="../styles.css"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+#starfield{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none;}
+.universe-glow{position:fixed;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,0.025) 0%,transparent 70%);top:40%;left:50%;transform:translate(-50%,-50%);pointer-events:none;z-index:0;animation:breathe 8s ease-in-out infinite;}
+@keyframes breathe{0%,100%{opacity:.6;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.18)}}
+#cursor{position:fixed;width:6px;height:6px;background:#fff;border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);mix-blend-mode:difference;}
+#cursor-ring{position:fixed;width:32px;height:32px;border:1px solid rgba(255,255,255,0.5);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);}
+.pub-wrap{position:relative;z-index:1;max-width:800px;margin:0 auto;padding:80px 64px 100px;}
+.pub-back{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,0.35);text-decoration:none;margin-bottom:48px;transition:color .15s;}
+.pub-back:hover{color:rgba(255,255,255,0.7);}
+.pub-eyebrow{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--pur);margin-bottom:16px;display:flex;align-items:center;gap:10px;}
+.pub-eyebrow::before{content:'';display:block;width:3px;height:14px;background:var(--pur);flex-shrink:0;}
+.pub-h1{font-family:var(--font-ui);font-size:clamp(28px,4vw,44px);font-weight:300;line-height:1.1;letter-spacing:-.04em;color:var(--t1);margin-bottom:24px;max-width:640px;}
+.pub-h1 em{font-family:var(--font-serif);font-style:italic;color:var(--pur);}
+.pub-meta-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:48px;padding-bottom:32px;border-bottom:1px solid var(--border);}
+.pub-badge{font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;padding:5px 12px;border-radius:100px;border:1px solid rgba(167,139,250,0.35);color:var(--pur);background:rgba(167,139,250,0.06);}
+.pub-ticker-tag{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--t4);}
+.pub-date-tag{font-size:9px;color:var(--t4);margin-left:auto;}
+.byline{font-size:11px;color:var(--t4);letter-spacing:.06em;margin-bottom:32px;}
+.byline strong{color:rgba(255,255,255,0.5);}
+.lede{font-size:16px;line-height:1.9;color:var(--t2);margin-bottom:18px;font-weight:300;}
+.lede strong{font-weight:500;color:var(--t1);}
+.callout{font-family:var(--font-serif);font-size:18px;line-height:1.85;color:var(--t2);margin:32px 0;padding-left:20px;border-left:3px solid var(--pur);font-style:italic;}
+.sec{margin-top:52px;}
+.sec-label{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--pur);margin-bottom:6px;}
+.sec-title{font-family:var(--font-ui);font-size:20px;font-weight:300;color:var(--t1);margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid var(--border);letter-spacing:-.02em;}
+p{color:var(--t2);margin-bottom:14px;font-weight:300;font-size:14.5px;line-height:1.8;}
+p strong{color:var(--t1);font-weight:500;}
+.metric-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);margin:24px 0;}
+.metric-cell{background:rgba(255,255,255,0.02);padding:20px 16px;}
+.metric-label{font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--t4);margin-bottom:8px;}
+.metric-value{font-family:var(--font-serif);font-size:30px;font-weight:400;line-height:1;margin-bottom:4px;color:var(--t1);}
+.metric-note{font-size:10px;color:var(--t3);}
+.metric-value.g{color:var(--grn);}
+.metric-value.p{color:var(--pur);}
+.data-table{width:100%;border-collapse:collapse;margin:20px 0;font-size:12.5px;}
+.data-table thead th{color:var(--t4);font-size:9px;letter-spacing:.12em;text-transform:uppercase;padding:10px 14px;text-align:left;font-weight:400;border-bottom:1px solid var(--border-med);background:rgba(255,255,255,0.02);}
+.data-table thead th:not(:first-child){text-align:right;}
+.data-table tbody td{padding:10px 14px;border-bottom:1px solid var(--border);color:var(--t2);font-weight:300;}
+.data-table tbody td:not(:first-child){text-align:right;}
+.data-table tbody tr:last-child td{border-bottom:none;}
+.tg{color:var(--grn);font-weight:500;}
+.tp{color:var(--pur);font-weight:500;}
+.risk-list{list-style:none;margin:16px 0;}
+.risk-list li{display:flex;gap:14px;align-items:flex-start;padding:18px 0;border-bottom:1px solid var(--border);}
+.risk-list li:last-child{border-bottom:none;}
+.risk-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-top:7px;}
+.risk-dot.h{background:#e05c5c;}
+.risk-dot.m{background:#d4923a;}
+.risk-dot.l{background:var(--grn);}
+.risk-title{color:var(--t1);font-size:13.5px;font-weight:400;margin-bottom:6px;display:block;}
+.risk-body{color:var(--t3);font-size:13px;line-height:1.75;font-weight:300;}
+.verdict-box{margin-top:48px;border:1px solid var(--border-med);border-left:3px solid var(--pur);padding:28px 32px;background:rgba(255,255,255,0.02);}
+.verdict-label{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--pur);margin-bottom:10px;}
+.verdict-rating{font-family:var(--font-ui);font-size:20px;font-weight:300;color:var(--t1);margin-bottom:14px;letter-spacing:-.02em;}
+.verdict-body{font-size:13.5px;color:var(--t2);line-height:1.85;font-weight:300;}
+.pub-footer-bar{border-top:1px solid var(--border);padding:24px 64px;font-size:10px;color:var(--t4);line-height:1.65;letter-spacing:.02em;margin-top:80px;}
+@media(max-width:640px){
+  .pub-wrap{padding:48px 24px 80px;}
+  .pub-footer-bar{padding:20px 24px;}
+  .metric-grid{grid-template-columns:1fr 1fr;}
+}
+</style>
+</head>
+<body>
+<canvas id="starfield"></canvas>
+<div class="universe-glow"></div>
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<nav>
+  <div><div class="nb-n"><span class="L">LIRIA</span><span class="R"> RESEARCH</span></div><div class="nb-s">Emerging Markets · Futurist Bets</div></div>
+  <ul class="nav-links">
+    <li><a href="../">Home</a></li>
+    <li><a href="../publications/" class="nav-active">Publications</a></li>
+    <li><a href="../watchlist/">Watchlist</a></li>
+    <li><a href="../notes/">Notes</a></li>
+    <li><a href="../about/">About</a></li>
+  </ul>
+  <div class="npill">December 2026</div>
+</nav>
+<div class="pub-wrap" style="padding-top:80px;">
+  <a href="../publications/" class="pub-back">← Back to Publications</a>
+  <div class="pub-eyebrow">Futurist Bets · Update</div>
+  <div class="pub-h1">Wall Street Rediscovers the <em>Space Industrial Compounder</em></div>
+  <div class="pub-meta-row">
+    <span class="pub-badge">Conviction Long</span>
+    <span class="pub-ticker-tag">RKLB · NASDAQ · PT $95</span>
+    <span class="pub-date-tag">December 01, 2026</span>
+  </div>
+  <div class="byline">Published by <strong>LIRIA RESEARCH</strong> · Independent Equity Research</div>
+
+  <p class="lede">The 27% year-to-date drawdown in Rocket Lab has created a valuation dislocation we find increasingly difficult to ignore. <strong>Consensus remains fixated on Neutron timeline slippage while systematically underweighting the structural transformation occurring in the core business.</strong> Electron has evolved from a small-launch experiment into a profitable, high-cadence workhorse. Space Systems has quietly assembled a backlog that now represents multi-year revenue visibility.</p>
+
+  <p class="lede">We upgrade RKLB from "On Watch" to Conviction Long. The company is transitioning from speculative launch bet to space infrastructure compounder faster than the market appreciates. <strong>Cantor's recent "materially undervalued" call aligns with our thesis</strong>—the selloff has handed patient investors an entry point into what we believe is the only credible vertically-integrated alternative to SpaceX in Western markets.</p>
+
+  <div class="callout">"The market is pricing Neutron as the entire story. But Rocket Lab has already built a profitable launch business and a Space Systems division with roughly $1 billion in backlog—Neutron is upside optionality on an already-working foundation."</div>
+
+  <div class="sec">
+    <div class="sec-label">Unit Economics</div>
+    <div class="sec-title">Electron's Quiet Profit Engine</div>
+    <p>Electron has completed over 55 launches to date, establishing the highest commercial launch cadence outside of SpaceX. What matters more than launch count is the economic transformation: <strong>Electron is now consistently contribution-margin positive</strong>, with estimated gross margins in the 30-40% range on recent missions. The reusability program, while less publicized than SpaceX's, has demonstrated successful booster recoveries and is on track to meaningfully reduce per-launch costs through 2027.</p>
+    <p>The small-launch market remains structurally undersupplied. Virgin Orbit's bankruptcy removed a competitor; Astra has effectively exited the market. <strong>Rocket Lab faces limited competition for dedicated small-sat launches below 300kg to LEO.</strong> This pricing power, combined with manufacturing scale at the Long Beach facility, creates a durable margin profile that the market continues to discount.</p>
+    <div class="metric-grid">
+      <div class="metric-cell">
+        <div class="metric-label">Electron Launches (2026E)</div>
+        <div class="metric-value p">~18</div>
+        <div class="metric-note">Approaching monthly cadence</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-label">Est. Gross Margin</div>
+        <div class="metric-value g">35%+</div>
+        <div class="metric-note">Up from ~20% in 2023</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-label">Payload to LEO</div>
+        <div class="metric-value">300kg</div>
+        <div class="metric-note">Sweet spot for dedicated</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Strategic Asset</div>
+    <div class="sec-title">Space Systems: The Hidden Compounder</div>
+    <p>Space Systems now represents approximately 50% of total revenue—a transformation that occurred while analysts remained focused on launch timelines. The division manufactures spacecraft components, reaction wheels, star trackers, solar panels, and complete satellite buses. <strong>The backlog has grown to roughly $1 billion</strong>, providing multi-year revenue visibility that few space companies can match.</p>
+    <p>The vertical integration strategy creates a flywheel: Rocket Lab builds components that fly on third-party satellites, gains flight heritage, then leverages that heritage to win prime contractor roles on complete spacecraft. The recent Globalstar and other constellation wins demonstrate the model working at scale.</p>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Segment</th>
+          <th>2024 Rev</th>
+          <th>2026E Rev</th>
+          <th>Margin Profile</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Launch Services</td>
+          <td>~$120M</td>
+          <td class="tp">~$180M</td>
+          <td>30-40% GM</td>
+        </tr>
+        <tr>
+          <td>Space Systems</td>
+          <td>~$180M</td>
+          <td class="tp">~$280M</td>
+          <td>25-35% GM</td>
+        </tr>
+        <tr>
+          <td><strong>Total</strong></td>
+          <td>~$300M</td>
+          <td class="tg">~$460M</td>
+          <td>Improving mix</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Future Optionality</div>
+    <div class="sec-title">Neutron: Priced as Risk, Structured as Upside</div>
+    <p>Neutron's development timeline has slipped, triggering the selloff. <strong>But the market reaction misframes the situation.</strong> Neutron is not essential to Rocket Lab's survival—the company has sufficient cash runway and a profitable core business. Rather, Neutron represents massive upside optionality: a medium-lift vehicle capable of competing for Falcon 9 payloads, constellation deployment, and potentially crewed missions.</p>
+    <p>First launch is now expected in mid-2027. The vehicle targets 13,000kg to LEO with full reusability, addressing a market currently served exclusively by SpaceX. Even capturing 10-15% of the addressable medium-lift market would represent transformational revenue. We model Neutron as pure upside against our $95 target—the base case assumes continued execution on Electron and Space Systems alone.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Competitive Position</div>
+    <div class="sec-title">The Only Credible Alternative</div>
+    <p>The competitive landscape has clarified dramatically. Blue Origin remains focused on New Glenn and lunar programs. ULA is transitioning to Vulcan with limited commercial ambition. <strong>Rocket Lab is the only company with proven orbital-class operations, vertical integration, and a clear path to medium-lift capability.</strong></p>
+    <p>Recent news regarding AST SpaceMobile's potential Blacklift rocket development actually reinforces this thesis—it highlights how difficult and capital-intensive launch development remains, and how few companies have successfully navigated it. Rocket Lab's operational track record represents a moat that takes years to replicate.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Valuation</div>
+    <div class="sec-title">FCF Inflection Approaches</div>
+    <p>At $54.27, RKLB trades at approximately 6x our 2027 revenue estimate, a significant discount to its historical multiple and to comparable growth stories in space and defense. <strong>We see the company approaching FCF breakeven in 2027</strong>, with potential for meaningful positive FCF generation in 2028 as Electron reusability scales and Space Systems backlog converts to revenue.</p>
+    <p>Our $95 target implies roughly 75% upside and reflects a 9x 2027E revenue multiple—justified by the competitive moat, backlog visibility, and Neutron optionality. Cantor's $111 target uses similar methodology with more aggressive Neutron assumptions.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Risk Assessment</div>
+    <div class="sec-title">What Could Derail the Thesis</div>
+    <ul class="risk-list">
+      <li>
+        <span class="risk-dot h"></span>
+        <div>
+          <span class="risk-title">Neutron Development Failure</span>
+          <p class="risk-body">Further significant delays or technical failures on Neutron would damage credibility and potentially require additional capital raises. While not essential to survival, repeated setbacks would pressure the multiple substantially.</p>
+        </div>
+      </li>
+      <li>
+        <span class="risk-dot m"></span>
+        <div>
+          <span class="risk-title">SpaceX Pricing Aggression</span>
+          <p class="risk-body">SpaceX could theoretically price Falcon 9 rideshare aggressively enough to pressure Electron's dedicated launch value proposition. We view this as unlikely given SpaceX's capacity constraints, but it remains a monitoring point.</p>
+        </div>
+      </li>
+      <li>
+        <span class="risk-dot m"></span>
+        <div>
+          <span class="risk-title">Space Systems Concentration</span>
+          <p class="risk-body">The backlog contains significant customer concentration. Loss or delay of a major constellation program could create near-term revenue volatility and margin pressure.</p>
+        </div>
+      </li>
+      <li>
+        <span class="risk-dot l"></span>
+        <div>
+          <span class="risk-title">Macro/Government Spending</span>
+          <p class="risk-body">Approximately 30% of revenue derives from government contracts. Spending cuts or program cancellations could impact growth, though commercial diversification continues to reduce this exposure.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <div class="verdict-box">
+    <div class="verdict-label">Liria Verdict</div>
+    <div class="verdict-rating">Conviction Long · PT $95 (75% upside)</div>
+    <div class="verdict-body">The market has conflated Neutron delays with fundamental business deterioration. This is incorrect. Rocket Lab has built a profitable launch operation, a billion-dollar Space Systems backlog, and the only credible path to challenging SpaceX's medium-lift dominance. The 27% drawdown offers entry into a space infrastructure compounder approaching FCF inflection. We are buyers at current levels with an 18-24 month horizon.</div>
+  </div>
+</div>
+<div class="pub-footer-bar">
+  Liria Research · Independent equity research · For informational purposes only · Not investment advice · December 01, 2026
+</div>
+<script>
+(function(){
+  var cvs=document.getElementById('starfield'),ctx=cvs.getContext('2d'),W,H,stars=[],f=0;
+  function resize(){W=cvs.width=window.innerWidth;H=cvs.height=window.innerHeight;}
+  resize();window.addEventListener('resize',resize,{passive:true});
+  for(var i=0;i<280;i++)stars.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*0.7+0.1,op:Math.random()*0.4+0.05,tw:Math.random()*0.005+0.001,ph:Math.random()*Math.PI*2});
+  (function draw(){
+    ctx.clearRect(0,0,W,H);f++;
+    stars.forEach(function(s){var o=s.op+Math.sin(s.ph+f*s.tw)*0.07;ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fillStyle='rgba(255,255,255,'+Math.max(0,o)+')';ctx.fill();});
+    requestAnimationFrame(draw);
+  })();
+})();
+(function(){
+  var dot=document.getElementById('cursor'),ring=document.getElementById('cursor-ring');
+  if(!dot)return;
+  var mx=0,my=0,rx=0,ry=0;
+  document.addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;dot.style.left=mx+'px';dot.style.top=my+'px';});
+  (function a(){rx+=(mx-rx)*0.12;ry+=(my-ry)*0.12;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(a);})();
+})();
+</script>
+</body>
+</html>
