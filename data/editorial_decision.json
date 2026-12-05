@@ -1,11 +1,11 @@
 {
   "decision": "update",
-  "ticker": "RKLB",
-  "reasoning": "Rocket Lab surged 6.7% today following Cantor's reiteration of a $111 price target, calling shares 'materially undervalued.' With the stock down 27% YTD despite operational momentum and a clear path to Neutron, this creates a compelling update opportunity to reassess fair value amid renewed Wall Street conviction and the broader space infrastructure rally (LUNR +9.6%, RDW +4.7%).",
-  "title": "Rocket Lab: Wall Street Rediscovers the Space Industrial Compounder",
-  "angle": "Consensus is fixated on Neutron delays while ignoring that Electron's economics and Space Systems' backlog have fundamentally de-risked the business model. Liria sees RKLB transitioning from 'speculative launch bet' to 'space infrastructure compounder' faster than the market appreciates \u2014 the 27% YTD drawdown offers entry into a business approaching FCF inflection.",
-  "rating": "Conviction Long",
-  "price_target": 95,
+  "ticker": "IONQ",
+  "reasoning": "IonQ just secured a \u00a312.9M UK government contract to build a 256-qubit system for the ProQure program \u2014 a significant validation of commercial traction in quantum. The stock is down 10.5% today and has pulled back sharply from recent highs, creating a potential entry point. This contract signals real government demand beyond hype, worth analyzing against the company's path to revenue scale.",
+  "title": "IonQ's UK Contract Win: Does \u00a312.9M Signal the Start of Quantum's Commercial Era?",
+  "angle": "The market is treating quantum computing stocks as momentum trades, but IonQ is quietly accumulating real government contracts. The ProQure win suggests sovereign customers are willing to pay for near-term quantum capability \u2014 not just R&D partnerships. Liria sees the 256-qubit system contract as proof of concept for a repeatable government sales motion that consensus underappreciates.",
+  "rating": "High Risk \u00b7 Futurist Bet",
+  "price_target": 42,
   "word_count_target": 1000,
-  "date": "December 01, 2026"
+  "date": "December 05, 2026"
 }

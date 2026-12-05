@@ -247,6 +247,15 @@
       "slug": "rklb-update-2026-12-01",
       "rating": "Conviction Long",
       "pt": 95
+    },
+    {
+      "ticker": "IONQ",
+      "type": "update",
+      "title": "IonQ's UK Contract Win: Does \u00a312.9M Signal the Start of Quantum's Commercial Era?",
+      "date": "December 05, 2026",
+      "slug": "ionq-update-2026-12-05",
+      "rating": "High Risk \u00b7 Futurist Bet",
+      "pt": 42
     }
   ]
 }
