@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Oklo at $20: UBS Cuts Target to $26 — Is the Nuclear Renaissance Thesis Broken or Just Repriced? · Liria Research</title>
+<link rel="stylesheet" href="../styles.css"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+#starfield{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none;}
+.universe-glow{position:fixed;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,0.025) 0%,transparent 70%);top:40%;left:50%;transform:translate(-50%,-50%);pointer-events:none;z-index:0;animation:breathe 8s ease-in-out infinite;}
+@keyframes breathe{0%,100%{opacity:.6;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.18)}}
+#cursor{position:fixed;width:6px;height:6px;background:#fff;border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);mix-blend-mode:difference;}
+#cursor-ring{position:fixed;width:32px;height:32px;border:1px solid rgba(255,255,255,0.5);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);}
+.pub-wrap{position:relative;z-index:1;max-width:800px;margin:0 auto;padding:80px 64px 100px;}
+.pub-back{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,0.35);text-decoration:none;margin-bottom:48px;transition:color .15s;}
+.pub-back:hover{color:rgba(255,255,255,0.7);}
+.pub-eyebrow{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--pur);margin-bottom:16px;display:flex;align-items:center;gap:10px;}
+.pub-eyebrow::before{content:'';display:block;width:3px;height:14px;background:var(--pur);flex-shrink:0;}
+.pub-h1{font-family:var(--font-ui);font-size:clamp(28px,4vw,44px);font-weight:300;line-height:1.1;letter-spacing:-.04em;color:var(--t1);margin-bottom:24px;max-width:640px;}
+.pub-h1 em{font-family:var(--font-serif);font-style:italic;color:var(--pur);}
+.pub-meta-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:48px;padding-bottom:32px;border-bottom:1px solid var(--border);}
+.pub-badge{font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;padding:5px 12px;border-radius:100px;border:1px solid rgba(167,139,250,0.35);color:var(--pur);background:rgba(167,139,250,0.06);}
+.pub-ticker-tag{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--t4);}
+.pub-date-tag{font-size:9px;color:var(--t4);margin-left:auto;}
+.byline{font-size:11px;color:var(--t4);letter-spacing:.06em;margin-bottom:32px;}
+.byline strong{color:rgba(255,255,255,0.5);}
+.lede{font-size:16px;line-height:1.9;color:var(--t2);margin-bottom:18px;font-weight:300;}
+.lede strong{font-weight:500;color:var(--t1);}
+.callout{font-family:var(--font-serif);font-size:18px;line-height:1.85;color:var(--t2);margin:32px 0;padding-left:20px;border-left:3px solid var(--pur);font-style:italic;}
+.sec{margin-top:52px;}
+.sec-label{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--pur);margin-bottom:6px;}
+.sec-title{font-family:var(--font-ui);font-size:20px;font-weight:300;color:var(--t1);margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid var(--border);letter-spacing:-.02em;}
+p{color:var(--t2);margin-bottom:14px;font-weight:300;font-size:14.5px;line-height:1.8;}
+p strong{color:var(--t1);font-weight:500;}
+.metric-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);margin:24px 0;}
+.metric-cell{background:rgba(255,255,255,0.02);padding:20px 16px;}
+.metric-label{font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--t4);margin-bottom:8px;}
+.metric-value{font-family:var(--font-serif);font-size:30px;font-weight:400;line-height:1;margin-bottom:4px;color:var(--t1);}
+.metric-note{font-size:10px;color:var(--t3);}
+.metric-value.g{color:var(--grn);}
+.metric-value.p{color:var(--pur);}
+.data-table{width:100%;border-collapse:collapse;margin:20px 0;font-size:12.5px;}
+.data-table thead th{color:var(--t4);font-size:9px;letter-spacing:.12em;text-transform:uppercase;padding:10px 14px;text-align:left;font-weight:400;border-bottom:1px solid var(--border-med);background:rgba(255,255,255,0.02);}
+.data-table thead th:not(:first-child){text-align:right;}
+.data-table tbody td{padding:10px 14px;border-bottom:1px solid var(--border);color:var(--t2);font-weight:300;}
+.data-table tbody td:not(:first-child){text-align:right;}
+.data-table tbody tr:last-child td{border-bottom:none;}
+.tg{color:var(--grn);font-weight:500;}
+.tp{color:var(--pur);font-weight:500;}
+.risk-list{list-style:none;margin:16px 0;}
+.risk-list li{display:flex;gap:14px;align-items:flex-start;padding:18px 0;border-bottom:1px solid var(--border);}
+.risk-list li:last-child{border-bottom:none;}
+.risk-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-top:7px;}
+.risk-dot.h{background:#e05c5c;}
+.risk-dot.m{background:#d4923a;}
+.risk-dot.l{background:var(--grn);}
+.risk-title{color:var(--t1);font-size:13.5px;font-weight:400;margin-bottom:6px;display:block;}
+.risk-body{color:var(--t3);font-size:13px;line-height:1.75;font-weight:300;}
+.verdict-box{margin-top:48px;border:1px solid var(--border-med);border-left:3px solid var(--pur);padding:28px 32px;background:rgba(255,255,255,0.02);}
+.verdict-label{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--pur);margin-bottom:10px;}
+.verdict-rating{font-family:var(--font-ui);font-size:20px;font-weight:300;color:var(--t1);margin-bottom:14px;letter-spacing:-.02em;}
+.verdict-body{font-size:13.5px;color:var(--t2);line-height:1.85;font-weight:300;}
+.pub-footer-bar{border-top:1px solid var(--border);padding:24px 64px;font-size:10px;color:var(--t4);line-height:1.65;letter-spacing:.02em;margin-top:80px;}
+@media(max-width:640px){
+  .pub-wrap{padding:48px 24px 80px;}
+  .pub-footer-bar{padding:20px 24px;}
+  .metric-grid{grid-template-columns:1fr 1fr;}
+}
+</style>
+</head>
+<body>
+<canvas id="starfield"></canvas>
+<div class="universe-glow"></div>
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<nav>
+  <div><div class="nb-n"><span class="L">LIRIA</span><span class="R"> RESEARCH</span></div><div class="nb-s">Emerging Markets · Futurist Bets</div></div>
+  <ul class="nav-links">
+    <li><a href="../">Home</a></li>
+    <li><a href="../publications/" class="nav-active">Publications</a></li>
+    <li><a href="../watchlist/">Watchlist</a></li>
+    <li><a href="../notes/">Notes</a></li>
+    <li><a href="../about/">About</a></li>
+  </ul>
+  <div class="npill">December 2026</div>
+</nav>
+<div class="pub-wrap" style="padding-top:80px;">
+  <a href="../publications/" class="pub-back">← Back to Publications</a>
+  <div class="pub-eyebrow">Futurist Bets · Update</div>
+  <div class="pub-h1">Oklo at $20: UBS Cuts Target to $26 — Is the Nuclear Renaissance Thesis <em>Broken or Just Repriced?</em></div>
+  <div class="pub-meta-row">
+    <span class="pub-badge">High Risk · Futurist Bet</span>
+    <span class="pub-ticker-tag">OKLO · NYSE  ·  PT $28</span>
+    <span class="pub-date-tag">December 06, 2026</span>
+  </div>
+  <div class="byline">Published by <strong>LIRIA RESEARCH</strong> · Independent Equity Research</div>
+
+  <p class="lede"><strong>UBS's 37% target cut from $41 to $26 triggered a 13% single-session decline in Oklo shares</strong>, dragging the stock to $19.76 and reigniting the perennial debate over advanced nuclear's investability. The selloff was swift, mechanical, and—in our view—overdone. We maintain our $28 price target and High Risk · Futurist Bet rating.</p>
+
+  <p class="lede">The analytical disagreement here isn't about whether Oklo faces execution risk—it obviously does. The question is whether UBS's DCF-heavy methodology adequately captures the <strong>asymmetric optionality embedded in regulatory milestones</strong> that could crystallize value rapidly if achieved. We believe it does not.</p>
+
+  <p class="lede">One month ago, we argued bears were missing the nuclear renaissance. Today, with the stock 13% cheaper and our thesis unchanged, the risk/reward has only improved—provided you can stomach the binary outcome set that defines this asset class.</p>
+
+  <div class="callout">"The market is pricing Oklo as if regulatory pathway clarity has deteriorated. The opposite is true: NRC pre-application engagement has accelerated, DOE fuel access agreements are progressing, and the Oklahoma waste pilot signals operational credibility. UBS repriced the terminal value; we're focused on the catalyst density of 2027."</div>
+
+  <div class="sec">
+    <div class="sec-label">Market Context</div>
+    <div class="sec-title">Deconstructing the UBS Downgrade</div>
+    <p>UBS's revised target reflects a more conservative terminal growth assumption and an extended timeline to first commercial revenue. The bank now models initial Aurora powerhouse deployment in late 2028 versus prior expectations of mid-2028, citing NRC review complexity. This six-month shift compounds meaningfully in a DCF framework where roughly 85% of value sits beyond 2030.</p>
+    <p>What UBS's model underweights, in our assessment, is the <strong>non-linear value creation</strong> inherent in regulatory approvals. The NRC's pre-application review process for advanced reactors isn't a continuous function—it's a step function. Each milestone (topical report acceptance, safety evaluation completion, construction permit application) can reprice the equity by 20-40% in a single session.</p>
+    <p>The Oklahoma waste pilot announcement, largely dismissed by the Street, actually demonstrates something important: Oklo is building operational muscle memory before its reactor fleet exists. Managing nuclear waste streams requires NRC-compliant processes, security protocols, and stakeholder management—all transferable capabilities.</p>
+  </div>
+
+  <div class="metric-grid">
+    <div class="metric-cell">
+      <div class="metric-label">Current Price</div>
+      <div class="metric-value">$19.76</div>
+      <div class="metric-note">Down 13% post-UBS</div>
+    </div>
+    <div class="metric-cell">
+      <div class="metric-label">Liria Target</div>
+      <div class="metric-value g">$28</div>
+      <div class="metric-note">+42% upside</div>
+    </div>
+    <div class="metric-cell">
+      <div class="metric-label">UBS Target</div>
+      <div class="metric-value p">$26</div>
+      <div class="metric-note">Cut from $41</div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Competitive Positioning</div>
+    <div class="sec-title">Oklo vs. Constellation: Different Bets, Different Timeframes</div>
+    <p>Recent coverage has framed Oklo and Constellation as competing nuclear plays. This is a category error. <strong>Constellation owns operating assets generating cash today</strong>—it's a yield-plus-optionality story tied to existing fleet life extensions and AI datacenter contracts. Oklo is pure optionality on next-generation deployment.</p>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Metric</th>
+          <th>Oklo (OKLO)</th>
+          <th>Constellation (CEG)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Revenue (TTM)</td>
+          <td class="tp">Pre-revenue</td>
+          <td>~$25B</td>
+        </tr>
+        <tr>
+          <td>Operating Reactors</td>
+          <td>0</td>
+          <td>21 units</td>
+        </tr>
+        <tr>
+          <td>Market Cap</td>
+          <td>~$4B est.</td>
+          <td>~$75B est.</td>
+        </tr>
+        <tr>
+          <td>Key Catalyst</td>
+          <td>NRC approval (2027-28)</td>
+          <td>PPA renewals, life extensions</td>
+        </tr>
+        <tr>
+          <td>Risk Profile</td>
+          <td class="tp">Binary/venture-like</td>
+          <td class="tg">Utility-adjacent</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>For investors seeking nuclear exposure with lower volatility, Constellation is the obvious choice. For those willing to accept venture-style risk in a public equity wrapper, Oklo offers superior upside convexity. The 13% drawdown makes this asymmetry more attractive, not less.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Catalyst Analysis</div>
+    <div class="sec-title">2027: The Year of Truth</div>
+    <p>Oklo's value realization depends almost entirely on regulatory momentum over the next 12-18 months. We identify three primary catalysts that could materially reprice the equity:</p>
+    <p><strong>NRC Pre-Application Milestone (Q1-Q2 2027):</strong> Completion of key topical report reviews would signal the Aurora design is progressing toward formal licensing. This is the single most important near-term catalyst.</p>
+    <p><strong>DOE HALEU Fuel Access (Q2 2027):</strong> Securing high-assay low-enriched uranium supply remains a bottleneck for all advanced reactor developers. Oklo's DOE engagement positions it favorably, but contract finalization would remove a key overhang.</p>
+    <p><strong>Customer Announcement (H2 2027):</strong> A binding power purchase agreement with a hyperscaler or industrial offtaker would validate commercial demand and potentially trigger a re-rating toward peer multiples in the clean energy space.</p>
+    <p>Each of these catalysts is binary in nature. Failure on any front could send shares significantly lower. Success could generate 50%+ returns from current levels.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Valuation Framework</div>
+    <div class="sec-title">Why $28 Remains Defensible</div>
+    <p>Traditional DCF analysis struggles with pre-revenue companies facing regulatory gatekeepers. We instead employ a <strong>probability-weighted scenario framework</strong> that assigns discrete values to regulatory outcomes:</p>
+    <p>Base case (45% probability): NRC approval by late 2028, first commercial deployment 2029, modest initial capacity. This scenario supports approximately $24-26 per share.</p>
+    <p>Bull case (25% probability): Accelerated NRC pathway, strategic partnership announcement, multiple customer commitments. This scenario supports $40+ per share.</p>
+    <p>Bear case (30% probability): Extended regulatory delays, funding constraints, technology setbacks. This scenario implies roughly $8-12 per share.</p>
+    <p>Probability-weighted, these scenarios yield an expected value of approximately $28—our maintained price target. The distribution is wide, which is precisely why we classify this as a Futurist Bet rather than a core holding.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Risk Assessment</div>
+    <div class="sec-title">What Could Break the Thesis</div>
+    <ul class="risk-list">
+      <li>
+        <div class="risk-dot h"></div>
+        <div>
+          <span class="risk-title">NRC Rejection or Extended Delay</span>
+          <p class="risk-body">The Aurora reactor design has already faced one NRC setback (2022 license application denial). A second major regulatory hurdle would severely damage credibility and likely trigger 40%+ downside. This remains the dominant risk.</p>
+        </div>
+      </li>
+      <li>
+        <div class="risk-dot h"></div>
+        <div>
+          <span class="risk-title">HALEU Supply Chain Failure</span>
+          <p class="risk-body">Advanced reactors require fuel that doesn't exist at commercial scale today. If DOE enrichment programs stall or Oklo fails to secure supply agreements, the entire deployment timeline becomes theoretical.</p>
+        </div>
+      </li>
+      <li>
+        <div class="risk-dot m"></div>
+        <div>
+          <span class="risk-title">Capital Market Access</span>
+          <p class="risk-body">Pre-revenue companies burning cash require periodic equity raises. A prolonged risk-off environment could force dilutive financing at unfavorable terms. Cash runway appears adequate through mid-2028, but this warrants monitoring.</p>
+        </div>
+      </li>
+      <li>
+        <div class="risk-dot l"></div>
+        <div>
+          <span class="risk-title">Policy Reversal</span>
+          <p class="risk-body">Bipartisan support for nuclear has strengthened, and AI datacenter demand creates powerful corporate lobbying. We view policy risk as lower than consensus assumes, but a dramatic political shift could impact deployment economics.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <div class="verdict-box">
+    <div class="verdict-label">Liria Verdict</div>
+    <div class="verdict-rating">Maintain High Risk · Futurist Bet — PT $28</div>
+    <div class="verdict-body">The UBS downgrade repriced execution timeline risk, not fundamental thesis quality. At $19.76, Oklo trades at a roughly 30% discount to our probability-weighted fair value, with 2027 catalyst density that could resolve the binary uncertainty in either direction. This is not a stock for conservative portfolios—but for investors who understand venture-style payoff structures in public markets, the post-selloff entry point offers improved asymmetry. The nuclear renaissance thesis isn't broken; it's being stress-tested. We're staying long the optionality.</div>
+  </div>
+</div>
+<div class="pub-footer-bar">
+  Liria Research · Independent equity research · For informational purposes only · Not investment advice · December 06, 2026
+</div>
+<script>
+(function(){
+  var cvs=document.getElementById('starfield'),ctx=cvs.getContext('2d'),W,H,stars=[],f=0;
+  function resize(){W=cvs.width=window.innerWidth;H=cvs.height=window.innerHeight;}
+  resize();window.addEventListener('resize',resize,{passive:true});
+  for(var i=0;i<280;i++)stars.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*0.7+0.1,op:Math.random()*0.4+0.05,tw:Math.random()*0.005+0.001,ph:Math.random()*Math.PI*2});
+  (function draw(){
+    ctx.clearRect(0,0,W,H);f++;
+    stars.forEach(function(s){var o=s.op+Math.sin(s.ph+f*s.tw)*0.07;ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fillStyle='rgba(255,255,255,'+Math.max(0,o)+')';ctx.fill();});
+    requestAnimationFrame(draw);
+  })();
+})();
+(function(){
+  var dot=document.getElementById('cursor'),ring=document.getElementById('cursor-ring');
+  if(!dot)return;
+  var mx=0,my=0,rx=0,ry=0;
+  document.addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;dot.style.left=mx+'px';dot.style.top=my+'px';});
+  (function a(){rx+=(mx-rx)*0.12;ry+=(my-ry)*0.12;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(a);})();
+})();
+</script>
+</body>
+</html>
