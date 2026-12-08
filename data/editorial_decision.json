@@ -1,11 +1,11 @@
 {
   "decision": "update",
   "ticker": "OKLO",
-  "reasoning": "OKLO dropped 13% today following UBS slashing its price target from $41 to $26 \u2014 a dramatic 37% cut that signals institutional reassessment of the nuclear renaissance timeline. With the stock now at $19.76, below even the reduced target, there's a critical thesis inflection point: is this a buying opportunity into policy-driven nuclear tailwinds, or validation that advanced nuclear timelines remain too speculative for current valuations?",
-  "title": "Oklo at $20: UBS Cuts Target to $26 \u2014 Is the Nuclear Renaissance Thesis Broken or Just Repriced?",
-  "angle": "Consensus is binary on nuclear \u2014 either ignoring execution risk or dismissing policy catalysts entirely. Liria's view: Oklo's regulatory pathway clarity (NRC pre-application progress, DOE fuel access) creates asymmetric optionality that UBS's DCF-heavy approach underweights. The 13% drop prices in skepticism that may overshoot given 2027 catalyst density.",
+  "reasoning": "Oklo just announced multi-year Americium-241 supply agreements with Zeno Power for lunar applications \u2014 a significant commercial milestone that validates the company's isotope business model beyond traditional fission. This is the first major supply contract and represents real revenue visibility in the space nuclear sector, arriving during a period of heightened interest in lunar infrastructure and nuclear power solutions.",
+  "title": "Oklo's Zeno Power Contracts: First Revenue Anchor in the Space Nuclear Race",
+  "angle": "Consensus views Oklo purely as a speculative fission play dependent on NRC approval timelines. The Zeno Power isotope contracts reveal an underappreciated near-term revenue stream in space nuclear batteries that de-risks the equity story and positions Oklo as an infrastructure supplier to the emerging cislunar economy \u2014 not just a power plant developer.",
   "rating": "High Risk \u00b7 Futurist Bet",
   "price_target": 28,
   "word_count_target": 1000,
-  "date": "December 06, 2026"
+  "date": "December 08, 2026"
 }
