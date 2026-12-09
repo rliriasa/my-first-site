@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-08T03:16:01.360217+00:00",
+  "updated": "2026-12-09T00:26:13.504650+00:00",
   "quotes": {
     "MELI": {
-      "price": 1467.1,
-      "change": -12.44,
-      "changePercent": -0.84,
-      "high": 1503.15,
-      "low": 1464.83,
-      "prevClose": 1479.54
+      "price": 1479.13,
+      "change": 12.03,
+      "changePercent": 0.82,
+      "high": 1482.02,
+      "low": 1414.37,
+      "prevClose": 1467.1
     },
     "IBN": {
-      "price": 37.33,
-      "change": -0.09,
-      "changePercent": -0.24,
-      "high": 37.54,
-      "low": 37.21,
-      "prevClose": 37.42
+      "price": 37.89,
+      "change": 0.56,
+      "changePercent": 1.5,
+      "high": 38.03,
+      "low": 37.48,
+      "prevClose": 37.33
     },
     "NU": {
-      "price": 12.08,
-      "change": 0.09,
-      "changePercent": 0.75,
-      "high": 12.28,
-      "low": 11.98,
-      "prevClose": 11.99
+      "price": 12.01,
+      "change": -0.07,
+      "changePercent": -0.58,
+      "high": 12.1,
+      "low": 11.8,
+      "prevClose": 12.08
     },
     "SSNLF": {
       "price": 140.0,
@@ -34,12 +34,12 @@
       "prevClose": 65.21
     },
     "GGAL": {
-      "price": 26.7,
-      "change": -0.67,
-      "changePercent": -2.45,
-      "high": 27.6,
-      "low": 26.46,
-      "prevClose": 27.37
+      "price": 26.79,
+      "change": 0.09,
+      "changePercent": 0.34,
+      "high": 26.89,
+      "low": 26.19,
+      "prevClose": 26.7
     },
     "RJHI": {
       "price": 96.5,
@@ -50,108 +50,108 @@
       "prevClose": 96.0
     },
     "ASTS": {
-      "price": 26.89,
-      "change": -1.05,
-      "changePercent": -3.76,
-      "high": 28.7,
-      "low": 26.59,
-      "prevClose": 27.94
+      "price": 27.18,
+      "change": 0.29,
+      "changePercent": 1.08,
+      "high": 27.25,
+      "low": 25.81,
+      "prevClose": 26.89
     },
     "RKLB": {
-      "price": 54.49,
-      "change": -1.44,
-      "changePercent": -2.57,
-      "high": 56.81,
-      "low": 52.91,
-      "prevClose": 55.93
+      "price": 57.14,
+      "change": 2.65,
+      "changePercent": 4.86,
+      "high": 57.45,
+      "low": 53.65,
+      "prevClose": 54.49
     },
     "OKLO": {
-      "price": 18.52,
-      "change": -1.24,
-      "changePercent": -6.28,
-      "high": 19.42,
-      "low": 18.19,
-      "prevClose": 19.76
+      "price": 19.08,
+      "change": 0.56,
+      "changePercent": 3.02,
+      "high": 19.15,
+      "low": 17.86,
+      "prevClose": 18.52
     },
     "LUNR": {
-      "price": 9.87,
-      "change": -0.6,
-      "changePercent": -5.73,
-      "high": 10.42,
-      "low": 9.62,
-      "prevClose": 10.47
+      "price": 9.99,
+      "change": 0.12,
+      "changePercent": 1.22,
+      "high": 10.08,
+      "low": 9.56,
+      "prevClose": 9.87
     },
     "KSPI": {
-      "price": 89.22,
-      "change": -0.47,
-      "changePercent": -0.52,
-      "high": 90.79,
-      "low": 88.88,
-      "prevClose": 89.69
+      "price": 88.36,
+      "change": -0.86,
+      "changePercent": -0.96,
+      "high": 90.0,
+      "low": 88.12,
+      "prevClose": 89.22
     },
     "GRAB": {
-      "price": 2.78,
-      "change": -0.01,
-      "changePercent": -0.36,
-      "high": 2.83,
-      "low": 2.74,
-      "prevClose": 2.79
+      "price": 2.79,
+      "change": 0.01,
+      "changePercent": 0.36,
+      "high": 2.8,
+      "low": 2.71,
+      "prevClose": 2.78
     },
     "SE": {
-      "price": 70.66,
-      "change": 1.64,
-      "changePercent": 2.38,
-      "high": 72.61,
-      "low": 68.52,
-      "prevClose": 69.02
+      "price": 73.4,
+      "change": 2.74,
+      "changePercent": 3.88,
+      "high": 73.7,
+      "low": 70.0,
+      "prevClose": 70.66
     },
     "STNE": {
-      "price": 7.54,
-      "change": 0.28,
-      "changePercent": 3.93,
-      "high": 7.64,
-      "low": 7.3,
-      "prevClose": 7.25
+      "price": 7.18,
+      "change": -0.35,
+      "changePercent": -4.71,
+      "high": 7.52,
+      "low": 7.16,
+      "prevClose": 7.54
     },
     "GLOB": {
-      "price": 46.14,
-      "change": -1.28,
-      "changePercent": -2.7,
-      "high": 48.62,
-      "low": 46.02,
-      "prevClose": 47.42
+      "price": 47.04,
+      "change": 0.9,
+      "changePercent": 1.95,
+      "high": 47.82,
+      "low": 46.46,
+      "prevClose": 46.14
     },
     "IONQ": {
-      "price": 31.21,
-      "change": 0.22,
-      "changePercent": 0.71,
-      "high": 33.04,
-      "low": 30.08,
-      "prevClose": 30.99
+      "price": 31.05,
+      "change": -0.16,
+      "changePercent": -0.51,
+      "high": 32.06,
+      "low": 28.91,
+      "prevClose": 31.21
     },
     "JOBY": {
-      "price": 3.63,
-      "change": -0.11,
-      "changePercent": -2.94,
-      "high": 3.7,
-      "low": 3.59,
-      "prevClose": 3.74
+      "price": 3.72,
+      "change": 0.09,
+      "changePercent": 2.48,
+      "high": 3.73,
+      "low": 3.46,
+      "prevClose": 3.63
     },
     "RDW": {
-      "price": 6.63,
-      "change": -0.23,
-      "changePercent": -3.35,
-      "high": 6.9,
-      "low": 6.46,
-      "prevClose": 6.86
+      "price": 6.69,
+      "change": 0.06,
+      "changePercent": 0.91,
+      "high": 6.73,
+      "low": 6.5,
+      "prevClose": 6.63
     },
     "DAVE": {
-      "price": 236.11,
-      "change": 8.94,
-      "changePercent": 3.94,
-      "high": 237.21,
-      "low": 226.57,
-      "prevClose": 227.17
+      "price": 241.25,
+      "change": 5.14,
+      "changePercent": 2.18,
+      "high": 244.28,
+      "low": 235.0,
+      "prevClose": 236.11
     }
   }
 }
