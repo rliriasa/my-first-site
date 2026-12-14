@@ -1,11 +1,11 @@
 {
   "decision": "update",
-  "ticker": "NU",
-  "reasoning": "Nubank just executed its first-ever share buyback at ~15x earnings, signaling management's conviction that shares are undervalued. The company is funding 30% loan growth AND buybacks from internal profits \u2014 a rare feat for any bank, let alone a high-growth digital lender. With the stock down significantly from highs and trading at a valuation that management clearly views as disconnected from fundamentals, this is a timely inflection point for thesis refinement.",
-  "title": "Nubank's First Buyback: Management Puts Its Money Where Its Mouth Is at 15x Earnings",
-  "angle": "Consensus still debates whether Nubank deserves a fintech multiple or a bank multiple. The buyback at 15x earnings reveals management's hand \u2014 they believe the market is pricing NU like a mature bank while ignoring the 30%+ growth engine. Liria sees the buyback as a capital allocation signal that the growth-to-value transition is accelerating faster than bulls expected, compressing the timeline to sustainable profitability metrics.",
-  "rating": "Bullish \u00b7 On Watch",
-  "price_target": 16.5,
+  "ticker": "IONQ",
+  "reasoning": "IonQ is up 50% since Nov 20 heading into what news describes as a 'make-or-break 2027' for quantum computing. The stock has pulled back 3.4% today, creating a potential entry point. With quantum computing reaching an inflection point in commercial viability discussions and IonQ positioned as a leading pure-play, this is the ideal moment for a thesis update ahead of year-end positioning.",
+  "title": "IonQ: The 50% Rally Pauses \u2014 Positioning for Quantum's 2027 Reckoning",
+  "angle": "Consensus is debating whether quantum is 5 or 15 years away from commercial scale. Liria's view: the 2027 'make-or-break' narrative actually favors IonQ specifically because enterprise cloud partnerships (AWS, Azure, Google) create revenue floors that competitors lack \u2014 the stock isn't pricing in optionality on near-term government contracts or the AI-quantum convergence thesis.",
+  "rating": "High Risk \u00b7 Futurist Bet",
+  "price_target": 42,
   "word_count_target": 1000,
-  "date": "December 13, 2026"
+  "date": "December 14, 2026"
 }

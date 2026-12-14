@@ -1,6 +1,162 @@
 {
-  "updated": "2026-12-13T05:26:27.919860+00:00",
+  "updated": "2026-12-14T04:43:30.679674+00:00",
   "items": [
+    {
+      "ticker": "SSNLF",
+      "pillar": "em",
+      "date": "Dec 13, 2026",
+      "datetime": 1797199859,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Tesla\u2019s Semiconductor Ambitions Could Undermine Samsung\u2019s $16.5 Billion Chip Deal",
+      "summary": "Tesla needs Samsung to build its next-generation AI chips, yet it is quietly courting the very engineers who make that possible. As a canceled processor exposes new cracks, who ends up paying for the contradiction?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=fef4068aaf54b8b91962ccc6956928da57b42d5639df231b85598c53e8fd6337"
+    },
+    {
+      "ticker": "LUNR",
+      "pillar": "fut",
+      "date": "Dec 13, 2026",
+      "datetime": 1797193691,
+      "tag": "bear",
+      "tagLabel": "Bearish",
+      "headline": "Precious Metals Royalty And Streaming Companies - November 2026 Report",
+      "summary": "The Precious Metals R&S Index increased by 12.14% in November, and the Precious Metals R&S Equally Weighted Index declined by 2.52%.",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=ec5ad119eb946982d0eeafcd3c287117cc04282a3ef6a972e39b2cd8dca9e50e"
+    },
+    {
+      "ticker": "IONQ",
+      "pillar": "fut",
+      "date": "Dec 13, 2026",
+      "datetime": 1797188102,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "Forget Rigetti Computing: These 2 Quantum Stocks Offer Far Better Risk-Reward Profiles Right Now",
+      "summary": "IonQ and Quantinuum look like better buys than Rigetti.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=0d5409e8d8807a765cf3677f9be5b2ec8a47e15baad8e8743ef1295b5911f612"
+    },
+    {
+      "ticker": "RKLB",
+      "pillar": "fut",
+      "date": "Dec 13, 2026",
+      "datetime": 1797177958,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "Jefferies Rates SpaceX a Buy With a $210 Target. Is SpaceX\u2019s Selloff Overdone?",
+      "summary": "Key TakeawaysJefferies rates SpaceX a Buy with a $210 target, 45% above the stock\u2019s Dec. 11 close.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=2fd4ccf0960125edf91d64bd45dddff6c530f2a6383187666a75908ff1e44556"
+    },
+    {
+      "ticker": "RKLB",
+      "pillar": "fut",
+      "date": "Dec 13, 2026",
+      "datetime": 1797175203,
+      "tag": "bear",
+      "tagLabel": "Bearish",
+      "headline": "Sitting on a Big Loss in Rocket Lab, AST SpaceMobile, or Archer Aviation? Here's the Tax Move to Make Before Dec. 31 -- and the 30-Day Rule That Can Ruin It.",
+      "summary": "These three space and aviation companies are well off their peaks this year. If you invested at a high, you could turn that into a tax write-off.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=b3b7e2b5b54a5b66b900253c7a648a06e079f011ae436bf780dc4be24afa6832"
+    },
+    {
+      "ticker": "ASTS",
+      "pillar": "fut",
+      "date": "Dec 13, 2026",
+      "datetime": 1797172562,
+      "tag": "bear",
+      "tagLabel": "Bearish",
+      "headline": "Starlink\u2019s Net Adds Slowed to About 280,000 in November From Over 420,000. That\u2019s a Problem for SpaceX",
+      "summary": "Key TakeawaysStarlink added about 280,000 consumer subscribers in November, down from more than 420,000 in October, according to Bank of America\u2019s tracker. The slowdown hit during a half-price Black Friday offer, and Starlink earns most of SpaceX\u2019s operating profit.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=322258275f6625291524080b3490b2264baa899c25697de66a4337960ac79333"
+    },
+    {
+      "ticker": "RKLB",
+      "pillar": "fut",
+      "date": "Dec 13, 2026",
+      "datetime": 1797165782,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "The FCC Just Approved 1 Million SpaceX AI Satellites. Here's What It Means for Rocket Lab and AST SpaceMobile.",
+      "summary": "Elon Musk's 1 million-satellite Starmind project could be bad news for AST SpaceMobile stock -- and great news for Rocket Lab.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=3925bf5e3d34601513f3a8d479e28e940ae3d4127fd85a66df3d946882756755"
+    },
+    {
+      "ticker": "ASTS",
+      "pillar": "fut",
+      "date": "Dec 13, 2026",
+      "datetime": 1797163933,
+      "tag": "bear",
+      "tagLabel": "Bearish",
+      "headline": "BCE Targets $500 Million in Annual AI Campus Revenue, Lower Debt by 2027",
+      "summary": "BCE (NYSE:BCE) is targeting a lower leverage ratio and the opening of a major Saskatchewan data center campus in 2027, CEO and President Mirko Bibic said at a UBS communications event. Bibic said BCE expects to reduce its leverage ratio to 3.5 times by the end of 2027 and bring it down further afte",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=650c1e965d32afcc03d76fd6be7d93b0ff20d18ec3d1841bf2a04ca1574a5c06"
+    },
+    {
+      "ticker": "RKLB",
+      "pillar": "fut",
+      "date": "Dec 13, 2026",
+      "datetime": 1797161162,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Prediction: This Will Be Rocket Lab's Stock Price When Neutron Finally Launches",
+      "summary": "Pricing Rocket Lab stock on launch day will be like trying to pin a tail on a galloping donkey.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=c09e02723aef5830cc7cbd3e020b44692844a54d6b07716f1841d48e4e10efe7"
+    },
+    {
+      "ticker": "SSNLF",
+      "pillar": "em",
+      "date": "Dec 13, 2026",
+      "datetime": 1797154202,
+      "tag": "bear",
+      "tagLabel": "Bearish",
+      "headline": "5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled",
+      "summary": "Investing.com -- Here are the biggest analyst moves in the area of artificial intelligence (AI) for this week.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=8c2b898a0e4012e7bcac1fba2f51010c11a4df15c1d8b5a30c6298c641ed6a22"
+    },
+    {
+      "ticker": "MELI",
+      "pillar": "em",
+      "date": "Dec 13, 2026",
+      "datetime": 1797153962,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "MercadoLibre Stock Continues to Struggle. Here's How History Paves the Way for a Massive Rebound.",
+      "summary": "MercadoLibre is investing heavily in its business, much like Amazon a generation ago.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=df78540050370e2d296d83d6b687156dcf7943f264947a2f9aa50e22ab3a612a"
+    },
+    {
+      "ticker": "SSNLF",
+      "pillar": "em",
+      "date": "Dec 13, 2026",
+      "datetime": 1797150650,
+      "tag": "bear",
+      "tagLabel": "Bearish",
+      "headline": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes \u2014 IO Fund Flags Key Risks",
+      "summary": "Analysts at IO Fund noted that these new rules could create additional compliance hurdles for Nvidia, AMD and other companies selling advanced computing chips.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f78da5c427be85fee5f3b9200b8a41420328b293e5bbe799b6773cc33a1b2831"
+    },
+    {
+      "ticker": "GRAB",
+      "pillar": "em",
+      "date": "Dec 13, 2026",
+      "datetime": 1797140842,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Grab: Buying At A Staggering Discount Before Ebitda More Than Doubles",
+      "summary": "",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=68d7fe38273ed1413e5f4c954eab2df4a3a24336015a969689d6a1854918dc70"
+    },
     {
       "ticker": "ASTS",
       "pillar": "fut",
@@ -96,30 +252,6 @@
       "summary": "Nuclear power just took a step closer to the factory floor and the data hall, as X-energy secured U.S. regulatory approval for its first Xe-100 project with Dow in Texas. That kind of real world progress can reshape which companies benefit from demand for cleaner, round the clock electricity. This article examines thre",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=5a41d98c5a0fc28ed30eb11c4126015e90a366b05a5bfb9e50f698502550eb23"
-    },
-    {
-      "ticker": "SSNLF",
-      "pillar": "em",
-      "date": "Dec 12, 2026",
-      "datetime": 1797091623,
-      "tag": "bear",
-      "tagLabel": "Bearish",
-      "headline": "Samsung Electronics (KOSE:A005930) Could Be 61% Undervalued On $15b Modexus Talks",
-      "summary": "Samsung Electronics (KOSE:A005930) is back in the spotlight after reports of advanced talks to acquire US based data center cooling specialist Modexus Solutions for about $15 billion in cash, in what could become South Korea\u2019s largest overseas deal. Recent trading has been choppy. Samsung Electronics\u2019 share price has f",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=17362b352ce9d3e2f8cc2ce9b1a51d58587900a57c528e98d06a8143988fa4ad"
-    },
-    {
-      "ticker": "ASTS",
-      "pillar": "fut",
-      "date": "Dec 12, 2026",
-      "datetime": 1797091605,
-      "tag": "bear",
-      "tagLabel": "Bearish",
-      "headline": "AST SpaceMobile Slips 4% Despite AT&T Handoff Win, Now Down 67% in 2026",
-      "summary": "Key TakeawaysAST SpaceMobile and AT&T handed live voice and data sessions from satellites back to the ground network, yet the stock still fell 4. 1% to $23.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=1d81b6e590487543cc6ceafba059f808fdb316746c700ad7e2a8a90bf8088f8d"
     },
     {
       "ticker": "IONQ",
@@ -230,66 +362,6 @@
       "url": "https://finnhub.io/api/news?id=0fe413777fd3f90bce20a3070445f870603b405d0c903cc7038aba116d9b71fb"
     },
     {
-      "ticker": "RKLB",
-      "pillar": "fut",
-      "date": "Dec 12, 2026",
-      "datetime": 1797076800,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "MarketBeat Week in Review - 12/7 - 12/11",
-      "summary": "Major indices headed for weekly losses after a hawkish Fed rate hike and an AI trade setback. MarketBeat's team rounds up the week's top stock stories, from NVIDIA to Rockwell Automation.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c7e8132575935573e8d9466f8e4e4ecf544a31e127d4fda52fc6cd1d813d7242"
-    },
-    {
-      "ticker": "SSNLF",
-      "pillar": "em",
-      "date": "Dec 12, 2026",
-      "datetime": 1797073542,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "Google\u2019s AI Glasses Start at $395. Snap\u2019s $2,195 Specs Have a Big Problem",
-      "summary": "Key TakeawaysGoogle\u2019s Gemini glasses went on sale Dec. 10 starting at $395, in frames from Warby Parker and Gentle Monster, a week after Snap began shipping its $2,195 Specs.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ca2dc49ca557ff8699f51361bdcff2ef1465663e7d4c246b128d62ef146bf32f"
-    },
-    {
-      "ticker": "ASTS",
-      "pillar": "fut",
-      "date": "Dec 12, 2026",
-      "datetime": 1797068341,
-      "tag": "bear",
-      "tagLabel": "Bearish",
-      "headline": "AST SpaceMobile Is Down 67% in 2026. Is It Time to Sell, or Load Up?",
-      "summary": "Key TakeawaysAST SpaceMobile stock is down 67% in 2026, and all of that loss came after June, as launches slipped and the company raised more money. SpaceX flies AST\u2019s satellites while building a rival phone service from space, and AT&T is still waiting on enough satellites to sell AST\u2019s coverage.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=be9e19ccf16579616144564a3729d1c07b84a74c36f8a2e09492663b49083188"
-    },
-    {
-      "ticker": "IONQ",
-      "pillar": "fut",
-      "date": "Dec 12, 2026",
-      "datetime": 1797068255,
-      "tag": "bear",
-      "tagLabel": "Bearish",
-      "headline": "IonQ Is Down 35% in 2026 but Expects Nearly 4x the Revenue: Dead Money, or Due for a Bounce?",
-      "summary": "Key TakeawaysIonQ is down 35% in 2026 despite guiding to $505 million to $515 million of revenue, nearly 4x 2025\u2019s $130 million. D-Wave Quantum and Rigetti Computing fell further.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=fd4555124bfae2167398be176c76d4f7dd753522cb1db6108026a0aa7b76979d"
-    },
-    {
-      "ticker": "SSNLF",
-      "pillar": "em",
-      "date": "Dec 12, 2026",
-      "datetime": 1797052638,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Eaton (ETN) Draws Fresh Focus In Ukraine Grid Rebuild And AI Cooling",
-      "summary": "Eaton (NYSE:ETN) has been highlighted as a key supplier for projects linked to Ukraine's energy grid reconstruction in 2026. The manufacturer is being discussed in relation to next generation power equipment for AI focused data centers that require advanced cooling. Investor interest in Eaton's role intensified after S",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=3cea8a667fe832d4b21ef01c28f766351b6b9ff74284f721c128c522f4c0c08c"
-    },
-    {
       "ticker": "OKLO",
       "pillar": "fut",
       "date": "Dec 12, 2026",
@@ -338,30 +410,6 @@
       "url": "https://finnhub.io/api/news?id=54277510aad1f57299a54fa7e1c57beaff6fb291096acf871ddd17e5e130b29f"
     },
     {
-      "ticker": "RKLB",
-      "pillar": "fut",
-      "date": "Dec 11, 2026",
-      "datetime": 1797026595,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate",
-      "summary": "SpaceX shares climbed Friday as progress in launch operations reinforced investor optimism about the company's long-term growth prospects.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=8f2e9a9cc2e09b174814f6952e9e2986d87a0f9e08d5c66fcd9bd34120e2dbbd"
-    },
-    {
-      "ticker": "ASTS",
-      "pillar": "fut",
-      "date": "Dec 11, 2026",
-      "datetime": 1797024060,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Defiance ETFs Announces Closure of Six Funds",
-      "summary": "NEW YORK, Dec. 11, 2026 (GLOBE NEWSWIRE) -- Tidal Financial Group and Defiance ETFs today announced plans to close and liquidate the following six exchange-traded funds, all listed on Cboe BZX Exchange: Defiance Daily Target 2X Long ASTS ETF (ASTY) Defiance Daily Target 2X Long OSS ETF (OSSL) Defiance Daily Target 2X L",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=06f48ce3f85af7d45a4250881f06ef344a770df82bbfb5040d7c87e34951e23d"
-    },
-    {
       "ticker": "MELI",
       "pillar": "em",
       "date": "Dec 11, 2026",
@@ -398,18 +446,6 @@
       "url": "https://finnhub.io/api/news?id=5a660f00bd3f07573925d3fa5f59567cdaf22d630fa190950e5ed9e97d46431a"
     },
     {
-      "ticker": "RKLB",
-      "pillar": "fut",
-      "date": "Dec 11, 2026",
-      "datetime": 1797015967,
-      "tag": "bear",
-      "tagLabel": "Bearish",
-      "headline": "AST SpaceMobile Is Down 28% in a Month and 67% This Year as Launch Delays Weigh. What Will It Take to Get ASTS Stock Back to $30?",
-      "summary": "AST SpaceMobile's biggest rival also happens to be its ride to orbit, and a rocket of its own is still years away. Can the company win back investors before another slipped launch date resets the clock again?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=488f9180be2a715cc3304571ce7bae868c1a7cf97ff21c8af1dff56473cc6f57"
-    },
-    {
       "ticker": "MELI",
       "pillar": "em",
       "date": "Dec 11, 2026",
@@ -420,18 +456,6 @@
       "summary": "One retailer is shrinking on purpose while a Latin American giant sacrifices profit to grow faster. Michael Burry's reported consumer picks head in opposite directions, and the AI chip leaders suddenly look like the riskier bet.",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=8eb5f4feb574248ab2634508faf0b92f4aa3b30368d776bb65b5462d612c5cb4"
-    },
-    {
-      "ticker": "RKLB",
-      "pillar": "fut",
-      "date": "Dec 11, 2026",
-      "datetime": 1797010081,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Rocket Lab: The Space Pure Play Is A Steal At This Price",
-      "summary": "Rocket Lab is a Buy, as its $3.6 billion backlog against $1 billion in revenue supports strong growth, with vertical integration reinforcing its moat.",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=1c305441716c628ea66f1c0d9f1f0561ab66f0c19289233b2b3f8a1371821342"
     },
     {
       "ticker": "MELI",
@@ -468,18 +492,6 @@
       "summary": "Key TakeawaysMercadoLibre trades at 32x forward earnings, 47% below its 5-year average of 60x. Much of that discount looks earned: revenue estimates keep rising and earnings estimates keep falling as management reinvests in shipping, fees and credit.",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=f87816e82255761092168a4fed454ce43cd69b22b309ebe34e9ccbf730905eb9"
-    },
-    {
-      "ticker": "MELI",
-      "pillar": "em",
-      "date": "Dec 11, 2026",
-      "datetime": 1796998060,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "MercadoLibre Stock: A Director Just Made the Biggest Insider Buy on Record",
-      "summary": "A MercadoLibre director put millions of his own money behind the stock, and the shares have already dipped below his price. With revenue surging, margins shrinking, and a huge loan book growing, is he seeing something Wall Street is missing?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=d1a8e298c6bcb699e24a6d998fefc3c8d2fd0741841a195a3e952c984dda8c4f"
     },
     {
       "ticker": "SE",
@@ -588,18 +600,6 @@
       "summary": "Flying taxis could be coming to a city near you, but developers like Joby Aviation must first clear regulatory hurdles.",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=13e0232a8589f0660551f4cda9c0c593a1a26f23f16a0c38a173505b5ac77c99"
-    },
-    {
-      "ticker": "LUNR",
-      "pillar": "fut",
-      "date": "Dec 10, 2026",
-      "datetime": 1796926501,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "AST SpaceMobile vs. Intuitive Machines: Which Space Infrastructure Stock Is a Better Buy for 2027?",
-      "summary": "AST SpaceMobile is trying to connect standard phones from orbit, while Intuitive Machines supplies lunar logistics for NASA, and the two differ sharply on debt and valuation.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=be19e7724756822acf6bc9692437362d28815aefc0b6bc8ef35413e9875202e2"
     }
   ]
 }
