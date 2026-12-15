@@ -1,11 +1,11 @@
 {
   "decision": "update",
-  "ticker": "IONQ",
-  "reasoning": "IonQ is up 50% since Nov 20 heading into what news describes as a 'make-or-break 2027' for quantum computing. The stock has pulled back 3.4% today, creating a potential entry point. With quantum computing reaching an inflection point in commercial viability discussions and IonQ positioned as a leading pure-play, this is the ideal moment for a thesis update ahead of year-end positioning.",
-  "title": "IonQ: The 50% Rally Pauses \u2014 Positioning for Quantum's 2027 Reckoning",
-  "angle": "Consensus is debating whether quantum is 5 or 15 years away from commercial scale. Liria's view: the 2027 'make-or-break' narrative actually favors IonQ specifically because enterprise cloud partnerships (AWS, Azure, Google) create revenue floors that competitors lack \u2014 the stock isn't pricing in optionality on near-term government contracts or the AI-quantum convergence thesis.",
-  "rating": "High Risk \u00b7 Futurist Bet",
-  "price_target": 42,
+  "ticker": "RKLB",
+  "reasoning": "Rocket Lab just secured a transformative $591M satellite contract from Viasat, representing one of their largest Space Systems wins ever. This comes amid competitive pressure from Schmidt-backed Amazon rocket deals, creating an inflection point worth analyzing. The stock is up nearly 2% today despite broader tech weakness, signaling market recognition of the contract's strategic importance.",
+  "title": "Rocket Lab: Viasat's $591M Vote of Confidence Changes the Space Systems Calculus",
+  "angle": "Consensus still values RKLB primarily as a launch company competing with SpaceX on cadence. The Viasat contract reveals the real story: Rocket Lab is becoming a vertically-integrated space prime contractor where launch is the loss leader and satellite manufacturing is the margin engine. At $57, the market hasn't fully priced the Space Systems segment hitting $1B+ revenue run-rate potential.",
+  "rating": "Bullish \u00b7 On Watch",
+  "price_target": 72,
   "word_count_target": 1000,
-  "date": "December 14, 2026"
+  "date": "December 15, 2026"
 }

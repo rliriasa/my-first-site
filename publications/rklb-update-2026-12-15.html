@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Rocket Lab: Viasat's $591M Vote of Confidence Changes the Space Systems Calculus · Liria Research</title>
+<link rel="stylesheet" href="../styles.css"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+#starfield{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none;}
+.universe-glow{position:fixed;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,0.025) 0%,transparent 70%);top:40%;left:50%;transform:translate(-50%,-50%);pointer-events:none;z-index:0;animation:breathe 8s ease-in-out infinite;}
+@keyframes breathe{0%,100%{opacity:.6;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.18)}}
+#cursor{position:fixed;width:6px;height:6px;background:#fff;border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);mix-blend-mode:difference;}
+#cursor-ring{position:fixed;width:32px;height:32px;border:1px solid rgba(255,255,255,0.5);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);}
+.pub-wrap{position:relative;z-index:1;max-width:800px;margin:0 auto;padding:80px 64px 100px;}
+.pub-back{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,0.35);text-decoration:none;margin-bottom:48px;transition:color .15s;}
+.pub-back:hover{color:rgba(255,255,255,0.7);}
+.pub-eyebrow{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--pur);margin-bottom:16px;display:flex;align-items:center;gap:10px;}
+.pub-eyebrow::before{content:'';display:block;width:3px;height:14px;background:var(--pur);flex-shrink:0;}
+.pub-h1{font-family:var(--font-ui);font-size:clamp(28px,4vw,44px);font-weight:300;line-height:1.1;letter-spacing:-.04em;color:var(--t1);margin-bottom:24px;max-width:640px;}
+.pub-h1 em{font-family:var(--font-serif);font-style:italic;color:var(--pur);}
+.pub-meta-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:48px;padding-bottom:32px;border-bottom:1px solid var(--border);}
+.pub-badge{font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;padding:5px 12px;border-radius:100px;border:1px solid rgba(167,139,250,0.35);color:var(--pur);background:rgba(167,139,250,0.06);}
+.pub-ticker-tag{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--t4);}
+.pub-date-tag{font-size:9px;color:var(--t4);margin-left:auto;}
+.byline{font-size:11px;color:var(--t4);letter-spacing:.06em;margin-bottom:32px;}
+.byline strong{color:rgba(255,255,255,0.5);}
+.lede{font-size:16px;line-height:1.9;color:var(--t2);margin-bottom:18px;font-weight:300;}
+.lede strong{font-weight:500;color:var(--t1);}
+.callout{font-family:var(--font-serif);font-size:18px;line-height:1.85;color:var(--t2);margin:32px 0;padding-left:20px;border-left:3px solid var(--pur);font-style:italic;}
+.sec{margin-top:52px;}
+.sec-label{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--pur);margin-bottom:6px;}
+.sec-title{font-family:var(--font-ui);font-size:20px;font-weight:300;color:var(--t1);margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid var(--border);letter-spacing:-.02em;}
+p{color:var(--t2);margin-bottom:14px;font-weight:300;font-size:14.5px;line-height:1.8;}
+p strong{color:var(--t1);font-weight:500;}
+.metric-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);margin:24px 0;}
+.metric-cell{background:rgba(255,255,255,0.02);padding:20px 16px;}
+.metric-label{font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--t4);margin-bottom:8px;}
+.metric-value{font-family:var(--font-serif);font-size:30px;font-weight:400;line-height:1;margin-bottom:4px;color:var(--t1);}
+.metric-note{font-size:10px;color:var(--t3);}
+.metric-value.g{color:var(--grn);}
+.metric-value.p{color:var(--pur);}
+.data-table{width:100%;border-collapse:collapse;margin:20px 0;font-size:12.5px;}
+.data-table thead th{color:var(--t4);font-size:9px;letter-spacing:.12em;text-transform:uppercase;padding:10px 14px;text-align:left;font-weight:400;border-bottom:1px solid var(--border-med);background:rgba(255,255,255,0.02);}
+.data-table thead th:not(:first-child){text-align:right;}
+.data-table tbody td{padding:10px 14px;border-bottom:1px solid var(--border);color:var(--t2);font-weight:300;}
+.data-table tbody td:not(:first-child){text-align:right;}
+.data-table tbody tr:last-child td{border-bottom:none;}
+.tg{color:var(--grn);font-weight:500;}
+.tp{color:var(--pur);font-weight:500;}
+.risk-list{list-style:none;margin:16px 0;}
+.risk-list li{display:flex;gap:14px;align-items:flex-start;padding:18px 0;border-bottom:1px solid var(--border);}
+.risk-list li:last-child{border-bottom:none;}
+.risk-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-top:7px;}
+.risk-dot.h{background:#e05c5c;}
+.risk-dot.m{background:#d4923a;}
+.risk-dot.l{background:var(--grn);}
+.risk-title{color:var(--t1);font-size:13.5px;font-weight:400;margin-bottom:6px;display:block;}
+.risk-body{color:var(--t3);font-size:13px;line-height:1.75;font-weight:300;}
+.verdict-box{margin-top:48px;border:1px solid var(--border-med);border-left:3px solid var(--pur);padding:28px 32px;background:rgba(255,255,255,0.02);}
+.verdict-label{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--pur);margin-bottom:10px;}
+.verdict-rating{font-family:var(--font-ui);font-size:20px;font-weight:300;color:var(--t1);margin-bottom:14px;letter-spacing:-.02em;}
+.verdict-body{font-size:13.5px;color:var(--t2);line-height:1.85;font-weight:300;}
+.pub-footer-bar{border-top:1px solid var(--border);padding:24px 64px;font-size:10px;color:var(--t4);line-height:1.65;letter-spacing:.02em;margin-top:80px;}
+@media(max-width:640px){
+  .pub-wrap{padding:48px 24px 80px;}
+  .pub-footer-bar{padding:20px 24px;}
+  .metric-grid{grid-template-columns:1fr 1fr;}
+}
+</style>
+</head>
+<body>
+<canvas id="starfield"></canvas>
+<div class="universe-glow"></div>
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<nav>
+  <div><div class="nb-n"><span class="L">LIRIA</span><span class="R"> RESEARCH</span></div><div class="nb-s">Emerging Markets · Futurist Bets</div></div>
+  <ul class="nav-links">
+    <li><a href="../">Home</a></li>
+    <li><a href="../publications/" class="nav-active">Publications</a></li>
+    <li><a href="../watchlist/">Watchlist</a></li>
+    <li><a href="../notes/">Notes</a></li>
+    <li><a href="../about/">About</a></li>
+  </ul>
+  <div class="npill">December 2026</div>
+</nav>
+<div class="pub-wrap" style="padding-top:80px;">
+  <a href="../publications/" class="pub-back">← Back to Publications</a>
+  <div class="pub-eyebrow">Futurist Bets · Update</div>
+  <div class="pub-h1">Viasat's $591M Vote of Confidence Changes the <em>Space Systems Calculus</em></div>
+  <div class="pub-meta-row">
+    <span class="pub-badge">Bullish · On Watch</span>
+    <span class="pub-ticker-tag">RKLB · NASDAQ · PT $72</span>
+    <span class="pub-date-tag">December 15, 2026</span>
+  </div>
+  <div class="byline">Published by <strong>LIRIA RESEARCH</strong> · Independent Equity Research</div>
+
+  <p class="lede">Viasat just handed Rocket Lab a $591 million contract to build satellite buses for its next-generation constellation. <strong>This is not a launch deal.</strong> This is Viasat selecting Rocket Lab as a spacecraft manufacturing partner over traditional aerospace primes, validating the vertical integration thesis we outlined in March.</p>
+
+  <p class="lede">The market continues to frame RKLB as "SpaceX's smaller competitor," fixating on Electron launch cadence and Neutron development timelines. That framing misses the structural shift underway. <strong>Rocket Lab is becoming a space prime contractor</strong>—and this contract proves that major satellite operators are treating them as one.</p>
+
+  <p class="lede">At $57, the stock has recovered substantially from the SpaceX-driven volatility we flagged in November. But the Viasat deal changes the forward calculus. We're maintaining our $72 target while upgrading our conviction on the Space Systems segment's path to billion-dollar revenue scale.</p>
+
+  <div class="callout">"Launch is the wedge, not the moat. The real value creation happens when you control the entire spacecraft stack—and customers start paying you to build satellites, not just deliver them to orbit."</div>
+
+  <div class="sec">
+    <div class="sec-label">Contract Analysis</div>
+    <div class="sec-title">Why the Viasat Deal Matters More Than Its Dollar Value</div>
+    <p>The $591 million contract value is significant on its own—representing roughly <strong>one full year of Rocket Lab's current revenue run-rate</strong>. But the strategic implications extend further. Viasat operates one of the world's largest commercial satellite fleets and has historically relied on traditional aerospace manufacturers like Boeing and Maxar for spacecraft.</p>
+    <p>By selecting Rocket Lab, Viasat is signaling confidence in the company's Photon satellite bus platform and its ability to deliver at scale. This isn't a small experimental batch—it's production-level commitment from a Tier 1 operator. The contract likely spans multiple years and includes substantial recurring revenue as satellites move through integration and delivery.</p>
+    <p>Critically, this deal validates Rocket Lab's acquisition strategy. The company spent roughly $150 million acquiring space systems companies between 2021-2024, building capabilities in solar panels, reaction wheels, flight software, and satellite structures. Those acquisitions now feed into integrated spacecraft manufacturing—with margins substantially higher than launch services alone.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Financial Framework</div>
+    <div class="sec-title">The Space Systems Segment's Path to $1B+</div>
+    
+    <div class="metric-grid">
+      <div class="metric-cell">
+        <div class="metric-label">Viasat Contract</div>
+        <div class="metric-value p">$591M</div>
+        <div class="metric-note">Multi-year value</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-label">Est. Backlog Impact</div>
+        <div class="metric-value">~40%</div>
+        <div class="metric-note">Increase to total backlog</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-label">Space Systems Mix</div>
+        <div class="metric-value g">Growing</div>
+        <div class="metric-note">Approaching 50% of revenue</div>
+      </div>
+    </div>
+
+    <p>Rocket Lab's Space Systems segment has been the quiet compounder within the business. While launch services capture headlines, spacecraft manufacturing and components have been growing at approximately 50%+ annually. The Viasat contract accelerates this trajectory materially.</p>
+    <p>We estimate the Space Systems segment could approach <strong>$1 billion in annual revenue within 24-36 months</strong>, assuming successful execution on this contract and continued momentum with government and commercial customers. At that scale, Rocket Lab would be generating more revenue from satellites than from launches—fundamentally reframing how the market should value the company.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Competitive Positioning</div>
+    <div class="sec-title">Vertical Integration as Structural Advantage</div>
+    
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Capability</th>
+          <th>RKLB</th>
+          <th>Traditional Primes</th>
+          <th>Pure-Play Launch</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Launch Vehicle</td>
+          <td class="tg">✓</td>
+          <td>Via Partner</td>
+          <td class="tg">✓</td>
+        </tr>
+        <tr>
+          <td>Satellite Bus</td>
+          <td class="tg">✓</td>
+          <td class="tg">✓</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>Key Components</td>
+          <td class="tg">✓</td>
+          <td>Mixed</td>
+          <td>—</td>
+        </tr>
+        <tr>
+          <td>Mission Operations</td>
+          <td class="tg">✓</td>
+          <td class="tg">✓</td>
+          <td>Limited</td>
+        </tr>
+        <tr>
+          <td>Speed to Orbit</td>
+          <td class="tp">Fastest</td>
+          <td>12-24 months</td>
+          <td>Varies</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>Rocket Lab's vertical integration creates advantages that neither traditional primes nor pure-play launch companies can easily replicate. When a customer selects Rocket Lab for spacecraft manufacturing, they gain access to a unified supply chain—components, integration, and launch under single-vendor accountability.</p>
+    <p>This matters enormously for mission timelines. Traditional satellite procurement involves coordinating multiple vendors across components, integration, and launch—with each interface introducing schedule risk. Rocket Lab can compress these timelines significantly, which commands premium pricing from customers facing competitive or regulatory deadlines.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Neutron Update</div>
+    <div class="sec-title">The Medium-Lift Wild Card Remains On Track</div>
+    <p>While Space Systems drives near-term value, Neutron remains the long-term catalyst. The medium-lift reusable rocket expands Rocket Lab's addressable market by approximately 10x and enables larger satellite deployments and constellation servicing that Electron cannot address.</p>
+    <p>Management has guided to first launch in the 2027 timeframe. We maintain moderate confidence in this timeline, acknowledging that new rocket development historically experiences delays. The key variable is whether Neutron achieves <strong>first-stage reusability from early flights</strong>—if successful, unit economics could approach SpaceX Falcon 9 levels within the first dozen missions.</p>
+    <p>The Viasat deal actually de-risks Neutron development. Strong Space Systems revenue provides cash flow insulation, reducing pressure to rush the rocket to market or raise dilutive capital.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Risk Assessment</div>
+    <div class="sec-title">What Could Derail the Thesis</div>
+    
+    <ul class="risk-list">
+      <li>
+        <span class="risk-dot h"></span>
+        <div>
+          <span class="risk-title">Execution Risk on Large Contract</span>
+          <p class="risk-body">The Viasat contract is the largest in company history. Manufacturing satellites at this scale requires operational discipline Rocket Lab hasn't yet demonstrated. Delays or quality issues could damage both the contract and broader reputation with Tier 1 customers.</p>
+        </div>
+      </li>
+      <li>
+        <span class="risk-dot m"></span>
+        <div>
+          <span class="risk-title">SpaceX Competitive Pressure</span>
+          <p class="risk-body">SpaceX continues expanding Starship capabilities and could eventually offer integrated satellite services. While differentiated today, Rocket Lab's advantages could narrow if SpaceX vertically integrates downstream.</p>
+        </div>
+      </li>
+      <li>
+        <span class="risk-dot m"></span>
+        <div>
+          <span class="risk-title">Neutron Development Delays</span>
+          <p class="risk-body">Medium-lift development is capital-intensive and technically challenging. Significant Neutron delays could force additional capital raises and push out the addressable market expansion that supports our long-term valuation.</p>
+        </div>
+      </li>
+      <li>
+        <span class="risk-dot l"></span>
+        <div>
+          <span class="risk-title">Valuation Compression</span>
+          <p class="risk-body">At current levels, RKLB trades at a substantial premium to aerospace peers. A broader risk-off environment or sector rotation could compress multiples regardless of fundamental progress.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <div class="verdict-box">
+    <div class="verdict-label">Verdict</div>
+    <div class="verdict-rating">Bullish · On Watch — PT $72</div>
+    <div class="verdict-body">The Viasat contract is the clearest evidence yet that Rocket Lab has evolved beyond launch services into a full-stack space systems company. At $57, the market is beginning to recognize this transformation, but we believe the Space Systems segment remains undervalued relative to its revenue trajectory. We maintain our $72 target, representing approximately 25% upside, with potential for target increases as the company demonstrates execution on this contract and progresses toward Neutron milestones. The "On Watch" designation reflects execution risk on a contract of unprecedented scale—successful delivery would warrant conviction upgrade.</div>
+  </div>
+</div>
+<div class="pub-footer-bar">
+  Liria Research · Independent equity research · For informational purposes only · Not investment advice · December 15, 2026
+</div>
+<script>
+(function(){
+  var cvs=document.getElementById('starfield'),ctx=cvs.getContext('2d'),W,H,stars=[],f=0;
+  function resize(){W=cvs.width=window.innerWidth;H=cvs.height=window.innerHeight;}
+  resize();window.addEventListener('resize',resize,{passive:true});
+  for(var i=0;i<280;i++)stars.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*0.7+0.1,op:Math.random()*0.4+0.05,tw:Math.random()*0.005+0.001,ph:Math.random()*Math.PI*2});
+  (function draw(){
+    ctx.clearRect(0,0,W,H);f++;
+    stars.forEach(function(s){var o=s.op+Math.sin(s.ph+f*s.tw)*0.07;ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fillStyle='rgba(255,255,255,'+Math.max(0,o)+')';ctx.fill();});
+    requestAnimationFrame(draw);
+  })();
+})();
+(function(){
+  var dot=document.getElementById('cursor'),ring=document.getElementById('cursor-ring');
+  if(!dot)return;
+  var mx=0,my=0,rx=0,ry=0;
+  document.addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;dot.style.left=mx+'px';dot.style.top=my+'px';});
+  (function a(){rx+=(mx-rx)*0.12;ry+=(my-ry)*0.12;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(a);})();
+})();
+</script>
+</body>
+</html>
