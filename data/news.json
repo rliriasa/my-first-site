@@ -1,6 +1,174 @@
 {
-  "updated": "2026-12-16T06:50:51.629291+00:00",
+  "updated": "2026-12-16T21:58:12.764202+00:00",
   "items": [
+    {
+      "ticker": "RKLB",
+      "pillar": "fut",
+      "date": "Dec 16, 2026",
+      "datetime": 1797449717,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "Rocket Lab Sinks 6% as FCC Clears $8 Billion Iridium Deal: Beck Says It\u2019s \u201cAll-Systems-Go\u201d",
+      "summary": "Key TakeawaysRocket Lab fell 6% today after saying its roughly $8 billion Iridium Communications deal should close on or about Dec. 17.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=16b601c35d7e1f195d5e5d0913d0a793c323bfd46439f8df41f64dd2952e30e7"
+    },
+    {
+      "ticker": "RKLB",
+      "pillar": "fut",
+      "date": "Dec 16, 2026",
+      "datetime": 1797449101,
+      "tag": "bear",
+      "tagLabel": "Bearish",
+      "headline": "Why RocketLab Stock Is Down Today",
+      "summary": "Rocket Lab's Iridium deal just cleared its last regulatory hurdle, yet the stock is falling.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=ff1ae2da71d2e38e2696b3084ff9a1c61838eb1e1c10054298fde4a642f109fd"
+    },
+    {
+      "ticker": "RKLB",
+      "pillar": "fut",
+      "date": "Dec 16, 2026",
+      "datetime": 1797449101,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "Investor Alert: Rocket Lab's $8 Billion Acquisition of Iridium Communications Just Received FCC Approval",
+      "summary": "Rocket Lab's acquisition of Iridium has cleared its final regulatory hurdle. Here's what it means for investors.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=064c99ff366fd1952eed58f9fcddbad14260564af33aefdefcb3f244125fa8fd"
+    },
+    {
+      "ticker": "RKLB",
+      "pillar": "fut",
+      "date": "Dec 16, 2026",
+      "datetime": 1797443520,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Nvidia, Micron, GE Vernova, Caterpillar, Jabil, Rocket Lab, and More Stocks That Explain Today\u2019s Market",
+      "summary": "Many AI-related stocks rise on Wednesday.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=7ded866927ea83ef5d81c234fb88dec077646c819ee20fdb5f9ab8f42ef938bd"
+    },
+    {
+      "ticker": "RKLB",
+      "pillar": "fut",
+      "date": "Dec 16, 2026",
+      "datetime": 1797442709,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Stock Market Midday, Dec. 16: Markets Muted, Micron Gains 6%",
+      "summary": "Stocks hold near flat as investors weigh retail sales data and signs of a shaky recovery, today, Dec. 16, 2026.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=48fa5fe9c46bda9a894489309385ca3bda580e89994908e35443ac2dd455310e"
+    },
+    {
+      "ticker": "DAVE",
+      "pillar": "us",
+      "date": "Dec 16, 2026",
+      "datetime": 1797419409,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Dave: The Stock Price Falls Despite Strong Revenue Growth",
+      "summary": "Dave remains a Buy after its selloff, with a $300 target reduced from $390\u00e2\u0080\u0093$430 to reflect legal pressure.",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=b2f45a2aa40536ec1738ea4ec0913683a7537829e57269a66573262b290a0b0d"
+    },
+    {
+      "ticker": "JOBY",
+      "pillar": "fut",
+      "date": "Dec 16, 2026",
+      "datetime": 1797415690,
+      "tag": "bear",
+      "tagLabel": "Bearish",
+      "headline": "Is Joby Aviation (JOBY) Overvalued Even After Its 76% Fall?",
+      "summary": "Joby Aviation has seen its share price fall sharply this year, which puts fresh focus on whether the current US$3.39 level lines up with what the business is actually generating in sales. For anyone tracking the electric vertical takeoff and landing story, the key issue is how far the revenue base goes in supporting to",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=b6a072961b53a6f7edcda45785ff7a833c81c67c8e83031cb4a1b4b50e1d1889"
+    },
+    {
+      "ticker": "SE",
+      "pillar": "em",
+      "date": "Dec 16, 2026",
+      "datetime": 1797413284,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "'Saudi\u2019s PIF to Unite EA and Savvy to Create Video Game Giant' - Bloomberg Exclusive",
+      "summary": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-s-pif-to-unite-ea-and-savvy-to-create-video-game-giant",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=eeeb633114635ecf5104e82c93b510b469c86e380f0099d99748118f2dfa68e4"
+    },
+    {
+      "ticker": "SSNLF",
+      "pillar": "em",
+      "date": "Dec 16, 2026",
+      "datetime": 1797412361,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "Micron Technology Stock Is Surging Wednesday: What's Going On?",
+      "summary": "Micron stock jumps nearly 5% premarket as Oracle&#39;s cloud results lift AI sentiment ahead of Thursday&#39;s Q1 earnings.",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=3cb29250e9529043e16f4c97c7ed57f572049ba693b6d8e6a2aeff150ddc65c9"
+    },
+    {
+      "ticker": "JOBY",
+      "pillar": "fut",
+      "date": "Dec 16, 2026",
+      "datetime": 1797412277,
+      "tag": "bear",
+      "tagLabel": "Bearish",
+      "headline": "Joby Aviation (JOBY) Dubai Air Taxi Debut Puts A Pricey Narrative In Focus",
+      "summary": "Joby Aviation (JOBY) just moved its electric air taxi concept into real-world service trials, flying piloted eVTOL aircraft between new vertiports at Dubai International Airport and Dubai Marina. Despite this operational milestone in Dubai, Joby Aviation\u2019s share price has been under heavy pressure, with the stock down ",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=be4643244c55f43e803847b0e94c969c97bd14776679f1e7b6dd128a34dcaa96"
+    },
+    {
+      "ticker": "JOBY",
+      "pillar": "fut",
+      "date": "Dec 16, 2026",
+      "datetime": 1797408481,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "Joby Aviation (JOBY) Flew The First All Electric Dubai Air Taxi Route",
+      "summary": "Joby Aviation (NYSE: JOBY) completed the first all electric air taxi flights between Dubai International Airport and Dubai Marina. The flights linked two newly built urban vertiports that connect with Dubai's wider transport system and city infrastructure. The routes were flown as point to point services, providing a l",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=ccd7ce5d215ac18ff9ee43e6f6d8ad833d87a5f369290b26c7bae876efab7acd"
+    },
+    {
+      "ticker": "ASTS",
+      "pillar": "fut",
+      "date": "Dec 16, 2026",
+      "datetime": 1797408468,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "What's Going On With SpaceX Stock Wednesday?",
+      "summary": "SpaceX shares gain premarket as Nasdaq futures climb and investors weigh Tesla merger hopes and SpaceX&#39;s mobile network plans.",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=8882e5a5643ed61f3604a782e73bb8303cb73bdc628f5f0c0dbb827e15f0e5f2"
+    },
+    {
+      "ticker": "ASTS",
+      "pillar": "fut",
+      "date": "Dec 16, 2026",
+      "datetime": 1797406500,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "AST SpaceMobile: Why I Remain Bullish Despite The Crash",
+      "summary": "The bull case for AST SpaceMobile: agreements with over 60 operators reach 3 billion subscribers and reduce customer acquisition costs.",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=c32f257e6b0c69ac4de2d5a95e405b70cffc83b8252fd40a4d421ff43899f11e"
+    },
+    {
+      "ticker": "DAVE",
+      "pillar": "us",
+      "date": "Dec 16, 2026",
+      "datetime": 1797396963,
+      "tag": "bear",
+      "tagLabel": "Bearish",
+      "headline": "Dave: The Bulls Are Ready To Run Again Following A 46% Since My Last Downgrade",
+      "summary": "",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=830af974da7bb4e9dfdc7fe605433a2b37f5be1611ea2f3c3814833db937b0ce"
+    },
     {
       "ticker": "IBN",
       "pillar": "em",
@@ -14,18 +182,6 @@
       "url": "https://finnhub.io/api/news?id=b43b87ad9498cd42198c232bee21a8bebbfe1c33baa26e9de551b2f33f8a8e10"
     },
     {
-      "ticker": "RKLB",
-      "pillar": "fut",
-      "date": "Dec 16, 2026",
-      "datetime": 1797383462,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "A Rocket Maker, a Conglomerate, and a Snack Giant: The Best 3 Stocks to Buy for 2027 Outside of Tech",
-      "summary": "One needs a new rocket to fly in 2027, and one needs almost nothing to change.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=0146a7241aef33eb776533cab7200c8371e6e915f26ba2bc85d4fe86f015e421"
-    },
-    {
       "ticker": "ASTS",
       "pillar": "fut",
       "date": "Dec 15, 2026",
@@ -36,18 +192,6 @@
       "summary": "Quick Read SpaceX has more than 600 direct-to-cell satellites in orbit, compared with 12 operational BlueBird satellites for AST SpaceMobile. ASTS aims to reach approximately 45 satellites by mid-2027. ASTS is betting its larger satellites and partnerships with more than...",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=de90ef1ad459bc36c3c335ae9ce1b60030544f77c7d4241948e54f3503439289"
-    },
-    {
-      "ticker": "RKLB",
-      "pillar": "fut",
-      "date": "Dec 15, 2026",
-      "datetime": 1797371521,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "3 Dates in 2027 That Will Decide Where Rocket Lab Stock Goes Next",
-      "summary": "Investors should keep an eye on the Neutron, the Iridium acquisition, and its NASA launches.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=8b402da670641b7d8aa1ff80d8387f7bace19c6daf38ec02df236125d1e394e2"
     },
     {
       "ticker": "GGAL",
@@ -74,18 +218,6 @@
       "url": "https://finnhub.io/api/news?id=a8bc0f59c2cae00178963cdda3735b1c0bf57e6bd80d11509c5b4dd2a9d78fd0"
     },
     {
-      "ticker": "RKLB",
-      "pillar": "fut",
-      "date": "Dec 15, 2026",
-      "datetime": 1797370476,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "RKLB, IRDM Stocks Edge Higher After FCC Clears Rocket Lab's $8B Iridium Takeover",
-      "summary": "The FCC approval covers the company\u2019s acquisition of Iridium\u2019s licenses covering 8 megahertz of L-band spectrum for direct-to-device services, its operational constellation of 66 low-Earth-orbit satellites and associated ground facilities.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5b58b9f2a4300f56d954d4eb58dcdb9d11547be4f9b573d3abb1c4ba87454610"
-    },
-    {
       "ticker": "ASTS",
       "pillar": "fut",
       "date": "Dec 15, 2026",
@@ -96,30 +228,6 @@
       "summary": "AST SpaceMobile (ASTS) is asking investors to take an irrational risk, given its enormous funding needs and the uncertainty surrounding the business. The Texas-based satellite designer and manufacturer needs to raise billions before it can reach multi-billion-dollar annual revenue, a target Wall Street analysts do not ",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=23e57d473c4c6c2ce304a7f6ace00decfd838668471024d7e4dd7ad194a4363b"
-    },
-    {
-      "ticker": "RKLB",
-      "pillar": "fut",
-      "date": "Dec 15, 2026",
-      "datetime": 1797369301,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "Rocket Lab Lands $591 Million Viasat Deal",
-      "summary": "A big satellite order shows what Rocket Lab can build while its big rocket is still on the ground.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b72f2101940b774d3ae529e06aa9ce872bb7fd7c8e5ce2488e9419d718c7697f"
-    },
-    {
-      "ticker": "RKLB",
-      "pillar": "fut",
-      "date": "Dec 15, 2026",
-      "datetime": 1797369000,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "FCC Approves Rocket Lab\u2019s Acquisition of Iridium Communications",
-      "summary": "FCC Approves Rocket Lab\u2019s Acquisition of Iridium Communications The FCC has approved Rocket Lab's acquisition of Iridium Communications. LONG BEACH, Calif., Dec. 15, 2026 (GLOBE NEWSWIRE) -- Rocket Lab Corporation (Nasdaq: RKLB) (\u201cRocket Lab\u201d), a global leader in launch services and space systems, today announced that ",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f755127a46f2e21f82be97e3c9d6c467bb3b010615f9f93c51e4d8069fb9b278"
     },
     {
       "ticker": "JOBY",
@@ -302,18 +410,6 @@
       "url": "https://finnhub.io/api/news?id=6a5866956f6daf7b2a596c863c7e209c1facaf28a6907ccbf7e3af5d5236e4a6"
     },
     {
-      "ticker": "JOBY",
-      "pillar": "fut",
-      "date": "Dec 15, 2026",
-      "datetime": 1797349612,
-      "tag": "bear",
-      "tagLabel": "Bearish",
-      "headline": "Joby Aviation Is Down 31% in a Month as Air Taxi Stocks Slide. What Will It Take to Get JOBY Stock Back to $5?",
-      "summary": "A Boeing share overhang, hot inflation data and a sector-wide rout have knocked Joby well below its mid-November level. The path back runs through FAA pilots, a Texas and Florida test program, and a cash cushion that has limits.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=91bb277028d4fd52ad875c5d2bf1a4514e5fb510652be5be2fde7f0cabf7ed40"
-    },
-    {
       "ticker": "SE",
       "pillar": "em",
       "date": "Dec 15, 2026",
@@ -374,16 +470,16 @@
       "url": "https://finnhub.io/api/news?id=27b574b7b25423c09b0ebdb4f89677d6db20d33ab47a54112e627fe5ce6939c9"
     },
     {
-      "ticker": "SSNLF",
+      "ticker": "GGAL",
       "pillar": "em",
       "date": "Dec 15, 2026",
-      "datetime": 1797343200,
+      "datetime": 1797344386,
       "tag": "bull",
       "tagLabel": "Bullish",
-      "headline": "Akrites Expands Open Source Defense as AI Accelerates Vulnerability Discovery",
-      "summary": "As AI accelerates vulnerability discovery, Akrites, a Linux Foundation initiative dedicated to securing critical open source software against AI-enabled cyber threats, is expanding the industry's capacity to turn those findings into fixes for the open source software critical infrastructure depends on. The initiative a",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=a890e02fc196088825b684074bb0902a471afa99d1c17de582dea22dfc9e00a6"
+      "headline": "JP Morgan Maintains Overweight on Grupo Financiero Galicia, Lowers Price Target to $43",
+      "summary": "JP Morgan  analyst Yuri Fernandes   maintains Grupo Financiero Galicia (NASDAQ:GGAL) with a Overweight and lowers the price target from $85 to $43.",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=22184cbd7f798d980831ed3dbedcafba1067c4fa1251a8977995a7685ccbdfc7"
     },
     {
       "ticker": "DAVE",
@@ -434,42 +530,6 @@
       "url": "https://finnhub.io/api/news?id=df1d29c4bc54e0e8fe408dd76854d29d72c02bdfc9ef2ce9fbf9f21834ff9045"
     },
     {
-      "ticker": "ASTS",
-      "pillar": "fut",
-      "date": "Dec 15, 2026",
-      "datetime": 1797306972,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "ASTS Nears 52-Week Low Despite BlueBird 19 Shipment \u2014 This Fund Sees Manufacturing Delays Ending, Up To 75% Launch Savings Ahead",
-      "summary": "Hennessy Focus Fund believes AST\u2019s manufacturing delays may be over as production advances through BlueBird 53.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=268309728550fa439ea2f8a87cc6a0a7a6a5abf9a6834faa2455c18e61d968c1"
-    },
-    {
-      "ticker": "DAVE",
-      "pillar": "us",
-      "date": "Dec 15, 2026",
-      "datetime": 1797300921,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "Chime Financial: The Right Way To Play A Squeezed Consumer, But At A Full Price",
-      "summary": "",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=c1bcae5422e33d1d91d4063015e21695444e09e1a4c02c527d9f3c8ac13ac0bd"
-    },
-    {
-      "ticker": "JOBY",
-      "pillar": "fut",
-      "date": "Dec 15, 2026",
-      "datetime": 1797300120,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "Joby claims an aviation first: A flight between two urban vertiports",
-      "summary": "Dayton aviation manufacturer Joby Aviation Inc. said its electric air taxi has completed the first flights between two newly built vertiports, serving as what the company is celebrating as a key step toward the first international customer flights. Joby said the flights happened between a vertiport at Dubai Internation",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=9e16f280fe258216b34455f7f917594576c0f46c6d4945a223807229ff60bafb"
-    },
-    {
       "ticker": "MELI",
       "pillar": "em",
       "date": "Dec 15, 2026",
@@ -506,18 +566,6 @@
       "url": "https://finnhub.io/api/news?id=0d0965ecdd05f3c22e318b6797857d8a9cf8108a4a50dbb5ad27047a8c8397a2"
     },
     {
-      "ticker": "ASTS",
-      "pillar": "fut",
-      "date": "Dec 15, 2026",
-      "datetime": 1797293198,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "SpaceX Has Cooled Off Since Its June Peak: Why Goldman Sachs Sees 67% Upside",
-      "summary": "Key TakeawaysGoldman Sachs reiterated its Buy rating and $245 price target on SpaceX on Dec. 14, 67% above that day\u2019s close.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=7e4b45159386cb1061606dd3e8f72857627cfec550561371472c1c151625bc9e"
-    },
-    {
       "ticker": "LUNR",
       "pillar": "fut",
       "date": "Dec 14, 2026",
@@ -528,18 +576,6 @@
       "summary": "Firefly's $1.3 billion AST SpaceMobile deal stands in contrast to Intuitive Machines' 220% revenue growth, two very different paths through the emerging space economy.",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=b18fc9d2b891427209f19aff975c9306de21119178f21933e349658cc07d2744"
-    },
-    {
-      "ticker": "JOBY",
-      "pillar": "fut",
-      "date": "Dec 14, 2026",
-      "datetime": 1797274985,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Cathie Wood Kept Buying Archer Aviation as It Fell. Today the Stock Is Sliding 7% After Archer Registered Shares for Potential Boeing Resale",
-      "summary": "Cathie Wood keeps buying while Archer Aviation keeps sinking, and a new filing shows how much stock could hit the market once Boeing is free to sell. Why is Joby holding up better under the same sky?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=76dc6a218e25e9b0a6190cb9d7b459806cef94fbe21842cd48eaa033b71a64dc"
     },
     {
       "ticker": "LUNR",
@@ -564,42 +600,6 @@
       "summary": "Key TakeawaysGrab stock fell 13% in the past month, mostly during November\u2019s AI selloff, with no Grab news behind it. Grab raised its 2026 outlook in November and has $500 million of buyback left.",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=47a69853c4775554fc9f6e2035ad3c7d5b7cfb42a7538a822a107265e040c0c1"
-    },
-    {
-      "ticker": "RDW",
-      "pillar": "fut",
-      "date": "Dec 14, 2026",
-      "datetime": 1797273162,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "Redwire Lost 18% in a Month. Roth Sees 137% Upside From Here",
-      "summary": "Key TakeawaysRedwire stock fell 18% in the past month, mostly in November\u2019s AI-led sell-off, which also hit AST SpaceMobile and Rocket Lab. Redwire\u2019s own news over the month was a run of contract announcements.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=65c8606e2560cef8276894f167b5d4c478e4068135bb996f647f90db88448a62"
-    },
-    {
-      "ticker": "GLOB",
-      "pillar": "em",
-      "date": "Dec 14, 2026",
-      "datetime": 1797268800,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Globant Demonstrates the Impact of Its AI Pods Through Autodesk Assemble Modernization Project",
-      "summary": "Globant (NYSE: GLOB), a global company focused on driving enterprise reinvention through AI, today unveiled the results of an AI-native software modernization initiative conducted in collaboration with Autodesk, a global leader in design and make technology. Using AI Pods available at Glob.AI, Globant's AI native servi",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c266691e5c1b8c3a6c38efde20b6fa9361d8559302b4ebdec2333b0f7fe68979"
-    },
-    {
-      "ticker": "SE",
-      "pillar": "em",
-      "date": "Dec 14, 2026",
-      "datetime": 1797262140,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "MercadoLibre's Mago AI Assistant Opens a New Fintech Growth Path",
-      "summary": "MercadoLibre's Mago AI is reshaping fintech engagement, attracting more funds to Mercado Pago as its growing adoption opens fresh opportunities.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=3811fefb9b87cf7f284c3ee4a75778c76a9962557edbdcf5d5a80ead7a608ca1"
     }
   ]
 }
