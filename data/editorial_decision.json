@@ -1,11 +1,11 @@
 {
   "decision": "update",
-  "ticker": "RKLB",
-  "reasoning": "Rocket Lab just secured a transformative $591M satellite contract from Viasat, representing one of their largest Space Systems wins ever. This comes amid competitive pressure from Schmidt-backed Amazon rocket deals, creating an inflection point worth analyzing. The stock is up nearly 2% today despite broader tech weakness, signaling market recognition of the contract's strategic importance.",
-  "title": "Rocket Lab: Viasat's $591M Vote of Confidence Changes the Space Systems Calculus",
-  "angle": "Consensus still values RKLB primarily as a launch company competing with SpaceX on cadence. The Viasat contract reveals the real story: Rocket Lab is becoming a vertically-integrated space prime contractor where launch is the loss leader and satellite manufacturing is the margin engine. At $57, the market hasn't fully priced the Space Systems segment hitting $1B+ revenue run-rate potential.",
-  "rating": "Bullish \u00b7 On Watch",
-  "price_target": 72,
+  "ticker": "IONQ",
+  "reasoning": "IonQ surged 11.1% today amid a volatile week for quantum computing stocks following critical commentary about the sector's near-term viability. The 'Emperor Has No Clothes' narrative creates a compelling contrarian setup worth analyzing \u2014 separating hype from genuine technical milestones and enterprise traction. With quantum stocks whipsawing on sentiment rather than fundamentals, this is the right moment to reassess IonQ's positioning.",
+  "title": "IonQ: Quantum Skepticism Creates Entry Point as Enterprise Pipeline Matures",
+  "angle": "While critics focus on theoretical limitations and long timelines to fault-tolerant quantum, they're missing IonQ's pragmatic pivot to hybrid classical-quantum solutions and growing enterprise revenue. The 'no clothes' narrative assumes binary outcomes; Liria sees incremental commercialization building real value beneath the volatility.",
+  "rating": "High Risk \u00b7 Futurist Bet",
+  "price_target": 48,
   "word_count_target": 1000,
-  "date": "December 15, 2026"
+  "date": "December 19, 2026"
 }
