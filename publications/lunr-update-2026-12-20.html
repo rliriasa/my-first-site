@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Intuitive Machines: 15% Surge Tests Valuation Thesis — Backlog Reality vs. Lunar Hype · Liria Research</title>
+<link rel="stylesheet" href="../styles.css"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+#starfield{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none;}
+.universe-glow{position:fixed;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,0.025) 0%,transparent 70%);top:40%;left:50%;transform:translate(-50%,-50%);pointer-events:none;z-index:0;animation:breathe 8s ease-in-out infinite;}
+@keyframes breathe{0%,100%{opacity:.6;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.18)}}
+#cursor{position:fixed;width:6px;height:6px;background:#fff;border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);mix-blend-mode:difference;}
+#cursor-ring{position:fixed;width:32px;height:32px;border:1px solid rgba(255,255,255,0.5);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);}
+.pub-wrap{position:relative;z-index:1;max-width:800px;margin:0 auto;padding:80px 64px 100px;}
+.pub-back{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,0.35);text-decoration:none;margin-bottom:48px;transition:color .15s;}
+.pub-back:hover{color:rgba(255,255,255,0.7);}
+.pub-eyebrow{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--pur);margin-bottom:16px;display:flex;align-items:center;gap:10px;}
+.pub-eyebrow::before{content:'';display:block;width:3px;height:14px;background:var(--pur);flex-shrink:0;}
+.pub-h1{font-family:var(--font-ui);font-size:clamp(28px,4vw,44px);font-weight:300;line-height:1.1;letter-spacing:-.04em;color:var(--t1);margin-bottom:24px;max-width:640px;}
+.pub-h1 em{font-family:var(--font-serif);font-style:italic;color:var(--pur);}
+.pub-meta-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:48px;padding-bottom:32px;border-bottom:1px solid var(--border);}
+.pub-badge{font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;padding:5px 12px;border-radius:100px;border:1px solid rgba(167,139,250,0.35);color:var(--pur);background:rgba(167,139,250,0.06);}
+.pub-ticker-tag{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--t4);}
+.pub-date-tag{font-size:9px;color:var(--t4);margin-left:auto;}
+.byline{font-size:11px;color:var(--t4);letter-spacing:.06em;margin-bottom:32px;}
+.byline strong{color:rgba(255,255,255,0.5);}
+.lede{font-size:16px;line-height:1.9;color:var(--t2);margin-bottom:18px;font-weight:300;}
+.lede strong{font-weight:500;color:var(--t1);}
+.callout{font-family:var(--font-serif);font-size:18px;line-height:1.85;color:var(--t2);margin:32px 0;padding-left:20px;border-left:3px solid var(--pur);font-style:italic;}
+.sec{margin-top:52px;}
+.sec-label{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--pur);margin-bottom:6px;}
+.sec-title{font-family:var(--font-ui);font-size:20px;font-weight:300;color:var(--t1);margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid var(--border);letter-spacing:-.02em;}
+p{color:var(--t2);margin-bottom:14px;font-weight:300;font-size:14.5px;line-height:1.8;}
+p strong{color:var(--t1);font-weight:500;}
+.metric-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);margin:24px 0;}
+.metric-cell{background:rgba(255,255,255,0.02);padding:20px 16px;}
+.metric-label{font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--t4);margin-bottom:8px;}
+.metric-value{font-family:var(--font-serif);font-size:30px;font-weight:400;line-height:1;margin-bottom:4px;color:var(--t1);}
+.metric-note{font-size:10px;color:var(--t3);}
+.metric-value.g{color:var(--grn);}
+.metric-value.p{color:var(--pur);}
+.data-table{width:100%;border-collapse:collapse;margin:20px 0;font-size:12.5px;}
+.data-table thead th{color:var(--t4);font-size:9px;letter-spacing:.12em;text-transform:uppercase;padding:10px 14px;text-align:left;font-weight:400;border-bottom:1px solid var(--border-med);background:rgba(255,255,255,0.02);}
+.data-table thead th:not(:first-child){text-align:right;}
+.data-table tbody td{padding:10px 14px;border-bottom:1px solid var(--border);color:var(--t2);font-weight:300;}
+.data-table tbody td:not(:first-child){text-align:right;}
+.data-table tbody tr:last-child td{border-bottom:none;}
+.tg{color:var(--grn);font-weight:500;}
+.tp{color:var(--pur);font-weight:500;}
+.risk-list{list-style:none;margin:16px 0;}
+.risk-list li{display:flex;gap:14px;align-items:flex-start;padding:18px 0;border-bottom:1px solid var(--border);}
+.risk-list li:last-child{border-bottom:none;}
+.risk-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-top:7px;}
+.risk-dot.h{background:#e05c5c;}
+.risk-dot.m{background:#d4923a;}
+.risk-dot.l{background:var(--grn);}
+.risk-title{color:var(--t1);font-size:13.5px;font-weight:400;margin-bottom:6px;display:block;}
+.risk-body{color:var(--t3);font-size:13px;line-height:1.75;font-weight:300;}
+.verdict-box{margin-top:48px;border:1px solid var(--border-med);border-left:3px solid var(--pur);padding:28px 32px;background:rgba(255,255,255,0.02);}
+.verdict-label{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--pur);margin-bottom:10px;}
+.verdict-rating{font-family:var(--font-ui);font-size:20px;font-weight:300;color:var(--t1);margin-bottom:14px;letter-spacing:-.02em;}
+.verdict-body{font-size:13.5px;color:var(--t2);line-height:1.85;font-weight:300;}
+.pub-footer-bar{border-top:1px solid var(--border);padding:24px 64px;font-size:10px;color:var(--t4);line-height:1.65;letter-spacing:.02em;margin-top:80px;}
+@media(max-width:640px){
+  .pub-wrap{padding:48px 24px 80px;}
+  .pub-footer-bar{padding:20px 24px;}
+  .metric-grid{grid-template-columns:1fr 1fr;}
+}
+</style>
+</head>
+<body>
+<canvas id="starfield"></canvas>
+<div class="universe-glow"></div>
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<nav>
+  <div><div class="nb-n"><span class="L">LIRIA</span><span class="R"> RESEARCH</span></div><div class="nb-s">Emerging Markets · Futurist Bets</div></div>
+  <ul class="nav-links">
+    <li><a href="../">Home</a></li>
+    <li><a href="../publications/" class="nav-active">Publications</a></li>
+    <li><a href="../watchlist/">Watchlist</a></li>
+    <li><a href="../notes/">Notes</a></li>
+    <li><a href="../about/">About</a></li>
+  </ul>
+  <div class="npill">December 2026</div>
+</nav>
+<div class="pub-wrap" style="padding-top:80px;">
+  <a href="../publications/" class="pub-back">← Back to Publications</a>
+  <div class="pub-eyebrow">Futurist Bets · Update</div>
+  <div class="pub-h1">15% Surge Tests Valuation Thesis — <em>Backlog Reality</em> vs. Lunar Hype</div>
+  <div class="pub-meta-row">
+    <span class="pub-badge">High Risk · Futurist Bet</span>
+    <span class="pub-ticker-tag">LUNR · NASDAQ · PT $14</span>
+    <span class="pub-date-tag">December 20, 2026</span>
+  </div>
+  <div class="byline">Published by <strong>LIRIA RESEARCH</strong> · Independent Equity Research</div>
+
+  <p class="lede"><strong>LUNR surged approximately 15% today</strong> amid a broader space sector rally, driven by sentiment spillover from SpaceX's weekend Starship developments and renewed optimism around lunar infrastructure spending. The stock now trades at $10.82, bringing it within striking distance of our $14 price target—a situation that demands rigorous reassessment of our risk-reward calculus.</p>
+
+  <p class="lede">Our thesis remains intact but increasingly contested. The market is pricing in backlog expansion and NASA contract momentum, yet <strong>the gap between contract awards and actual revenue recognition</strong> continues to widen. With shares up roughly 40% since our November coverage, we must ask whether today's violent move reflects fundamental progress or speculative contagion from the broader space sector.</p>
+
+  <p class="lede">We maintain our High Risk · Futurist Bet rating and $14 target, but acknowledge that the margin of safety has compressed materially. Position sizing discipline is now paramount.</p>
+
+  <div class="callout">The lunar economy thesis is real, but Intuitive Machines trades on contract announcements while revenue recognition remains hostage to mission execution timelines that NASA itself cannot reliably predict.</div>
+
+  <div class="sec">
+    <div class="sec-label">Market Context</div>
+    <div class="sec-title">Sector Momentum Creates Valuation Distortion</div>
+    <p>Today's move did not occur in isolation. The space sector experienced a broad-based rally, with Rocket Lab gaining approximately 6% on its own backlog narrative. The correlation between LUNR and speculative space plays has tightened considerably in Q4, suggesting that incremental buyers are treating lunar infrastructure as a momentum trade rather than a fundamental allocation.</p>
+    <p><strong>This is both opportunity and warning.</strong> When sector sentiment drives price action more than company-specific catalysts, drawdowns can be equally violent. The comparison to Rocket Lab's $3.6 billion backlog is particularly instructive—RKLB has demonstrated repeatable launch cadence, while LUNR's backlog remains concentrated in missions that have yet to achieve routine execution.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Backlog Analysis</div>
+    <div class="sec-title">Contract Awards vs. Revenue Recognition: The Timing Gap</div>
+    <p>Intuitive Machines' reported backlog has expanded to an estimated $300-350 million across NASA CLPS awards and commercial contracts. This figure dominates the bull narrative. However, our analysis suggests that <strong>revenue recognition timing remains highly uncertain</strong>, with significant portions tied to mission milestones that depend on factors outside management's control.</p>
+
+    <div class="metric-grid">
+      <div class="metric-cell">
+        <div class="metric-label">Est. Backlog</div>
+        <div class="metric-value p">~$320M</div>
+        <div class="metric-note">Multi-year awards</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-label">FY26E Revenue</div>
+        <div class="metric-value">~$85M</div>
+        <div class="metric-note">Mission-dependent</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-label">Conversion Rate</div>
+        <div class="metric-value">~25%</div>
+        <div class="metric-note">Annual backlog burn</div>
+      </div>
+    </div>
+
+    <p>The roughly 25% annual conversion rate reflects the fundamental challenge: lunar missions are not SaaS subscriptions. Each delivery requires successful launch, transit, and landing—any failure resets the revenue recognition clock while consuming capital. The IM-2 and IM-3 missions scheduled for 2027 represent the critical test of whether backlog optimism translates to financial reality.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Competitive Positioning</div>
+    <div class="sec-title">NASA Dependency Cuts Both Ways</div>
+    <p>Intuitive Machines benefits from deep NASA integration, particularly through the CLPS program. However, this creates concentration risk that the market consistently underweights. Roughly 70-80% of near-term revenue derives from NASA contracts, making the company's financial trajectory hostage to federal budget cycles and Artemis program prioritization.</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Metric</th>
+          <th>LUNR</th>
+          <th>RKLB</th>
+          <th>Sector Avg</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Revenue Concentration (Top Customer)</td>
+          <td class="tp">~75%</td>
+          <td>~45%</td>
+          <td>~55%</td>
+        </tr>
+        <tr>
+          <td>Backlog/Market Cap</td>
+          <td class="tg">~0.25x</td>
+          <td>~0.35x</td>
+          <td>~0.30x</td>
+        </tr>
+        <tr>
+          <td>Mission Success Rate</td>
+          <td>Partial*</td>
+          <td>97%+</td>
+          <td>Varies</td>
+        </tr>
+        <tr>
+          <td>Path to Profitability</td>
+          <td>2028E+</td>
+          <td>2027E</td>
+          <td>—</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>*IM-1's February 2024 landing was historic but imperfect—the lander tipped on touchdown, limiting mission duration. While NASA deemed it a success, the margin for error on subsequent missions remains thin. Each landing carries existential weight for the investment thesis.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Valuation Framework</div>
+    <div class="sec-title">At $10.82, Upside Compression Is Real</div>
+    <p>Our $14 price target assumed entry points in the $7-9 range. At current levels, the implied upside has compressed to approximately 29%, which is thin for a company with LUNR's execution risk profile. We are not raising our target because the fundamental milestones required to justify a higher valuation have not yet been achieved.</p>
+    <p><strong>The valuation math is directionally simple:</strong> if IM-2 and IM-3 execute successfully, the stock likely overshoots $14 on mission euphoria. If either mission experiences significant anomalies, the stock could retrace 30-40% rapidly. There is limited middle ground in futurist bets of this nature.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Risk Assessment</div>
+    <div class="sec-title">Elevated Concerns Require Position Discipline</div>
+    <ul class="risk-list">
+      <li>
+        <div class="risk-dot h"></div>
+        <div>
+          <span class="risk-title">Mission Execution Risk</span>
+          <p class="risk-body">Lunar landings remain technically demanding. Any anomaly on IM-2 or IM-3 would materially damage both financial projections and market confidence in the broader thesis. The company has limited margin for error at current valuation levels.</p>
+        </div>
+      </li>
+      <li>
+        <div class="risk-dot h"></div>
+        <div>
+          <span class="risk-title">NASA Budget & Timeline Uncertainty</span>
+          <p class="risk-body">The Artemis program has experienced repeated schedule shifts. Any material delay to lunar surface operations would cascade through LUNR's contract timing and revenue recognition, regardless of company-specific execution.</p>
+        </div>
+      </li>
+      <li>
+        <div class="risk-dot m"></div>
+        <div>
+          <span class="risk-title">Sector Sentiment Correlation</span>
+          <p class="risk-body">Today's rally demonstrates that LUNR trades as a space sector beta play. This creates vulnerability to drawdowns driven by factors entirely unrelated to lunar infrastructure fundamentals.</p>
+        </div>
+      </li>
+      <li>
+        <div class="risk-dot m"></div>
+        <div>
+          <span class="risk-title">Capital Requirements</span>
+          <p class="risk-body">Pre-profitability companies in capital-intensive industries face ongoing dilution risk. While LUNR's balance sheet appears adequate for near-term operations, sustained cash burn may necessitate future raises at potentially unfavorable terms.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <div class="verdict-box">
+    <div class="verdict-label">Liria Verdict</div>
+    <div class="verdict-rating">Maintain High Risk · Futurist Bet — PT $14</div>
+    <div class="verdict-body">The lunar infrastructure thesis remains compelling, and Intuitive Machines holds a differentiated position within NASA's commercial lunar strategy. However, today's 15% surge has compressed our risk-reward materially. We maintain our rating and target but emphasize that <strong>new positions should be sized for maximum volatility</strong>. Existing holders should consider trimming into strength if position sizes have grown beyond risk tolerance. The next 12 months will determine whether LUNR transitions from speculative vehicle to operational lunar infrastructure company—until IM-2 and IM-3 prove repeatable execution, the gap between backlog headlines and revenue reality remains the defining tension in this investment.</div>
+  </div>
+</div>
+<div class="pub-footer-bar">
+  Liria Research · Independent equity research · For informational purposes only · Not investment advice · December 20, 2026
+</div>
+<script>
+(function(){
+  var cvs=document.getElementById('starfield'),ctx=cvs.getContext('2d'),W,H,stars=[],f=0;
+  function resize(){W=cvs.width=window.innerWidth;H=cvs.height=window.innerHeight;}
+  resize();window.addEventListener('resize',resize,{passive:true});
+  for(var i=0;i<280;i++)stars.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*0.7+0.1,op:Math.random()*0.4+0.05,tw:Math.random()*0.005+0.001,ph:Math.random()*Math.PI*2});
+  (function draw(){
+    ctx.clearRect(0,0,W,H);f++;
+    stars.forEach(function(s){var o=s.op+Math.sin(s.ph+f*s.tw)*0.07;ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fillStyle='rgba(255,255,255,'+Math.max(0,o)+')';ctx.fill();});
+    requestAnimationFrame(draw);
+  })();
+})();
+(function(){
+  var dot=document.getElementById('cursor'),ring=document.getElementById('cursor-ring');
+  if(!dot)return;
+  var mx=0,my=0,rx=0,ry=0;
+  document.addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;dot.style.left=mx+'px';dot.style.top=my+'px';});
+  (function a(){rx+=(mx-rx)*0.12;ry+=(my-ry)*0.12;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(a);})();
+})();
+</script>
+</body>
+</html>

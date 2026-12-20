@@ -1,17 +1,209 @@
 {
-  "updated": "2026-12-19T17:59:13.465235+00:00",
+  "updated": "2026-12-20T18:04:08.080526+00:00",
   "items": [
+    {
+      "ticker": "MELI",
+      "pillar": "em",
+      "date": "Dec 20, 2026",
+      "datetime": 1797769202,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Why Wait for a Market Crash? 3 Top Stocks Trading at Bargain Prices to Buy Now.",
+      "summary": "These are excellent companies with broad opportunities that are down due to short-term factors.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=902317502c6a795645f0477e9c03e9fbdce5ceaaa092324fbec28a0f2b09c305"
+    },
+    {
+      "ticker": "RKLB",
+      "pillar": "fut",
+      "date": "Dec 20, 2026",
+      "datetime": 1797740184,
+      "tag": "bear",
+      "tagLabel": "Bearish",
+      "headline": "Rocket Lab Has Fallen 14% in 2026. What Will It Take to Get Back to $65?",
+      "summary": "Key TakeawaysRocket Lab is down 14% in 2026. It gave back a spring run to $151 that came as investors bid up space stocks ahead of SpaceX\u2019s IPO.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=304217444f10cc6dc380f33ebff357af1153525ad15a4e7dbe21b1c0e2b64743"
+    },
+    {
+      "ticker": "RKLB",
+      "pillar": "fut",
+      "date": "Dec 20, 2026",
+      "datetime": 1797738271,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "SpaceX is rewriting the rules of the space industry. Which stocks could benefit?",
+      "summary": "Investing.com -- Morgan Stanley remains bullish on the space technology sector heading into 2027, identifying three companies positioned to thrive alongside SpaceX (NASDAQ:SPCX) as it reshapes the industry.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=cb9736e32dd4f38d76688771d828ca12d82b8825d188976b8151ee2e2a333b14"
+    },
+    {
+      "ticker": "JOBY",
+      "pillar": "fut",
+      "date": "Dec 20, 2026",
+      "datetime": 1797727142,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "Down 81%, Is Archer Aviation Stock a Buy for 2027?",
+      "summary": "The eVTOL specialist has seen a massive valuation drawdown and has a lot to prove in 2027.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=fa7187b234e358c3e81b05ce999fe8b110406ecc2258fbd25d0fc6d2f6376779"
+    },
+    {
+      "ticker": "SSNLF",
+      "pillar": "em",
+      "date": "Dec 20, 2026",
+      "datetime": 1797725558,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "3 AI Infrastructure Stocks Retail Investors Are Watching Beyond Higher Rates",
+      "summary": "Investors are staring at stubborn inflation, the prospect of higher US interest rates into 2027, and central banks that still talk tough on price pressures. That mix can pressure broad equity indices while funnelling capital toward companies tied to AI and semiconductor infrastructure that may benefit from sustained in",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=259a951b64a6c1f0fa902ebd633db9398d506342f3696791f3eb12d6d3b5d4c0"
+    },
+    {
+      "ticker": "IONQ",
+      "pillar": "fut",
+      "date": "Dec 19, 2026",
+      "datetime": 1797724342,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "IQM Quantum (IQMX) Suddenly Surged 54%. Here\u2019s What Happened",
+      "summary": "IQM Quantum Computers Oyj (NASDAQ:IQMX) is one of the 10 Stocks With Monster Gains of 29-70% in Just Five Days. IQM Quantum Computers saw its share price climb by 53.7 percent week-on-week, as investor sentiment was boosted by the overall optimism for quantum computing stocks amid increasing recognition of their potent",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=3b914d387321f9bb8e97422220be28e0976e0612002ac1873162a2955ea409d6"
+    },
     {
       "ticker": "RKLB",
       "pillar": "fut",
       "date": "Dec 19, 2026",
-      "datetime": 1797681600,
+      "datetime": 1797718186,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "Lockheed Martin Stock And 2 Defense Contractors With Long Term Revenue Visibility",
+      "summary": "U.S. Space Command shifting its headquarters to Huntsville turns a local base story into a long-horizon test case for defense and space spending. Federal money, contractors, and startups are likely to cluster where missions are planned and tested, which can reshape expectations for certain defense and space technology ",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=bfa7f96deac96e9e623847a873aebad8b70531a47578050699287c9cccb968b2"
+    },
+    {
+      "ticker": "RKLB",
+      "pillar": "fut",
+      "date": "Dec 19, 2026",
+      "datetime": 1797714230,
+      "tag": "bear",
+      "tagLabel": "Bearish",
+      "headline": "Tech Billionaire Marc Andreessen\u2019s Firm Has 92% of Its $19.89 Billion Stock Portfolio in Just One Stock",
+      "summary": "A venture giant's latest filing looks like the boldest bet in finance, but the story behind it is far more ordinary. Before you copy that kind of concentration, see what it really says about risk, and where smaller investors can find space exposure.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=b7d1ff8d746aaed1fd147242cd9231ab2e05afb4b166b953a587c64ae63ecefe"
+    },
+    {
+      "ticker": "LUNR",
+      "pillar": "fut",
+      "date": "Dec 19, 2026",
+      "datetime": 1797710761,
       "tag": "bull",
       "tagLabel": "Bullish",
-      "headline": "MarketBeat Week In Review - 12/14 - 12/18",
-      "summary": "A tech-led rally revives Santa Claus rally hopes ahead of the Dec. 23 PCE report, as MarketBeat recaps its most popular stock analyses from Hughes, Quirke, Markoch, Hasson, Miller, Reiff, Schmidt, Johnson, and Frank.",
+      "headline": "Intuitive Machines (LUNR) Stock May Be Overvalued As Backlog Optimism Builds",
+      "summary": "Intuitive Machines has swung sharply in recent years, and with the stock last closing at US$10.82, the live question is whether that price is sensible when set against the revenue the company is generating today. Over the past 3 years the share price has gained about 333%, which puts a lot of weight on whether the curr",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=1d58824453ccd992ed0b5673cffb091de3c1ac3ced1c427c332726db568de89b"
+      "url": "https://finnhub.io/api/news?id=67c8a0b13ffdf50e6c6259bc1714a516b5944f9999655290e7dac7219e30f2a5"
+    },
+    {
+      "ticker": "SE",
+      "pillar": "em",
+      "date": "Dec 19, 2026",
+      "datetime": 1797710028,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "Sea: Risks Are Rising, But So Is The Valuation Appeal At 9x EBITDA",
+      "summary": "The bull case for Sea: e-commerce profitability is improving and shares trade at 9x EBITDA, while Monee's NPL ratio rose to 1.3%.",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=ad06d6b1bd07900ca8baf16a174cc49c06f7752172a13020d57cf3971eb82456"
+    },
+    {
+      "ticker": "JOBY",
+      "pillar": "fut",
+      "date": "Dec 19, 2026",
+      "datetime": 1797708305,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Archer and Joby Aviation Had a Brutal 2026, and 2027 Looks Critical for Flying Car Stocks",
+      "summary": "Top flying stocks like Archer Aviation and Joby Aviation have plunged by double digits this year, and the upcoming year will be crucial",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=c60c0d6ffd90ec6f6ef8f6a82ce8c5201216e2764256b0e29fb6136f73b897b3"
+    },
+    {
+      "ticker": "SSNLF",
+      "pillar": "em",
+      "date": "Dec 19, 2026",
+      "datetime": 1797708063,
+      "tag": "bear",
+      "tagLabel": "Bearish",
+      "headline": "Micron\u2019s China Sales Are Down to the \u201cSingle-Digit Range,\u201d Says Its CEO. China\u2019s Order Cuts Target SK Hynix Instead",
+      "summary": "Key TakeawaysMicron CEO Sanjay Mehrotra said China is a single-digit share of Micron\u2019s revenue in fiscal 2027, down from double digits a year earlier. Alibaba and Tencent are reportedly pushing to shrink their memory contracts with another memory supplier, so the cuts China is seeking fall mainly on that supplier and S",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=5e7d6f4974efd89a473228829fce92c9437061d9794704038e599845ce16faee"
+    },
+    {
+      "ticker": "RKLB",
+      "pillar": "fut",
+      "date": "Dec 19, 2026",
+      "datetime": 1797707230,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "Intuitive Machines Is Down 33% in 2026: Dead Money, or Due for a Bounce?",
+      "summary": "Key TakeawaysIntuitive Machines stock is down 33% in 2026 and 77% from its May high, even after a record $269 million third quarter and a $1. 9 billion backlog.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=236a6740c133b83cfe21c64aca89c0bed9b770da2ef3cf3c3af78bb8bceb6378"
+    },
+    {
+      "ticker": "JOBY",
+      "pillar": "fut",
+      "date": "Dec 19, 2026",
+      "datetime": 1797699002,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "Joby Aviation Has $2.2 Billion in Cash and a Stock Price Under $4. Is It the Safest Bet in Flying Taxis?",
+      "summary": "Joby pushed back its first paying passengers to next year, but the eVTOL developer is well positioned thanks to its cash buffer.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=383171f60b0c8281bda658728ab2306e015925fc80b50f69620bc8b2f6fd95a5"
+    },
+    {
+      "ticker": "SSNLF",
+      "pillar": "em",
+      "date": "Dec 19, 2026",
+      "datetime": 1797698198,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "HBM Will \u201cTriple Year-Over-Year\u201d in 2027, Says Micron\u2019s CEO. Sold Out, Micron Leaves the Overflow to SK Hynix",
+      "summary": "Key TakeawaysMicron\u2019s CEO expects the HBM market to triple in 2027 to nearly $200 billion and says Micron\u2019s own HBM is sold out for the year. The stock still fell 6.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=4c2da3e11786f84866ad7ea9a0cf43e6becb2b56f03378ab64feda69a99c1598"
+    },
+    {
+      "ticker": "OKLO",
+      "pillar": "fut",
+      "date": "Dec 19, 2026",
+      "datetime": 1797686321,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Nuclear Stock newcleo Soars 61% in a Day",
+      "summary": "Most of the gain landed in the final ten minutes, and no press release explains why. With a widening loss and a reactor still years from fission, what exactly did buyers see in newcleo?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=a7f75fb63c825937c414fcf2dbf7da5afc61fe94af0dca8c9518fcd20f1eee27"
+    },
+    {
+      "ticker": "OKLO",
+      "pillar": "fut",
+      "date": "Dec 19, 2026",
+      "datetime": 1797679596,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "\u201cThe New American Nuclear Renaissance Is Here\u201d: Oklo Just Gained 21% in a Week. Take Profits, or Buy More?",
+      "summary": "Key TakeawaysOklo (OKLO:NYSE) stock is up 21% in the past week after it expanded a fuel pact with Lightbridge and a nuclear rally lifted NuScale Power (SMR:NYSE) and Constellation Energy (CEG:NASDAQ) too. The Lightbridge agreement is nonbinding, and Oklo still has no cost estimate for its first Aurora plant and no bind",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=24830ae48f0a645d9260818175f124f713f766442367c9735165354127bcb58c"
     },
     {
       "ticker": "ASTS",
@@ -24,42 +216,6 @@
       "summary": "AT&T resolved an FCC investigation into a large customer data breach with a US$15 million payment and at least US$75 million committed to data security upgrades, while also reporting progress on seamless terrestrial to satellite connectivity with AST SpaceMobile for both FirstNet public safety users and consumers. The ",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=1ff8026b5a2d1ee75dc073f938c5505be5a86de157818e24240c6c70721a32a4"
-    },
-    {
-      "ticker": "RKLB",
-      "pillar": "fut",
-      "date": "Dec 19, 2026",
-      "datetime": 1797674534,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "Benzinga's 'Stock Whisper' Index: Five Stocks Investors Secretly Monitor But Don't Talk About Yet",
-      "summary": "The Stock Whisper Index is a market indicator highlighting stocks that are attracting heightened interest from traders and investors. It is based on factors such as unusual trading volume, price movements, and shifts in market sentiment.",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=698bb5cb9a3c34a1fc47a63704ce32aa826fcb5126ce7fcd80fbe2146a5ebb7c"
-    },
-    {
-      "ticker": "RKLB",
-      "pillar": "fut",
-      "date": "Dec 19, 2026",
-      "datetime": 1797672600,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Rocket Lab: Launch Bottleneck And Connectivity Tailwinds Underscore Cheap Buying Opportunity",
-      "summary": "The Iridium acquisition advances Rocket Lab's recurring connectivity ambitions, with the combined FY2027 revenue estimates implying the cheap, combined EV/Sales of 13.44x.",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=7b0251e6226ffe230da55518760b1d058ed0f697ce1f7c9d00c23d0f4bebb67f"
-    },
-    {
-      "ticker": "RKLB",
-      "pillar": "fut",
-      "date": "Dec 19, 2026",
-      "datetime": 1797670806,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "Benzinga Bulls and Bears: Micron, Nike, Iridium",
-      "summary": "Benzinga examined the prospects for many investors\u2019 favorite stocks over the last week \u2014 here\u2019s a look at some of our top stories.",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=4744e3341c833ffd38d45934455ec290f95f987066ef8e8e37a8309f4543a313"
     },
     {
       "ticker": "ASTS",
@@ -170,19 +326,7 @@
       "url": "https://finnhub.io/api/news?id=01d091a5d0869ab24600c1c3c3d5e5603dc00a4b13d61379fc93620289ec66bf"
     },
     {
-      "ticker": "SSNLF",
-      "pillar": "em",
-      "date": "Dec 18, 2026",
-      "datetime": 1797632442,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Samsung Will Spend Up to $133 Billion on US Chip Plants. That\u2019s Great News for Applied Materials and Lam Research",
-      "summary": "Key TakeawaysSamsung plans to spend up to $133 billion on chipmaking in Texas, roughly 3. 6x its earlier pledge of more than $37 billion.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=eaf9aa609a97f7b01aa302e323bdbf5063b6db2560e892cacbf43daddf157c48"
-    },
-    {
-      "ticker": "RKLB",
+      "ticker": "LUNR",
       "pillar": "fut",
       "date": "Dec 18, 2026",
       "datetime": 1797631386,
@@ -242,18 +386,6 @@
       "url": "https://finnhub.io/api/news?id=0bd950138d2ad65979deb486c0120a09dc8e52a22a7a872f6321725ce1a80615"
     },
     {
-      "ticker": "SSNLF",
-      "pillar": "em",
-      "date": "Dec 18, 2026",
-      "datetime": 1797624653,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "FT: Lutnick Told Korea\u2019s President the US Wanted \u201ca 15 Per Cent Stake in Samsung.\u201d Micron Might Not Stay Favorite",
-      "summary": "Key TakeawaysMicron Technology (MU) announced a $25 billion investment in a memory chip packaging facility in New York on Dec. 17.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=af6e19917a9b8b8b3f44402d65b6787cfb90c9ce54a4704241d0d075569e7fb0"
-    },
-    {
       "ticker": "JOBY",
       "pillar": "fut",
       "date": "Dec 18, 2026",
@@ -290,18 +422,6 @@
       "url": "https://finnhub.io/api/news?id=bcfcfd65b8f01ed35292c235257fc5af1833822a17598a0a6df5ee167ebddf0f"
     },
     {
-      "ticker": "IONQ",
-      "pillar": "fut",
-      "date": "Dec 18, 2026",
-      "datetime": 1797615004,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "\u2018Next Major Investment Horizon\u2019: Kevin O\u2019Leary Sees Big Opportunity in Quantum Computing Even as Stocks Tumble",
-      "summary": "Quick Read Kevin O\u2019Leary calls quantum computing the \"next major investment horizon,\" arguing the technology could help protect financial systems and digital assets against next-generation cyberattacks. His bullish outlook comes as quantum stocks have suffered steep losses, with D-Wave down...",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=34eb2aa9fa628cb545d440565d168f4b7a9dcb34db1a3cacd9b141185fd8433e"
-    },
-    {
       "ticker": "ASTS",
       "pillar": "fut",
       "date": "Dec 18, 2026",
@@ -312,30 +432,6 @@
       "summary": "Key TakeawaysSpaceX President Gwynne Shotwell laid out plans for 10 Starship launch pads and at least 3,000 permanent jobs in Vermilion Parish, Louisiana. More pads matter because Starship\u2019s flight rate sets how fast SpaceX can add Starlink capacity and, eventually, data centers in orbit.",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=697f6f6507bf76407633421fe164acc42861ab0c3678fe080089917c8cadeaec"
-    },
-    {
-      "ticker": "SSNLF",
-      "pillar": "em",
-      "date": "Dec 18, 2026",
-      "datetime": 1797613332,
-      "tag": "bear",
-      "tagLabel": "Bearish",
-      "headline": "Samsung Stocks Move Lower as Micron Flags Softer NAND Demand",
-      "summary": "Samsung Electronics slipped in Seoul after Micron's outlook, with NAND wafer spot prices down more than 20% in a single week.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=82a22e9df3a1181954a818daf0329d72e79b054af0e3986316adef6fb476819b"
-    },
-    {
-      "ticker": "ASTS",
-      "pillar": "fut",
-      "date": "Dec 18, 2026",
-      "datetime": 1797608280,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "Hold AST SpaceMobile Near $26: Why 670% Trailing Growth Still Faces a $628M Reality Check",
-      "summary": "AST SpaceMobile's revenue is exploding while its losses grow even faster, and Wall Street's price targets suggest the stock should double. Two numbers, one in orbit and one leaving the bank account, will decide whether that optimism holds.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=31c728aefc75c6080e747a29d45a1bc19b6001492eab175ded32211ccf1dfc61"
     },
     {
       "ticker": "GRAB",
@@ -362,18 +458,6 @@
       "url": "https://finnhub.io/api/news?id=7de283a8423921e4b6c310c830b45fb93dd81bd9a01f72e178a98f9733137652"
     },
     {
-      "ticker": "JOBY",
-      "pillar": "fut",
-      "date": "Dec 18, 2026",
-      "datetime": 1797603236,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Cathie Wood Bought $2.5 Million of Archer Aviation With the Stock Down 64% This Year. Here\u2019s What It Means for a 62-Year-Old With $150,000 in Archer",
-      "summary": "ARK is buying Archer Aviation just as the stock craters and share counts balloon. Before a near-retiree copies Wall Street's boldest growth bet, one question about Boeing, cash burn, and a 2027 promise deserves an answer.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2607d8da43e82864dad28cb20c4383a39c50722b3ad9d9a3ec0eea06aee8cf7f"
-    },
-    {
       "ticker": "RDW",
       "pillar": "fut",
       "date": "Dec 18, 2026",
@@ -398,18 +482,6 @@
       "url": "https://finnhub.io/api/news?id=5e9e645cbf72756560e3ae5333a41888d6e13230b4cb6c4ccab1e14e69ddbec8"
     },
     {
-      "ticker": "JOBY",
-      "pillar": "fut",
-      "date": "Dec 18, 2026",
-      "datetime": 1797600597,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "How Much Would An FAA Delay Cost Joby Stock?",
-      "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f8d4a306e46919f5e3535538d61d0997a1080c559fc9e24453dae1e475a7e34f"
-    },
-    {
       "ticker": "MELI",
       "pillar": "em",
       "date": "Dec 18, 2026",
@@ -420,18 +492,6 @@
       "summary": "Heavy spending has squeezed MercadoLibre\u2019s margins before, and the payoff came later.",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=b9910f5d35784492abc91e1cb40552e826ed5a3c877a3351e4b22e0c4a79dd5b"
-    },
-    {
-      "ticker": "OKLO",
-      "pillar": "fut",
-      "date": "Dec 18, 2026",
-      "datetime": 1797594622,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Could Fervo Energy Actually Climb 51% After Its $4.8 Billion DOE Loan Commitment? Or Is Morgan Stanley Totally Wrong?",
-      "summary": "Key TakeawaysMorgan Stanley raised its Fervo Energy target to $25 from $23 on Dec. 17, a day after Fervo won a conditional Department of Energy loan commitment of up to $4.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=44a5e4a2c815edf1c029e061a0dd153e4beb4fb0202487e7c8ca5aec8c1db45f"
     },
     {
       "ticker": "MELI",
@@ -458,18 +518,6 @@
       "url": "https://finnhub.io/api/news?id=bd29a3815acbbdb033623cc6fc2ea53d7c3bb59389ece4ae4e59891c9537b5d8"
     },
     {
-      "ticker": "OKLO",
-      "pillar": "fut",
-      "date": "Dec 18, 2026",
-      "datetime": 1797578772,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "OKLO Stock Clocks Best Day In More Than A Month On Expanded Collaboration With Lightbridge: Retail Flags \u2018Bull Trap\u2019 Concerns",
-      "summary": "Oklo said on Thursday that it had advanced its Memorandum of Understanding with nuclear fuel technology company Lightbridge to explore opportunities across nuclear fuel supply, recycling, and isotope production.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=0938499cf14f6411add84f9b5556e3b24d9229d0dabad52797a97b7468478be3"
-    },
-    {
       "ticker": "NU",
       "pillar": "em",
       "date": "Dec 18, 2026",
@@ -492,18 +540,6 @@
       "summary": "",
       "source": "Fintel",
       "url": "https://finnhub.io/api/news?id=93d6556757328fc4276f1249720364ac3571084858e8105b9178e3b8d58446db"
-    },
-    {
-      "ticker": "JOBY",
-      "pillar": "fut",
-      "date": "Dec 17, 2026",
-      "datetime": 1797542402,
-      "tag": "bear",
-      "tagLabel": "Bearish",
-      "headline": "Stock Market Sell-Off: 3 Space, EV, and Air Taxi Stocks Down 60% or More That I'd Buy Right Now",
-      "summary": "Rocket Lab, NIO, and Joby Aviation could bounce back in the near future.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c438b036f960f822a160ac6205f5240b835583b603aea78ba4305ae7755b148a"
     },
     {
       "ticker": "RDW",
@@ -564,42 +600,6 @@
       "summary": "Michael Burry shares a Warren Buffett reading list, his Scion letters, dot-com lessons, and urges investors to study market history.",
       "source": "Benzinga",
       "url": "https://finnhub.io/api/news?id=365dc5df9e96fbc932606404f94721b7de793561f5500f4ee665a270489e38ee"
-    },
-    {
-      "ticker": "NU",
-      "pillar": "em",
-      "date": "Dec 17, 2026",
-      "datetime": 1797514500,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "PointFive Named a Pioneer in the 2026 Gartner\u00ae Emerging Market Quadrant for AI FinOps Tools",
-      "summary": "PointFive, the infrastructure efficiency company trusted by global enterprises including Expedia, Fanatics, Nubank and H&M, today announced it has been named a Pioneer in the 2026 Gartner\u00ae Emerging Market Quadrant for AI FinOps Tools \u2014 Startup Vendors**. PointFive brings AI cost visibility, optimization and governance ",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=fadc5a6e5b502fd318ea937e94da24985e91cfb63243b945f3f16e20dd5148cf"
-    },
-    {
-      "ticker": "MELI",
-      "pillar": "em",
-      "date": "Dec 17, 2026",
-      "datetime": 1797512521,
-      "tag": "bear",
-      "tagLabel": "Bearish",
-      "headline": "Prediction: $10,000 in MercadoLibre Stock Will Be Worth This Much in 2031",
-      "summary": "The stock is down 28% this year, but there are compelling reasons to believe that will change.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=8c3328bbbc25c8701447e0c0e4fff3006eae5b0cb4b09eb1bc0fc2b159e95651"
-    },
-    {
-      "ticker": "GGAL",
-      "pillar": "em",
-      "date": "Dec 17, 2026",
-      "datetime": 1797512329,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "M*Modal and One Equity Partners Announce Extension of Offer to Acquire M*Modal and Settlement with Putative Class Action Plaintiffs",
-      "summary": "",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=384c25f1aa56967c097bae12493f86799b0c746bfc54b4e27a6713fbc13c07e7"
     }
   ]
 }

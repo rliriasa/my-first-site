@@ -1,11 +1,11 @@
 {
   "decision": "update",
-  "ticker": "IONQ",
-  "reasoning": "IonQ surged 11.1% today amid a volatile week for quantum computing stocks following critical commentary about the sector's near-term viability. The 'Emperor Has No Clothes' narrative creates a compelling contrarian setup worth analyzing \u2014 separating hype from genuine technical milestones and enterprise traction. With quantum stocks whipsawing on sentiment rather than fundamentals, this is the right moment to reassess IonQ's positioning.",
-  "title": "IonQ: Quantum Skepticism Creates Entry Point as Enterprise Pipeline Matures",
-  "angle": "While critics focus on theoretical limitations and long timelines to fault-tolerant quantum, they're missing IonQ's pragmatic pivot to hybrid classical-quantum solutions and growing enterprise revenue. The 'no clothes' narrative assumes binary outcomes; Liria sees incremental commercialization building real value beneath the volatility.",
+  "ticker": "LUNR",
+  "reasoning": "LUNR surged 15.5% today amid space sector momentum ahead of SpaceX's Starship launch, with recent news highlighting backlog optimism concerns about valuation. This is the largest single-day move in our coverage universe and warrants a timely thesis update examining whether the rally is fundamentally justified or speculative froth.",
+  "title": "Intuitive Machines: 15% Surge Tests Valuation Thesis \u2014 Backlog Reality vs. Lunar Hype",
+  "angle": "Consensus is fixated on headline backlog growth, but Liria sees execution risk in NASA's shifting lunar timeline and the gap between contract awards and revenue recognition. The stock's violent move today demands reassessment of our risk-reward calculus at current multiples.",
   "rating": "High Risk \u00b7 Futurist Bet",
-  "price_target": 48,
+  "price_target": 14,
   "word_count_target": 1000,
-  "date": "December 19, 2026"
+  "date": "December 20, 2026"
 }
