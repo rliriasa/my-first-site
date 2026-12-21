@@ -1,11 +1,11 @@
 {
   "decision": "update",
-  "ticker": "LUNR",
-  "reasoning": "LUNR surged 15.5% today amid space sector momentum ahead of SpaceX's Starship launch, with recent news highlighting backlog optimism concerns about valuation. This is the largest single-day move in our coverage universe and warrants a timely thesis update examining whether the rally is fundamentally justified or speculative froth.",
-  "title": "Intuitive Machines: 15% Surge Tests Valuation Thesis \u2014 Backlog Reality vs. Lunar Hype",
-  "angle": "Consensus is fixated on headline backlog growth, but Liria sees execution risk in NASA's shifting lunar timeline and the gap between contract awards and revenue recognition. The stock's violent move today demands reassessment of our risk-reward calculus at current multiples.",
+  "ticker": "ASTS",
+  "reasoning": "AST SpaceMobile surged 16.8% today following confirmation that AT&T, Verizon, and T-Mobile have selected it as their satellite partner\u2014a transformational validation of its direct-to-cell technology. Combined with the FirstNet breakthrough for public safety networks, ASTS has secured carrier commitments that de-risk the commercial deployment thesis. This is the most significant catalyst in our coverage universe today and warrants an immediate thesis update.",
+  "title": "AST SpaceMobile: The Carrier Trifecta Changes Everything",
+  "angle": "The market is treating the AT&T/Verizon/T-Mobile partnership as incremental news, but this is actually a structural shift\u2014ASTS has locked in the three largest U.S. carriers simultaneously, eliminating competitive risk from Starlink's cellular play and creating a quasi-monopoly position in satellite-to-phone connectivity. The FirstNet angle also opens federal/defense revenue streams that weren't in prior models.",
   "rating": "High Risk \u00b7 Futurist Bet",
-  "price_target": 14,
+  "price_target": 55,
   "word_count_target": 1000,
-  "date": "December 20, 2026"
+  "date": "December 21, 2026"
 }

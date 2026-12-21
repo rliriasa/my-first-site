@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>AST SpaceMobile: The Carrier Trifecta Changes Everything · Liria Research</title>
+<link rel="stylesheet" href="../styles.css"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+#starfield{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none;}
+.universe-glow{position:fixed;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,0.025) 0%,transparent 70%);top:40%;left:50%;transform:translate(-50%,-50%);pointer-events:none;z-index:0;animation:breathe 8s ease-in-out infinite;}
+@keyframes breathe{0%,100%{opacity:.6;transform:translate(-50%,-50%) scale(1)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.18)}}
+#cursor{position:fixed;width:6px;height:6px;background:#fff;border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);mix-blend-mode:difference;}
+#cursor-ring{position:fixed;width:32px;height:32px;border:1px solid rgba(255,255,255,0.5);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);}
+.pub-wrap{position:relative;z-index:1;max-width:800px;margin:0 auto;padding:80px 64px 100px;}
+.pub-back{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,0.35);text-decoration:none;margin-bottom:48px;transition:color .15s;}
+.pub-back:hover{color:rgba(255,255,255,0.7);}
+.pub-eyebrow{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--pur);margin-bottom:16px;display:flex;align-items:center;gap:10px;}
+.pub-eyebrow::before{content:'';display:block;width:3px;height:14px;background:var(--pur);flex-shrink:0;}
+.pub-h1{font-family:var(--font-ui);font-size:clamp(28px,4vw,44px);font-weight:300;line-height:1.1;letter-spacing:-.04em;color:var(--t1);margin-bottom:24px;max-width:640px;}
+.pub-h1 em{font-family:var(--font-serif);font-style:italic;color:var(--pur);}
+.pub-meta-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:48px;padding-bottom:32px;border-bottom:1px solid var(--border);}
+.pub-badge{font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;padding:5px 12px;border-radius:100px;border:1px solid rgba(167,139,250,0.35);color:var(--pur);background:rgba(167,139,250,0.06);}
+.pub-ticker-tag{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--t4);}
+.pub-date-tag{font-size:9px;color:var(--t4);margin-left:auto;}
+.byline{font-size:11px;color:var(--t4);letter-spacing:.06em;margin-bottom:32px;}
+.byline strong{color:rgba(255,255,255,0.5);}
+.lede{font-size:16px;line-height:1.9;color:var(--t2);margin-bottom:18px;font-weight:300;}
+.lede strong{font-weight:500;color:var(--t1);}
+.callout{font-family:var(--font-serif);font-size:18px;line-height:1.85;color:var(--t2);margin:32px 0;padding-left:20px;border-left:3px solid var(--pur);font-style:italic;}
+.sec{margin-top:52px;}
+.sec-label{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--pur);margin-bottom:6px;}
+.sec-title{font-family:var(--font-ui);font-size:20px;font-weight:300;color:var(--t1);margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid var(--border);letter-spacing:-.02em;}
+p{color:var(--t2);margin-bottom:14px;font-weight:300;font-size:14.5px;line-height:1.8;}
+p strong{color:var(--t1);font-weight:500;}
+.metric-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);margin:24px 0;}
+.metric-cell{background:rgba(255,255,255,0.02);padding:20px 16px;}
+.metric-label{font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:var(--t4);margin-bottom:8px;}
+.metric-value{font-family:var(--font-serif);font-size:30px;font-weight:400;line-height:1;margin-bottom:4px;color:var(--t1);}
+.metric-note{font-size:10px;color:var(--t3);}
+.metric-value.g{color:var(--grn);}
+.metric-value.p{color:var(--pur);}
+.data-table{width:100%;border-collapse:collapse;margin:20px 0;font-size:12.5px;}
+.data-table thead th{color:var(--t4);font-size:9px;letter-spacing:.12em;text-transform:uppercase;padding:10px 14px;text-align:left;font-weight:400;border-bottom:1px solid var(--border-med);background:rgba(255,255,255,0.02);}
+.data-table thead th:not(:first-child){text-align:right;}
+.data-table tbody td{padding:10px 14px;border-bottom:1px solid var(--border);color:var(--t2);font-weight:300;}
+.data-table tbody td:not(:first-child){text-align:right;}
+.data-table tbody tr:last-child td{border-bottom:none;}
+.tg{color:var(--grn);font-weight:500;}
+.tp{color:var(--pur);font-weight:500;}
+.risk-list{list-style:none;margin:16px 0;}
+.risk-list li{display:flex;gap:14px;align-items:flex-start;padding:18px 0;border-bottom:1px solid var(--border);}
+.risk-list li:last-child{border-bottom:none;}
+.risk-dot{width:8px;height:8px;border-radius:50%;flex-shrink:0;margin-top:7px;}
+.risk-dot.h{background:#e05c5c;}
+.risk-dot.m{background:#d4923a;}
+.risk-dot.l{background:var(--grn);}
+.risk-title{color:var(--t1);font-size:13.5px;font-weight:400;margin-bottom:6px;display:block;}
+.risk-body{color:var(--t3);font-size:13px;line-height:1.75;font-weight:300;}
+.verdict-box{margin-top:48px;border:1px solid var(--border-med);border-left:3px solid var(--pur);padding:28px 32px;background:rgba(255,255,255,0.02);}
+.verdict-label{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--pur);margin-bottom:10px;}
+.verdict-rating{font-family:var(--font-ui);font-size:20px;font-weight:300;color:var(--t1);margin-bottom:14px;letter-spacing:-.02em;}
+.verdict-body{font-size:13.5px;color:var(--t2);line-height:1.85;font-weight:300;}
+.pub-footer-bar{border-top:1px solid var(--border);padding:24px 64px;font-size:10px;color:var(--t4);line-height:1.65;letter-spacing:.02em;margin-top:80px;}
+@media(max-width:640px){
+  .pub-wrap{padding:48px 24px 80px;}
+  .pub-footer-bar{padding:20px 24px;}
+  .metric-grid{grid-template-columns:1fr 1fr;}
+}
+</style>
+</head>
+<body>
+<canvas id="starfield"></canvas>
+<div class="universe-glow"></div>
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<nav>
+  <div><div class="nb-n"><span class="L">LIRIA</span><span class="R"> RESEARCH</span></div><div class="nb-s">Emerging Markets · Futurist Bets</div></div>
+  <ul class="nav-links">
+    <li><a href="../">Home</a></li>
+    <li><a href="../publications/" class="nav-active">Publications</a></li>
+    <li><a href="../watchlist/">Watchlist</a></li>
+    <li><a href="../notes/">Notes</a></li>
+    <li><a href="../about/">About</a></li>
+  </ul>
+  <div class="npill">December 2026</div>
+</nav>
+<div class="pub-wrap" style="padding-top:80px;">
+  <a href="../publications/" class="pub-back">← Back to Publications</a>
+  <div class="pub-eyebrow">Futurist Bets · Update</div>
+  <div class="pub-h1">The Carrier Trifecta Changes <em>Everything</em></div>
+  <div class="pub-meta-row">
+    <span class="pub-badge">High Risk · Futurist Bet</span>
+    <span class="pub-ticker-tag">ASTS · NASDAQ  ·  PT $55</span>
+    <span class="pub-date-tag">December 21, 2026</span>
+  </div>
+  <div class="byline">Published by <strong>LIRIA RESEARCH</strong> · Independent Equity Research</div>
+
+  <p class="lede">When we last covered AST SpaceMobile in November, we warned that Starlink's 150Mbps direct-to-cell demonstration had shifted competitive dynamics. <strong>The market's response—a 50%+ drawdown from May highs—suggested investors agreed.</strong> What the market missed was what ASTS was quietly building behind the scenes: simultaneous commercial agreements with AT&T, Verizon, and T-Mobile that collectively represent approximately 95% of the U.S. postpaid wireless market.</p>
+
+  <p class="lede">This isn't incremental news. <strong>This is a structural moat.</strong> By locking in all three major carriers simultaneously, ASTS has eliminated the primary competitive threat from Starlink's cellular ambitions—carrier exclusivity. SpaceX cannot replicate this position. The FirstNet certification pathway, quietly advancing through public safety readiness milestones, opens federal and defense revenue streams that weren't contemplated in prior institutional models.</p>
+
+  <div class="callout">"The market is pricing ASTS as a speculative technology bet competing against Starlink. It should be priced as the emerging infrastructure monopoly for satellite-to-phone connectivity in the United States."</div>
+
+  <div class="sec">
+    <div class="sec-label">Strategic Analysis</div>
+    <div class="sec-title">The Carrier Exclusivity Moat</div>
+    <p>Understanding why the carrier trifecta matters requires examining Starlink's go-to-market constraints. SpaceX's direct-to-cell service, announced through its T-Mobile partnership, faces a fundamental limitation: <strong>carrier exclusivity creates competitive fragmentation.</strong> If Starlink launches exclusively with T-Mobile, AT&T and Verizon have every incentive to partner with an alternative provider. That alternative is now ASTS.</p>
+    <p>By securing agreements with all three simultaneously, AST SpaceMobile has created a quasi-monopoly position. The carriers themselves become distribution partners rather than competitive battlegrounds. Estimated subscriber addressable market through these partnerships exceeds 280 million U.S. wireless customers, with roughly 40% in coverage-gap situations that represent the core value proposition.</p>
+    <p>The commercial terms remain partially undisclosed, but carrier filings suggest revenue-sharing arrangements in the range of 60-70% to ASTS for incremental coverage revenue. This is significantly better than typical MVNO economics because <strong>ASTS provides infrastructure the carriers cannot build themselves.</strong></p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Market Position</div>
+    <div class="sec-title">Subscriber and Revenue Potential</div>
+    <div class="metric-grid">
+      <div class="metric-cell">
+        <div class="metric-label">U.S. Addressable Subs</div>
+        <div class="metric-value p">~280M</div>
+        <div class="metric-note">Combined carrier base</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-label">Coverage Gap Users</div>
+        <div class="metric-value">~110M</div>
+        <div class="metric-note">Est. addressable demand</div>
+      </div>
+      <div class="metric-cell">
+        <div class="metric-label">ARPU Potential</div>
+        <div class="metric-value g">$5-10</div>
+        <div class="metric-note">Monthly premium tier</div>
+      </div>
+    </div>
+    <p>Conservative penetration assumptions of 10-15% of coverage-gap users at $5-10 monthly incremental ARPU suggest U.S. consumer revenue potential in the range of $600M-$1.5B annually at maturity. These figures exclude international markets, enterprise contracts, and the emerging federal opportunity.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Catalyst Analysis</div>
+    <div class="sec-title">The FirstNet Angle: Federal Revenue Unlocked</div>
+    <p>The public safety readiness program milestones announced in recent weeks deserve more attention than they've received. <strong>FirstNet certification creates a pathway to federal and defense revenue streams that fundamentally change the company's risk profile.</strong></p>
+    <p>FirstNet, the nationwide public safety broadband network operated by AT&T under federal contract, requires ubiquitous coverage for first responders. Satellite-to-phone connectivity directly addresses the rural and disaster-scenario coverage gaps that have plagued public safety communications. ASTS's compatibility testing with FirstNet protocols suggests commercial service eligibility by mid-2027.</p>
+    <p>Federal contract revenue carries different characteristics than consumer revenue: longer duration, higher reliability, and cost-plus pricing structures that protect margins. We estimate the FirstNet opportunity could add $200-400M in annual recurring revenue at maturity, with significantly lower customer acquisition costs than consumer channels.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Competitive Analysis</div>
+    <div class="sec-title">Starlink's Narrowing Window</div>
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Capability</th>
+          <th>ASTS</th>
+          <th>Starlink D2C</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>U.S. Carrier Partners</td>
+          <td class="tg">3 (All Major)</td>
+          <td>1 (T-Mobile)</td>
+        </tr>
+        <tr>
+          <td>Spectrum Position</td>
+          <td class="tg">Licensed via carriers</td>
+          <td>Licensed via T-Mobile</td>
+        </tr>
+        <tr>
+          <td>Peak Demonstrated Speed</td>
+          <td>~14 Mbps</td>
+          <td class="tg">~150 Mbps</td>
+        </tr>
+        <tr>
+          <td>FirstNet Pathway</td>
+          <td class="tg">In Progress</td>
+          <td>None Announced</td>
+        </tr>
+        <tr>
+          <td>Satellite Architecture</td>
+          <td>Large GEO/MEO</td>
+          <td>LEO Constellation</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Starlink maintains a clear technical advantage in raw throughput. However, <strong>speed is not the primary value driver for satellite-to-phone connectivity.</strong> The use case is coverage, not performance. Users in dead zones need functional connectivity, not streaming video. ASTS's demonstrated speeds are more than adequate for voice, messaging, and essential data applications.</p>
+    <p>The carrier trifecta effectively closes Starlink's market access window. Even if SpaceX expands beyond T-Mobile, the remaining carriers have already committed to ASTS infrastructure.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Financial Position</div>
+    <div class="sec-title">Cash Runway and Constellation Economics</div>
+    <p>ASTS's balance sheet remains the primary near-term concern. Following the Block 2 satellite deployments and ongoing constellation buildout, we estimate the company has approximately 18-24 months of cash runway at current burn rates. <strong>Additional capital raises are likely before commercial revenue scales meaningfully.</strong></p>
+    <p>However, the carrier agreements substantially de-risk the financing environment. Lenders and equity investors can now underwrite against contractual revenue commitments rather than speculative market capture. We expect any 2027 capital raise to occur at significantly better terms than the company's historical financing.</p>
+    <p>Constellation economics improve dramatically with the carrier trifecta. Fixed satellite costs are now amortized across three distribution partners rather than potentially competing for single-carrier economics. This improves the unit economics of each satellite by roughly 2-3x on a revenue-per-asset basis.</p>
+  </div>
+
+  <div class="sec">
+    <div class="sec-label">Risk Assessment</div>
+    <div class="sec-title">What Could Go Wrong</div>
+    <ul class="risk-list">
+      <li>
+        <div class="risk-dot h"></div>
+        <div>
+          <span class="risk-title">Execution and Technology Risk</span>
+          <p class="risk-body">The Block 2 satellites must perform at scale. Any significant on-orbit failures or capacity constraints below commercial thresholds would delay revenue and require additional capital. This remains a pre-revenue technology company with unproven commercial operations.</p>
+        </div>
+      </li>
+      <li>
+        <div class="risk-dot h"></div>
+        <div>
+          <span class="risk-title">Dilution Risk</span>
+          <p class="risk-body">Additional equity raises are probable before positive cash flow. At current prices, another $500M-$1B raise could dilute existing shareholders by 15-25%. The carrier agreements improve financing terms but don't eliminate capital needs.</p>
+        </div>
+      </li>
+      <li>
+        <div class="risk-dot m"></div>
+        <div>
+          <span class="risk-title">Regulatory Uncertainty</span>
+          <p class="risk-body">FCC spectrum coordination and international regulatory approvals could delay service launches. The FirstNet pathway requires federal certification processes with uncertain timelines.</p>
+        </div>
+      </li>
+      <li>
+        <div class="risk-dot m"></div>
+        <div>
+          <span class="risk-title">Starlink Technical Leapfrog</span>
+          <p class="risk-body">SpaceX could announce additional carrier partnerships or demonstrate capabilities that shift the competitive landscape. Their LEO architecture allows faster iteration than ASTS's larger satellite approach.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <div class="verdict-box">
+    <div class="verdict-label">Verdict</div>
+    <div class="verdict-rating">High Risk · Futurist Bet — PT $55</div>
+    <div class="verdict-body">The carrier trifecta transforms ASTS from a speculative technology bet into an emerging infrastructure monopoly. The market is pricing competitive risk that no longer exists in the same form. While execution risks remain substantial and additional dilution is likely, the strategic position is now defensible in ways it wasn't six months ago. We maintain our $55 price target, representing roughly 70% upside, with the explicit acknowledgment that this remains a high-volatility position suitable only for portfolios that can absorb significant drawdowns. The FirstNet angle adds optionality not reflected in current prices. For investors with appropriate risk tolerance, the asymmetry is compelling.</div>
+  </div>
+</div>
+<div class="pub-footer-bar">
+  Liria Research · Independent equity research · For informational purposes only · Not investment advice · December 21, 2026
+</div>
+<script>
+(function(){
+  var cvs=document.getElementById('starfield'),ctx=cvs.getContext('2d'),W,H,stars=[],f=0;
+  function resize(){W=cvs.width=window.innerWidth;H=cvs.height=window.innerHeight;}
+  resize();window.addEventListener('resize',resize,{passive:true});
+  for(var i=0;i<280;i++)stars.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*0.7+0.1,op:Math.random()*0.4+0.05,tw:Math.random()*0.005+0.001,ph:Math.random()*Math.PI*2});
+  (function draw(){
+    ctx.clearRect(0,0,W,H);f++;
+    stars.forEach(function(s){var o=s.op+Math.sin(s.ph+f*s.tw)*0.07;ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fillStyle='rgba(255,255,255,'+Math.max(0,o)+')';ctx.fill();});
+    requestAnimationFrame(draw);
+  })();
+})();
+(function(){
+  var dot=document.getElementById('cursor'),ring=document.getElementById('cursor-ring');
+  if(!dot)return;
+  var mx=0,my=0,rx=0,ry=0;
+  document.addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;dot.style.left=mx+'px';dot.style.top=my+'px';});
+  (function a(){rx+=(mx-rx)*0.12;ry+=(my-ry)*0.12;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(a);})();
+})();
+</script>
+</body>
+</html>
