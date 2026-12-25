@@ -1,6 +1,126 @@
 {
-  "updated": "2026-12-24T19:43:28.731585+00:00",
+  "updated": "2026-12-25T19:29:58.570582+00:00",
   "items": [
+    {
+      "ticker": "RKLB",
+      "pillar": "fut",
+      "date": "Dec 25, 2026",
+      "datetime": 1798219063,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Rocket Lab Closed Early and Still Bleeds\u2014Why I Can\u2019t Stop Buying a SpaceX Rival at Fire-Sale Prices",
+      "summary": "Rocket Lab just closed a blockbuster acquisition, posted record backlog, and still watched its stock sink. One investor sees a market mispricing a SpaceX-style rival, and he keeps buying despite losses, dilution, and a delayed rocket.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=225acd18d9dc8ce3b8b3b5e1516d3a8745bf6f72d02fd4c5135b507761da805b"
+    },
+    {
+      "ticker": "RKLB",
+      "pillar": "fut",
+      "date": "Dec 25, 2026",
+      "datetime": 1798214832,
+      "tag": "bear",
+      "tagLabel": "Bearish",
+      "headline": "Cathie Wood Bought Archer Aviation Four Sessions in a Row. Here\u2019s What It Means for a 65-Year-Old With $100,000 in ACHR",
+      "summary": "ARK keeps piling into a stock that has lost more than half its value, and a retiree holding the same shares faces a very different set of risks. Why the same chart can demand opposite moves from two investors.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=0aeb6a04b13078ee0fb9b28f40692ffe219ab1ccc7d75069fee8ce543d73352e"
+    },
+    {
+      "ticker": "RKLB",
+      "pillar": "fut",
+      "date": "Dec 25, 2026",
+      "datetime": 1798205924,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Rocket Lab vs. SpaceX: $3.57B Order Book vs. Launch Monopoly\u2014Which Orbit Bet Punishes Late Money?",
+      "summary": "One company is rationing rockets and raising prices while a single fuel tank test decides its next year. The other already turns a profit and spends like a hyperscaler. Which one leaves a late buyer more exposed?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=0862b4e5eb0bc1289b5da304bf924c3519c18f148295093e47060e954b5131e0"
+    },
+    {
+      "ticker": "MELI",
+      "pillar": "em",
+      "date": "Dec 25, 2026",
+      "datetime": 1798197545,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "MercadoLibre Is Down 22.5% in 2026. Brazil\u2019s New 5% Digital Tax Lands in April",
+      "summary": "Key TakeawaysMercadoLibre shares are down 22. 5% this year, while Amazon is up 20.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=d1fd16eac2a85526b37794d912464ba41edab62b935d7e177b10268a2849752e"
+    },
+    {
+      "ticker": "OKLO",
+      "pillar": "fut",
+      "date": "Dec 25, 2026",
+      "datetime": 1798168802,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "Is Oklo Stock Your Ticket to Becoming a Millionaire?",
+      "summary": "There's more to Oklo's vision for nuclear power than meets the eye.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=7a6152aba347e6cac690a6aa3cbf67ab4a5a3b58abb96f1585eb70f7f609762f"
+    },
+    {
+      "ticker": "GLOB",
+      "pillar": "em",
+      "date": "Dec 24, 2026",
+      "datetime": 1798154168,
+      "tag": "bear",
+      "tagLabel": "Bearish",
+      "headline": "3 Stocks Riding The AI Productivity Shift In Office Based Services",
+      "summary": "AI is quietly rewiring office work, from underwriting and coding to PowerPoint-heavy client pitches, and that shift is already starting to reshape how listed companies think about costs, hiring and profit potential. Investors watching from the sidelines risk missing how quickly that story can influence winners and lagg",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=57828eb345b3f481e3d4210907e7351d520f8e4469ea3985221601fa5b508790"
+    },
+    {
+      "ticker": "IONQ",
+      "pillar": "fut",
+      "date": "Dec 24, 2026",
+      "datetime": 1798148371,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Rigetti Stock (RGTI) Is Still a Leap of Faith, Even with 10x Revenue Growth",
+      "summary": "Rigetti (RGTI) stock remains a leap of faith, even if the company manages to grow revenue tenfold over the next four years. That level of growth would be impressive, but it may still not be enough to bring the quantum computing company to operating breakeven. The Berkeley, California-based quantum computing company mor",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=d614aef50de6baed52de5ac1df93ca3bdea9bf459f9bba27c1a1eebe65c05b4e"
+    },
+    {
+      "ticker": "ASTS",
+      "pillar": "fut",
+      "date": "Dec 24, 2026",
+      "datetime": 1798144587,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "Starlink\u2019s Next-Gen Phone Satellites Promise \u201c100x the Data Density.\u201d That\u2019s a Big Problem for AST SpaceMobile",
+      "summary": "Key TakeawaysSpaceX signed SoftBank for its next-gen Starlink V2 phone network, which Starlink says brings 100x the data density of V1, with native calls and streaming. That puts Starlink in AST SpaceMobile\u2019s business, days after a venture of AT&T, Verizon and T-Mobile agreed in principle to make AST its first satellit",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=6f2023f846d2db415050f7fc35f29fc1fbb25eeadb83bf8e78dc83d30a4108f2"
+    },
+    {
+      "ticker": "SSNLF",
+      "pillar": "em",
+      "date": "Dec 24, 2026",
+      "datetime": 1798139871,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "Samsung Earns 99% of Its Profit From Chips as Stock Rises 1.6%",
+      "summary": "The shares closed at 183,700 won in Seoul as chipmakers recovered from Tuesday's drop.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=150f81745da9f7e7630f82d28f73f9584e034df4d3bed9d4b835979f57a86a40"
+    },
+    {
+      "ticker": "IONQ",
+      "pillar": "fut",
+      "date": "Dec 24, 2026",
+      "datetime": 1798138800,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "QBTS vs. IONQ: Why D-Wave Quantum Could Outperform IonQ in 2027",
+      "summary": "D-Wave's rising bookings and gate-model progress could give it an edge over IonQ in 2027. Which quantum stock offers better upside?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=3fef73796e77caae5382fc8f932e8ed4765938694b3fd90a0703cb5e3edb1df1"
+    },
     {
       "ticker": "MELI",
       "pillar": "em",
@@ -12,6 +132,42 @@
       "summary": "The Latin American e-commerce and fintech giant is down 36% from its peak.",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=ca069c2b20cf5c839a8dda657840b38fd56e2816569a0874a69264421424c7c2"
+    },
+    {
+      "ticker": "OKLO",
+      "pillar": "fut",
+      "date": "Dec 24, 2026",
+      "datetime": 1798133774,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Oklo Is Up 10% in a Week While Vistra Is Up 14%: Which Is the Better Buy?",
+      "summary": "Key TakeawaysOklo stock rose 10% in the past week and Vistra gained 14%, as nuclear stocks including Constellation Energy beat the market. Oklo\u2019s own catalyst, an expanded fuel agreement with Lightbridge, is nonbinding and adds no revenue.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=c35068a980d38bb242e215860df24454d3d33b399006bb07a483115f19363451"
+    },
+    {
+      "ticker": "IONQ",
+      "pillar": "fut",
+      "date": "Dec 24, 2026",
+      "datetime": 1798133464,
+      "tag": "bear",
+      "tagLabel": "Bearish",
+      "headline": "Hold IonQ at $31: Niccolo de Masi\u2019s $2B Raise Sets the Bar \u2014 Wait for $28, Stop Under $24",
+      "summary": "IonQ trades far below the price a sophisticated investor paid in its $2 billion raise, and revenue is booming while losses deepen. Two price levels will decide whether the rally holds or the integration story cracks.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=6e662e4a506468de9b195fc83e22cf756cd91bc6a831c02e809c5901ae8bfd99"
+    },
+    {
+      "ticker": "DAVE",
+      "pillar": "us",
+      "date": "Dec 24, 2026",
+      "datetime": 1798132285,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "Two Stocks Make Nasdaq's 142% Rally Look Small",
+      "summary": "The biggest winners emerged from an overlooked AI opportunity.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=8e2f535c9fb46927f68d2705fb73036dc5c0c552fc7af79a07cf901af579d4de"
     },
     {
       "ticker": "RKLB",
@@ -26,6 +182,66 @@
       "url": "https://finnhub.io/api/news?id=02ca5277b3ea43051062a2fe17f712525a30677b55d73338be22477ee926a79a"
     },
     {
+      "ticker": "IONQ",
+      "pillar": "fut",
+      "date": "Dec 24, 2026",
+      "datetime": 1798131328,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Cerebras Systems vs. IonQ: Is the AI or Quantum Computing Stock the Better Buy for 2027?",
+      "summary": "Cerebras reported nearly 76% revenue growth in 2025, while IonQ's revenue soared 202% last year.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=b96773c2c1f5857888edb86b73a97681df68677c1c658f450b50ba32668c2848"
+    },
+    {
+      "ticker": "ASTS",
+      "pillar": "fut",
+      "date": "Dec 24, 2026",
+      "datetime": 1798131114,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Starlink Mobile V2 Promises SoftBank Users \u201cNative Calls, High-Speed Apps, Streaming.\u201d Will Verizon and AT&T Have to Sign Up Too?",
+      "summary": "Key TakeawaysSoftBank Corp. signed a contract on Dec.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=eaa92f31d86316301a23dc272186d8c1e6e51a780647c63087b3e5d179bcd967"
+    },
+    {
+      "ticker": "IONQ",
+      "pillar": "fut",
+      "date": "Dec 24, 2026",
+      "datetime": 1798130405,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Don't Buy IonQ Stock Just Because It Looks Cheap",
+      "summary": "If you have been waiting for a better price on IonQ, it looks like you got one. The stock closed on Wednesday more than half below its late-May high, even after rising about a third over the past month. Against its sales, it now costs less than at any quarter end since 2021. But its business still loses far more than i",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=e627227bf0407d5118572962582403806657e0877bdc9a17b3907501edd33b3d"
+    },
+    {
+      "ticker": "NU",
+      "pillar": "em",
+      "date": "Dec 24, 2026",
+      "datetime": 1798128453,
+      "tag": "bear",
+      "tagLabel": "Bearish",
+      "headline": "How Investors May Respond To Nu Holdings (NU) Credit Book Expansion",
+      "summary": "Nu Holdings has been growing its Latin American credit portfolio, including credit cards and unsecured loans, while asset quality metrics such as nonperforming loan ratios and late-stage delinquencies show some pressure and provisions for potential credit losses have been strengthened. The more interesting angle for Nu",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=8784a6f987aa666ba171cac1314016174b9ffa7baca359ce61b276f03cfaaf81"
+    },
+    {
+      "ticker": "SE",
+      "pillar": "em",
+      "date": "Dec 24, 2026",
+      "datetime": 1798126722,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "Asian Equities Traded in the US as American Depositary Receipts Edge Lower in Thursday Trading",
+      "summary": "Asian equities traded in the US as American depositary receipts were slightly lower on Thursday morn",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f3850a0b3dbe360ce9129131bf36ac1d528dcc771fa3160d9165a4cfac8190f6"
+    },
+    {
       "ticker": "MELI",
       "pillar": "em",
       "date": "Dec 24, 2026",
@@ -36,6 +252,18 @@
       "summary": "One stock is a cloud-and-AI behemoth burning cash on data centers. The other is a Latin American fintech trading far below where it started the year. A forecast model sees only one of them winning every scenario through the end of the decade.",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=f3ce26886b6294e8dc8c76b2b8365b295d29e244027f34b190bb544f0d59c369"
+    },
+    {
+      "ticker": "SE",
+      "pillar": "em",
+      "date": "Dec 24, 2026",
+      "datetime": 1798126203,
+      "tag": "bear",
+      "tagLabel": "Bearish",
+      "headline": "Why Is Autodesk (ADSK) Down 12.6% Since Last Earnings Report?",
+      "summary": "Autodesk (ADSK) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=97c824c1ce5f73f7e80a6fa9594a521d3d413b2708bef1c2f2b6464d85b08674"
     },
     {
       "ticker": "RKLB",
@@ -50,6 +278,78 @@
       "url": "https://finnhub.io/api/news?id=bf457ba4d91d9c5cf68f62efc5939ac9459526857207ab22dce4dbedb14d09bc"
     },
     {
+      "ticker": "JOBY",
+      "pillar": "fut",
+      "date": "Dec 24, 2026",
+      "datetime": 1798125609,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Joby Aviation Stock Rises. The Road to 2027 Is Still Getting Expensive",
+      "summary": "Joby Aviation Has Its First Piloted Dubai Flights. Here's What Investors Are Watching",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=c600e3435fc867e560e3ce02aa3e254425b101232661479b84fb7e87dc332b36"
+    },
+    {
+      "ticker": "NU",
+      "pillar": "em",
+      "date": "Dec 24, 2026",
+      "datetime": 1798125045,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Nu Holdings (NU) Stock May Be An 11% Bargain On Excess Returns",
+      "summary": "Nu Holdings has delivered a 3 year share price gain that puts long term holders firmly in the green, even though the stock is down over the past year. With the valuation lens focused on the returns the bank earns on its capital, the question is whether that track record is enough to support where the shares trade today",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=14947e56439654a3697f591114ca5afaf75a76250fc7be29fa1fa692e60396b3"
+    },
+    {
+      "ticker": "SSNLF",
+      "pillar": "em",
+      "date": "Dec 24, 2026",
+      "datetime": 1798124918,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "SK Hynix Put $10 Billion Into AI the Same Day the SK Chairman\u2019s $706 Million Divorce Bill Became Final",
+      "summary": "Two huge bills hit SK Group within hours of each other, one paid by a chipmaker and one by its chairman. Only one of them could change how investors value SKHY stock, and it may not be the one making headlines.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=25bea16ff351282fe11caaebecc0f7311b7b6c8f9fd32ce84361a4d69eafdf26"
+    },
+    {
+      "ticker": "SSNLF",
+      "pillar": "em",
+      "date": "Dec 24, 2026",
+      "datetime": 1798121232,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Memory Buyers Are Reportedly Signing 7-Year Deals, and Micron Stock Is Still 36% Off Its High",
+      "summary": "Customers are locking in memory supply for longer than ever, and Micron's filings back it up with billions in deposits. So why does Wall Street still treat the stock like a cycle at its peak? One number from March could settle it.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f4ba50e6ca1349072dbdf0c1c1e392635b70f20ea643158a3c5cd18be0aa80c7"
+    },
+    {
+      "ticker": "RDW",
+      "pillar": "fut",
+      "date": "Dec 24, 2026",
+      "datetime": 1798116654,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "Redwire\u2019s Record Backlog Offers a Different Perspective on Jim Cramer\u2019s Concerns",
+      "summary": "We just published the list of Jim Cramer vs. Wall Street: 10 Stocks They Disagree On, and Redwire Corporation (NYSE:RDW) ranked 10th on this list. The recent sell-off in the US stock market has exposed differences in how investors view corporate earnings, artificial intelligence spending, and stock valuations heading i",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=59364feda3de7af93ec4eaafceb1541f069f14f55eea4f87f81e922ad751c8a4"
+    },
+    {
+      "ticker": "SSNLF",
+      "pillar": "em",
+      "date": "Dec 24, 2026",
+      "datetime": 1798115874,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "What's Going On With SanDisk Stock on Thursday?",
+      "summary": "Sandisk Corporation (NASDAQ: SNDK) stock rises nearly 3% Thursday amid a broader market rally following recent pressure from U.S. chip export controls.",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=b40048b0dc30509440b912b1a0020aac9461c7658bf1c68cae90a84d8c1728d7"
+    },
+    {
       "ticker": "MELI",
       "pillar": "em",
       "date": "Dec 24, 2026",
@@ -62,19 +362,19 @@
       "url": "https://finnhub.io/api/news?id=c624a15229eb8ec5ace35fc9e1912d9cca02ea90cef6c37d9c3d29c3cf99dcce"
     },
     {
-      "ticker": "RKLB",
+      "ticker": "JOBY",
       "pillar": "fut",
       "date": "Dec 24, 2026",
-      "datetime": 1798115777,
-      "tag": "bear",
-      "tagLabel": "Bearish",
-      "headline": "Rocket Lab: Bail Out Before Impact",
-      "summary": "Rocket Lab Corporation remains a Sell, as Iridium\u00e2\u0080\u0099s acquisition has weakened the balance sheet, while Neutron lacks a launch date.",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=16b88666df36d663e4c84e696577b71a749c03a7473f750cbfce0005a0629a1e"
+      "datetime": 1798114731,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "Archer Aviation Just Gained 12% in a Week, and Cathie Wood Keeps Buying. Time to Follow Her?",
+      "summary": "Key TakeawaysArcher Aviation rose 12% in the past week without any news of its own, lifted by a market rally that also sent air taxi rival Joby Aviation higher. Cathie Wood\u2019s ARK Invest bought about 2.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=beadd36882305ff3cd94f54452f244c058b618fce32ec6adb54facf7e9cc7910"
     },
     {
-      "ticker": "RKLB",
+      "ticker": "ASTS",
       "pillar": "fut",
       "date": "Dec 24, 2026",
       "datetime": 1798114655,
@@ -86,16 +386,40 @@
       "url": "https://finnhub.io/api/news?id=21b3f8df94c71e718ff232230faff0574fc119547a3fc39b242aeed2231cc0df"
     },
     {
-      "ticker": "RKLB",
+      "ticker": "IBN",
+      "pillar": "em",
+      "date": "Dec 24, 2026",
+      "datetime": 1798114080,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "ICICI Life launches India Leaders Advantage Fund, giving NRI customers an opportunity to invest in USD through GIFT City",
+      "summary": "ICICI Life Insurance has launched the ICICI Life India Leaders Advantage Fund, an India-focused equity fund that enables NRIs to participate in India's growth opportunities through USD investments via GIFT City. The fund is available through ICICI Life Global Wealth Accelerator ULIP, along with life cover.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=248bf1e829766ca291365109f6b586b3b15efdba294f643bac78d7728320e991"
+    },
+    {
+      "ticker": "DAVE",
+      "pillar": "us",
+      "date": "Dec 24, 2026",
+      "datetime": 1798113827,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "B Riley\u2019s top five Christmas wishes for fintech in 2027",
+      "summary": "Investing.com -- B. Riley Securities set out its top five Christmas wishes for fintech in 2027, after a year in which the Global X FinTech ETF fell 24.8%.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=214f4544e58a6440c87216e08c6b508f24f6334aa8ee8e4c123aca171544e80b"
+    },
+    {
+      "ticker": "ASTS",
       "pillar": "fut",
       "date": "Dec 24, 2026",
-      "datetime": 1798112521,
-      "tag": "bear",
-      "tagLabel": "Bearish",
-      "headline": "Rocket Lab's Backlog Has Never Been Bigger, and Its Stock Is Down More Than 60%. Here's What Has to Happen for the Two to Meet.",
-      "summary": "A record backlog and a steep stock decline tell two very different stories about Rocket Lab. Here's what investors need to know.",
+      "datetime": 1798110022,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "What Is Going On With AST SpaceMobile Stock Now?",
+      "summary": "If you have been rethinking AST SpaceMobile stock after its long slide, the hard part is that most of what you would pay for has not happened yet. AST SpaceMobile is building a network of satellites that connects directly to ordinary phones, and on December 21 a joint venture of the three major U.S. wireless carriers r",
       "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f589a2fdb04f3ade293bf1b60c1553cf9ccc01b0466082926fc4a8ac96d10243"
+      "url": "https://finnhub.io/api/news?id=2542b747edffb513eb4ecc5cac035c9cc9a25a6010b1234cdc346aa86a645f4f"
     },
     {
       "ticker": "ASTS",
@@ -110,6 +434,18 @@
       "url": "https://finnhub.io/api/news?id=c25b7d74bbc3df35445d042e9fdf401f5391f5c324ba079f8b8d1b614dafb4eb"
     },
     {
+      "ticker": "JOBY",
+      "pillar": "fut",
+      "date": "Dec 24, 2026",
+      "datetime": 1798106994,
+      "tag": "neut",
+      "tagLabel": "Neutral",
+      "headline": "Are First Dubai Air Taxi Flights Altering The Investment Case For Joby Aviation (JOBY)?",
+      "summary": "Joby Aviation completed its first piloted all-electric air taxi flights between Dubai International Airport and Dubai Marina vertiports, working with the Roads and Transport Authority and aviation regulators to prove out charging, passenger handling, and airspace procedures across a 10 minute urban route. The Dubai rou",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=e9928e94a363cc01188a84f6e6eb59f0700c80d756bcfaf5b10ceddc51b14e63"
+    },
+    {
       "ticker": "SSNLF",
       "pillar": "em",
       "date": "Dec 24, 2026",
@@ -120,6 +456,18 @@
       "summary": "",
       "source": "SeekingAlpha",
       "url": "https://finnhub.io/api/news?id=27ed953f0718410d0a3f924f0d316028ebe6af06807e8328ae73a774a5fab85a"
+    },
+    {
+      "ticker": "LUNR",
+      "pillar": "fut",
+      "date": "Dec 24, 2026",
+      "datetime": 1798080996,
+      "tag": "bull",
+      "tagLabel": "Bullish",
+      "headline": "SpaceX\u2019s Starship Double Catch Wins Retail Bulls, But ASTS Leads Weekly Gains \u2013 SPCX Edges Past VOYG As RKLB, RDW And LUNR Slide",
+      "summary": "SPCX was the only stock among the six with \u2018extremely bullish\u2019 retail sentiment, while VOYG recorded \u2018extremely high\u2019 message volume and LUNR remained the sole \u2018bearish\u2019 stock.",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=5f9eb042a9604872890383cfaacecac1eb47f3386726a3dacacfb091a1ca8af2"
     },
     {
       "ticker": "JOBY",
@@ -158,30 +506,6 @@
       "url": "https://finnhub.io/api/news?id=552d2dab8520848327e35304023ac90b8a3774b715ca5f78d66fa9a60a55cdb1"
     },
     {
-      "ticker": "SSNLF",
-      "pillar": "em",
-      "date": "Dec 23, 2026",
-      "datetime": 1798059445,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Sector Update: Healthcare Stocks Higher Late Afternoon",
-      "summary": "Healthcare stocks were higher late Wednesday afternoon, with the NYSE Healthcare Index and the State",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=27a382d975c43dd419ea0a9baa6081dc12c664a1ca8c2dc39e89a0e3245f2d26"
-    },
-    {
-      "ticker": "ASTS",
-      "pillar": "fut",
-      "date": "Dec 23, 2026",
-      "datetime": 1798056947,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Can AST SpaceMobile (ASTS) Turn a Carrier Venture Into Revenue?",
-      "summary": "We just published a list of the 10 Next Generation Stocks to Buy According to Hedge Funds and AST SpaceMobile (NASDAQ:ASTS) ranked 7th on this list. Next generation stocks are bets on technology that is still early in its commercial life. They are companies building things like artificial intelligence, quantum computer",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5e171b37713064c86d732b57f8ced9345abff27a6a1b5512fac1a035741bd9bf"
-    },
-    {
       "ticker": "OKLO",
       "pillar": "fut",
       "date": "Dec 23, 2026",
@@ -194,43 +518,7 @@
       "url": "https://finnhub.io/api/news?id=c8159b14e52793d9d098fa3729e4f99dcc493484dc782d84b83c2a8215caa80b"
     },
     {
-      "ticker": "SSNLF",
-      "pillar": "em",
-      "date": "Dec 23, 2026",
-      "datetime": 1798056022,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Samsung Stock Trades Near 5.7 Times Earnings After a 107 Trillion Won Quarter",
-      "summary": "Samsung Electronics shares rose 1.06% to 180,800 won in Seoul on Wednesday after an early gain of nearly 4% faded.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=80c1b7f7aa8efe3526071ea55ec57fb68804e7996d97f5f4d14a8ca3146697b3"
-    },
-    {
-      "ticker": "IONQ",
-      "pillar": "fut",
-      "date": "Dec 23, 2026",
-      "datetime": 1798054802,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Should You Buy IonQ Stock Before 2027?",
-      "summary": "IonQ's new system could drive the stock to new heights.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=cfc33e9d41feb65357f024f48dcba4911a3bfa185fadffe8a1625f4f22913483"
-    },
-    {
-      "ticker": "ASTS",
-      "pillar": "fut",
-      "date": "Dec 23, 2026",
-      "datetime": 1798054500,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "AST SpaceMobile Gets a Stronger Signal From America's Big 3 Carriers",
-      "summary": "AST SpaceMobile stock rallied after AT&T, Verizon, and T-Mobile named it their joint venture's first D2D satellite partner, though dilution, debt, and competition from Amazon and SpaceX remain risks.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c230f45648c92ec0409748708043b1fd7408336979bbc7adea1b0622d5bab201"
-    },
-    {
-      "ticker": "ASTS",
+      "ticker": "LUNR",
       "pillar": "fut",
       "date": "Dec 23, 2026",
       "datetime": 1798052039,
@@ -254,42 +542,6 @@
       "url": "https://finnhub.io/api/news?id=d7fd23d01fb1ef0e8f06f20e1920223baba2e0fe2024df6b9d8745b93d968700"
     },
     {
-      "ticker": "JOBY",
-      "pillar": "fut",
-      "date": "Dec 23, 2026",
-      "datetime": 1798051133,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "2026\u2019s Best Stock Returned 744%. These 3 Could Lead the Pack in 2027",
-      "summary": "Moderna crushed every other S&P 500 stock this year, and almost nobody saw it coming. We ranked three long shots on catalysts, cash, and upside, and the riskiest-looking name may not be the one to fear.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=248ab9d73701164a9e731ef0e9db39f471a5f29b554744ee91c31946912afdd8"
-    },
-    {
-      "ticker": "MELI",
-      "pillar": "em",
-      "date": "Dec 23, 2026",
-      "datetime": 1798045911,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "Loan Book Risks Might Change The Case For Investing In MercadoLibre Stock (MELI)",
-      "summary": "MercadoLibre is working through mixed realities, with Mercado Pago reaching 92.9 million monthly users and marketplace logistics and loyalty perks expanding, while investors scrutinize rising credit costs, Brazil tax changes, and tougher Amazon competition. The most material thread is MercadoLibre\u2019s fast growing loan b",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2f19d7eb58f29d7a877c585d6495b9ae42aebf6f9687520e48a85c61b52664f0"
-    },
-    {
-      "ticker": "SSNLF",
-      "pillar": "em",
-      "date": "Dec 23, 2026",
-      "datetime": 1798045487,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Top Midday Stories: Biogen, Novartis' EU Rule Violations; Meta Smart Glasses Reportedly Face Potential Ban in Netherlands",
-      "summary": "All three major US stock indexes were up in late-morning trading Wednesday, as investors assessed th",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b1fa2106143f49181b7820da31888e6ed7a0ff4dc22a03ff66043fc986619a65"
-    },
-    {
       "ticker": "SE",
       "pillar": "em",
       "date": "Dec 23, 2026",
@@ -302,78 +554,6 @@
       "url": "https://finnhub.io/api/news?id=ac2611501a13191474624f3c52f38f473f8550e26c3cc801150fe06ef2c4095d"
     },
     {
-      "ticker": "IONQ",
-      "pillar": "fut",
-      "date": "Dec 23, 2026",
-      "datetime": 1798043791,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Reported December 22, IonQ Files Prospectus For Resale Of Up To 3,450,179 Shares By Unnamed Stockholder",
-      "summary": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526506084/ionq-20261222.htm",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=c1088b6efa83466ea1529990c8633ce22b8e3da11ca85d14b613545c012182b7"
-    },
-    {
-      "ticker": "ASTS",
-      "pillar": "fut",
-      "date": "Dec 23, 2026",
-      "datetime": 1798043785,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Starship Could Fly \u201cMore Than 40\u201d Times in 2027, per Sequoia\u2019s Shaun Maguire. That Would Supercharge Starlink\u2019s Bandwidth",
-      "summary": "Key TakeawaysOn Monday, SpaceX\u2019s Starship Flight 16 deployed 24 Starlink V3 satellites, which Starlink says add up to 24 terabits of capacity. Sequoia partner Shaun Maguire now expects more than 40 Starship flights in 2027, and Elon Musk sees about 100 terabits a flight in 2028.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=a0d3640d84f1d6bf4022b37c928ccfa2c7b27a4e3d3c65440e964f33746d5fb6"
-    },
-    {
-      "ticker": "IONQ",
-      "pillar": "fut",
-      "date": "Dec 23, 2026",
-      "datetime": 1798041958,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "IonQ Is Down 32% This Year and Sliding 6% Today as Quantum Stocks Sell Off. What Will It Take to Get IONQ Stock Back to $40?",
-      "summary": "Record revenue and a raised forecast haven't stopped IonQ from sliding again, with fresh share supply and heavy losses weighing on the stock. Does the road back to $40 run through earnings, or does dilution keep closing the door?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=7f8fb54b3aeafce98d411bee13612912216fc4655a7da33c127d155898d3f2c5"
-    },
-    {
-      "ticker": "IONQ",
-      "pillar": "fut",
-      "date": "Dec 23, 2026",
-      "datetime": 1798041900,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "D-Wave's $15 Million Quantum Breakthrough Still Leaves One Big Question",
-      "summary": "D-Wave Quantum sold its first gate-model system, a 17-qubit computer, to QuantumCT for $15 million, validating its dual-tech strategy even as revenue consistency questions persist.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=8501aeec9bc4162e7935f4b60bf3733d00a7a9578b5c0155d1dd27537623722b"
-    },
-    {
-      "ticker": "SSNLF",
-      "pillar": "em",
-      "date": "Dec 23, 2026",
-      "datetime": 1798040940,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Electric Dryers Market Forecast to Grow from $14.6 Billion (2025) to $21.0 Billion by 2034, Profiling Whirlpool, Samsung, LG Electronics & Other Key Players",
-      "summary": "North America accounts for the majority of global sales and vented dryers lead, as busy lifestyles, compact urban housing and demand for smart, energy-efficient models support adoption.Dublin, Dec. 23, 2026 (GLOBE NEWSWIRE) -- \"Electric Dryers Market Report by Product Type, Distribution Channel, End-User, and Region 20",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=c251a15c9dd7f1d8c7aebcf69f286c47029c9a9404e34caa9b0fe72a157f236e"
-    },
-    {
-      "ticker": "JOBY",
-      "pillar": "fut",
-      "date": "Dec 23, 2026",
-      "datetime": 1798040044,
-      "tag": "bear",
-      "tagLabel": "Bearish",
-      "headline": "How Much Does Blade Matter For Joby Stock In 2027?",
-      "summary": "You may still think of Joby Aviation as a company with an electric air taxi and no customers. Yet it already sells flights to paying passengers through Blade, a service it bought, and Blade carried more passengers in the quarter that ended in September than in any quarter in its history. But Joby still spends far more ",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=86609dcb41eee8d7a3722e06dac27f6b0c6a88ca9cd490e8e941f73c55001b77"
-    },
-    {
       "ticker": "LUNR",
       "pillar": "fut",
       "date": "Dec 23, 2026",
@@ -384,42 +564,6 @@
       "summary": "If you own Rocket Lab, Tuesday's fall of about 8% came at the end of a hard year, leaving the stock about a fifth below where it ended 2025. Selling a losing stock before the year ends can lower that year's tax bill, so it's fair to ask whether Rocket Lab bounces back in January once that window closes. In our price re",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=6a5bcee55b9e9bef2608dcc4ea84a516e5ee6048ca777008b33cb20b0075176e"
-    },
-    {
-      "ticker": "IONQ",
-      "pillar": "fut",
-      "date": "Dec 23, 2026",
-      "datetime": 1798037753,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "Quantinuum Stock Slips: What's Happening?",
-      "summary": "Quantinuum shares slip Wednesday as quantum computing stocks retreat after a pre-holiday rally amid tensions over U.S.-China chip export rules.",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=375979d1e26f90b108847c23f66959e3f6ee5ed1a9c6c9a255801e54b77e1158"
-    },
-    {
-      "ticker": "RDW",
-      "pillar": "fut",
-      "date": "Dec 23, 2026",
-      "datetime": 1798033204,
-      "tag": "bear",
-      "tagLabel": "Bearish",
-      "headline": "What Next For Rocket Lab Stock After The Drop?",
-      "summary": "Rocket Lab stock fell 8% on Tuesday, December 22, while the S&P 500 slipped 0.4%. The earnings calendar and S&P index releases showed nothing for the company from December 19 to December 22, and it filed nothing with the SEC on December 21 or 22, but two other stocks on Trefis's peer list for Rocket Lab also fell sharp",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=fd2673f80e7769725df9594e2629cb577112ee6a5676adb32769e85c64de91d1"
-    },
-    {
-      "ticker": "JOBY",
-      "pillar": "fut",
-      "date": "Dec 23, 2026",
-      "datetime": 1798030825,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Did The Market Read Archer Aviation Stock Right?",
-      "summary": "Archer Aviation stock lost about 66% of its value in the year to Tuesday, December 22, while the S&P 500 gained about 8%. Archer spent that year flight-testing its Midnight air taxi and agreeing to buy three businesses from Boeing, yet the shares kept sliding. If you own the stock, or nearly bought it, the question is ",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b08561a8994df9f020377b4abb422569b8cdbb445f79c4225709f2d6ec70877a"
     },
     {
       "ticker": "LUNR",
@@ -456,150 +600,6 @@
       "summary": "",
       "source": "Fintel",
       "url": "https://finnhub.io/api/news?id=cbe9523a33912df515719548aa10e0241daefc6aafbc6a3d30503b606ef54318"
-    },
-    {
-      "ticker": "IBN",
-      "pillar": "em",
-      "date": "Dec 23, 2026",
-      "datetime": 1798026840,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "ICICI Life Insurance wins 'ESG Company of the Year' award at India ESG Summit 2026",
-      "summary": "ICICI Life Insurance has been recognised as 'ESG Company of the Year' at the 2nd edition of the India ESG Summit \u2013 IBC India Sustainability & Net Zero Leadership Summit & Excellence Awards 2026.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=a6fb01cf362b4fbf4514eb1a0a09f6684e56003c7346376a1a3be92bf019afdd"
-    },
-    {
-      "ticker": "IBN",
-      "pillar": "em",
-      "date": "Dec 23, 2026",
-      "datetime": 1798025369,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "ICICI Bank Limited Receives Tax Order from West Bengal GST Authority",
-      "summary": "",
-      "source": "Fintel",
-      "url": "https://finnhub.io/api/news?id=2377a81fb9f2895594f9c4756c2bd4464fb9cad167b87356dd0dfd7b240f3bc7"
-    },
-    {
-      "ticker": "RDW",
-      "pillar": "fut",
-      "date": "Dec 23, 2026",
-      "datetime": 1798019690,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Drone Stocks In 2026: How Ondas, Redwire And AeroVironment Stacked Up Against Defense",
-      "summary": "Despite booming Pentagon demand for drones in 2026, Ondas, AeroVironment and Redwire shares fell as valuation pressures, losses and budget uncertainty weighed on investors.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2bf9b2ee80ec1a499f3203d6d0ceb2220977d901e41d9946a900a06e01c85d7f"
-    },
-    {
-      "ticker": "LUNR",
-      "pillar": "fut",
-      "date": "Dec 23, 2026",
-      "datetime": 1798010409,
-      "tag": "bear",
-      "tagLabel": "Bearish",
-      "headline": "RKLB, ASTS, LUNR, PL Slide Overnight As Tech Selloff Hits Space Stocks \u2014 Rocket Lab Takes Step Toward \u2018Gas Stations\u2019 In Space",
-      "summary": "The nine-month LOXSAT experiment could pave the way for an orbital refueling station by 2030.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=4fe5cf1524b7e7338f25655bd72dc6945242eb0849d46b97dd728feeb99d7131"
-    },
-    {
-      "ticker": "LUNR",
-      "pillar": "fut",
-      "date": "Dec 22, 2026",
-      "datetime": 1797977437,
-      "tag": "bear",
-      "tagLabel": "Bearish",
-      "headline": "Intuitive Machines (LUNR) Following Space Sector Rally Is The Stock Already Fully Valued",
-      "summary": "Sector catalysts lift Intuitive Machines Intuitive Machines (LUNR) moved higher after a U.S. Space Force launch by Rocket Lab and fresh defense spending approval in Japan improved sentiment across aerospace and space-focused stocks. The latest sector rally comes after a choppy stretch for Intuitive Machines, where a 27",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2097a0cf5dcb4e0a79a1d78c98122ca60fafe964059ad97e17c7f70bc83f3ca3"
-    },
-    {
-      "ticker": "NU",
-      "pillar": "em",
-      "date": "Dec 22, 2026",
-      "datetime": 1797971855,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "Tracking Lone Pine Capital Portfolio - Q3 2026 Update",
-      "summary": "Lone Pine Capital's Q3 2026 portfolio fell to $15.33B from $16.36B, with holdings down to 31 from 34 and new stakes in Amazon, Danaher, and Meta.",
-      "source": "SeekingAlpha",
-      "url": "https://finnhub.io/api/news?id=ab0df457fdd3808210dbf146ad30352e8bb389bb011a69f762c3f80148a673cb"
-    },
-    {
-      "ticker": "OKLO",
-      "pillar": "fut",
-      "date": "Dec 22, 2026",
-      "datetime": 1797961677,
-      "tag": "bear",
-      "tagLabel": "Bearish",
-      "headline": "Oklo Sinks 6%, NuScale Down 7% as AI Selloff Hits \u201cThe Longest of the Long Term\u201d",
-      "summary": "Key TakeawaysOklo fell 6% today with no news of its own as AI-infrastructure stocks sold off, and NuScale Power fell with it. Oklo has almost no revenue, so its stock moves with views on how long the AI power build-out will last.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=f5eaaad7f256cfa736d7495a099a7b6eb96bb215a1d8ce81c982cf3d811ff3d1"
-    },
-    {
-      "ticker": "SE",
-      "pillar": "em",
-      "date": "Dec 22, 2026",
-      "datetime": 1797954351,
-      "tag": "bear",
-      "tagLabel": "Bearish",
-      "headline": "Asian Equities Traded in the US as American Depositary Receipts Fall in Tuesday Trading",
-      "summary": "Asian equities traded in the US as American depositary receipts were falling on Tuesday morning, dow",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2cac09169ac7f7de38d386787a9f38f9a6ea8d50120d06a639568c7903d884d1"
-    },
-    {
-      "ticker": "RDW",
-      "pillar": "fut",
-      "date": "Dec 22, 2026",
-      "datetime": 1797953109,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Rocket Lab Stock: The Company Or Its Industry?",
-      "summary": "Over the five years to Monday's close, one stock did better than 52 of the 57 aerospace and defense companies that traded for the whole stretch. That stock is Rocket Lab (RKLB), which launches small rockets and builds satellites and the parts that go into them. If you own it, it helps to know what that gain rests on. W",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=bb393e47cbe727699f4352b9e07b2494c41ee9450945a5f7b1ea504010084240"
-    },
-    {
-      "ticker": "NU",
-      "pillar": "em",
-      "date": "Dec 22, 2026",
-      "datetime": 1797950205,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Nu Holdings Just Gained 9% in a Month on a $2 Billion Buyback. Take Profits, or Buy More?",
-      "summary": "Key TakeawaysNu Holdings (NU:NYSE) stock is up 9% in the past month after it doubled its buyback to $2 billion around its first Investor Day, but it\u2019s still down 24% in 2026. The bigger buyback shows management thinks the stock is cheap, and Nu\u2019s multiple is well below its own history and far below MercadoLibre (MELI:N",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b1166651972ae6659527bf66ad2e2b27ee879ee8d50e194f1ec81604c5830bc1"
-    },
-    {
-      "ticker": "SE",
-      "pillar": "em",
-      "date": "Dec 22, 2026",
-      "datetime": 1797947820,
-      "tag": "bull",
-      "tagLabel": "Bullish",
-      "headline": "Can MELI Turn 93M Fintech Users Into Its Next Profit Engine?",
-      "summary": "Can MercadoLibre turn its 93M fintech users into stronger profits? Rising engagement and credit growth offer promise, but margin pressures remain.",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=79dcf61716215ff1d48e484f91f6894b950034e7f61712e219fc081067ff07d5"
-    },
-    {
-      "ticker": "SE",
-      "pillar": "em",
-      "date": "Dec 22, 2026",
-      "datetime": 1797946201,
-      "tag": "neut",
-      "tagLabel": "Neutral",
-      "headline": "Wall Street Analysts Think Sea Limited (SE) Is a Good Investment: Is It?",
-      "summary": "According to the average brokerage recommendation (ABR), one should invest in Sea Limited (SE). It is debatable whether this highly sought-after metric is effective because Wall Street analysts' recommendations tend to be overly optimistic. Would it be worth investing in the stock?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=e99fe51f671fdb8179809e36784944c94d82386ff7d5d22c56c0673b4093ba19"
     }
   ]
 }
